@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Birth of Christ · A KJV Storybook</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="book.css">
+<script defer src="paint.js"></script>
+<script defer src="props.js"></script>
+<script defer src="games.js"></script>
+<script defer src="book.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 2 2 5V20Q7 17 12 21Q17 17 22 20V5Q17 2 12 6V21"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z" fill="currentColor"/><path d="M16 8Q20 12 16 16M19 4Q26 12 19 20"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z" fill="currentColor"/><path d="M16 10L21 15M16 15L21 10"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4L20 12L6 20Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" d="M8 5V19M16 5V19"/></symbol>
+<symbol id="again" viewBox="0 0 24 24"><path d="M4 10A8 8 0 1 1 5 17M4 4V10H10"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7A4 4 0 0 1 16 7V10M12 15V17"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12L14 19"/></symbol>
+<symbol id="sprig" viewBox="0 0 112 26" fill="currentColor" stroke="none"><path d="M0 14Q60 11 112 15Q45 15 0 14M48 13Q38 13 31 5Q40 4 48 13M65 14Q48 13 44 1Q59 4 65 14M82 15Q67 13 63 3Q76 3 82 15M102 14Q90 5 82 6Q88 14 102 14M50 14Q38 16 35 22Q47 21 50 14M73 14Q58 15 52 25Q66 23 73 14M91 14Q77 14 73 23Q85 21 91 14"/></symbol>
+</defs></svg>
+<main>
+<canvas id="world" aria-label="Interactive story illustration"></canvas>
+<section id="cover">
+  <div class="title">
+    <h1>The Birth <i>of</i> Christ</h1>
+    <div class="ornament"><svg><use href="#sprig"/></svg>Luke 2 <b>◆</b> Matthew 2<svg><use href="#sprig"/></svg></div>
+  </div>
+  <div class="begin">
+    <button class="jewel" id="start"><svg><use href="#play"/></svg><span>Begin Story</span></button>
+    <button class="contents"><svg><use href="#book"/></svg>Chapters</button>
+  </div>
+</section>
+<section id="story" hidden>
+  <header>
+    <button class="contents" aria-label="Chapters"><svg><use href="#book"/></svg><span>Chapters</span></button>
+    <div><small id="chapter"></small><h2 id="name"></h2></div>
+    <button id="score" aria-label="Score and star goals"><span id="rating"></span><strong id="points"></strong></button>
+  </header>
+  <div id="stage"></div>
+  <div id="ribbon">
+    <div id="task"><canvas id="sample" width="130" height="110" hidden></canvas><span id="hint"></span><strong id="count"></strong></div>
+    <div id="reward" hidden>
+      <span id="result"></span>
+      <button id="retry" aria-label="Play game again"><svg><use href="#again"/></svg><span>Play again</span></button>
+      <button id="continue" class="jewel" disabled></button>
+    </div>
+  </div>
+  <aside id="mastery"><strong id="streak"></strong><div id="goal"></div></aside>
+  <footer>
+    <div id="player">
+      <button id="listen"><svg><use href="#play"/></svg><span>Listen</span></button>
+      <div id="track"><div></div></div>
+      <time id="left"></time>
+      <button id="read"><svg><use href="#book"/></svg>Read</button>
+    </div>
+    <div class="ornament" id="flourish"><svg><use href="#sprig"/></svg><b>◆</b><svg><use href="#sprig"/></svg></div>
+    <button id="banner"></button>
+  </footer>
+</section>
+<button id="sound" aria-label="Sound effects"><svg><use href="#volume"/></svg></button>
+</main>
+<dialog id="sheet" aria-labelledby="heading">
+<button id="close" aria-label="Close">×</button>
+<h2 id="heading"></h2>
+<div id="page"></div>
+</dialog>
+<script id="pce" type="application/json">[
+  {
+    "id": "01_journey",
+    "part": "Night of His Birth · Luke 2",
+    "ref": "Luke 2:1-5 (KJV PCE)",
+    "audioFile": "audio/01_journey.mp3",
+    "verses": [
+      {
+        "v": 1,
+        "ref": "Luke 2:1",
+        "t": "And it came to pass in those days, that there went out a decree from Caesar Augustus, that all the world should be taxed."
+      },
+      {
+        "v": 2,
+        "ref": "Luke 2:2",
+        "t": "([And] this taxing was first made when Cyrenius was governor of Syria.)"
+      },
+      {
+        "v": 3,
+        "ref": "Luke 2:3",
+        "t": "And all went to be taxed, every one into his own city."
+      },
+      {
+        "v": 4,
+        "ref": "Luke 2:4",
+        "t": "And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:)"
+      },
+      {
+        "v": 5,
+        "ref": "Luke 2:5",
+        "t": "To be taxed with Mary his espoused wife, being great with child."
+      }
+    ]
+  },
+  {
+    "id": "02_manger",
+    "part": "Night of His Birth · Luke 2",
+    "ref": "Luke 2:6-7 (KJV PCE)",
+    "audioFile": "audio/02_manger.mp3",
+    "verses": [
+      {
+        "v": 6,
+        "ref": "Luke 2:6",
+        "t": "And so it was, that, while they were there, the days were accomplished that she should be delivered."
+      },
+      {
+        "v": 7,
+        "ref": "Luke 2:7",
+        "t": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn."
+      }
+    ]
+  },
+  {
+    "id": "03_shepherds",
+    "part": "Night of His Birth · Luke 2",
+    "ref": "Luke 2:8-9 (KJV PCE)",
+    "audioFile": "audio/03_shepherds.mp3",
+    "verses": [
+      {
+        "v": 8,
+        "ref": "Luke 2:8",
+        "t": "And there were in the same country shepherds abiding in the field, keeping watch over their flock by night."
+      },
+      {
+        "v": 9,
+        "ref": "Luke 2:9",
+        "t": "And, lo, the angel of the Lord came upon them, and the glory of the Lord shone round about them: and they were sore afraid."
+      }
+    ]
+  },
+  {
+    "id": "04_tidings",
+    "part": "Night of His Birth · Luke 2",
+    "ref": "Luke 2:10-12 (KJV PCE)",
+    "audioFile": "audio/04_tidings.mp3",
+    "verses": [
+      {
+        "v": 10,
+        "ref": "Luke 2:10",
+        "t": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people."
+      },
+      {
+        "v": 11,
+        "ref": "Luke 2:11",
+        "t": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
+      },
+      {
+        "v": 12,
+        "ref": "Luke 2:12",
+        "t": "And this [shall be] a sign unto you; Ye shall find the babe wrapped in swaddling clothes, lying in a manger."
+      }
+    ]
+  },
+  {
+    "id": "05_host",
+    "part": "Night of His Birth · Luke 2",
+    "ref": "Luke 2:13-14 (KJV PCE)",
+    "audioFile": "audio/05_host.mp3",
+    "verses": [
+      {
+        "v": 13,
+        "ref": "Luke 2:13",
+        "t": "And suddenly there was with the angel a multitude of the heavenly host praising God, and saying,"
+      },
+      {
+        "v": 14,
+        "ref": "Luke 2:14",
+        "t": "Glory to God in the highest, and on earth peace, good will toward men."
+      }
+    ]
+  },
+  {
+    "id": "06_bethlehem",
+    "part": "Night of His Birth · Luke 2",
+    "ref": "Luke 2:15-20 (KJV PCE)",
+    "audioFile": "audio/06_bethlehem.mp3",
+    "verses": [
+      {
+        "v": 15,
+        "ref": "Luke 2:15",
+        "t": "And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us."
+      },
+      {
+        "v": 16,
+        "ref": "Luke 2:16",
+        "t": "And they came with haste, and found Mary, and Joseph, and the babe lying in a manger."
+      },
+      {
+        "v": 17,
+        "ref": "Luke 2:17",
+        "t": "And when they had seen [it], they made known abroad the saying which was told them concerning this child."
+      },
+      {
+        "v": 18,
+        "ref": "Luke 2:18",
+        "t": "And all they that heard [it] wondered at those things which were told them by the shepherds."
+      },
+      {
+        "v": 19,
+        "ref": "Luke 2:19",
+        "t": "But Mary kept all these things, and pondered [them] in her heart."
+      },
+      {
+        "v": 20,
+        "ref": "Luke 2:20",
+        "t": "And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them."
+      }
+    ]
+  },
+  {
+    "id": "07_wisemen_star",
+    "part": "Later · Matthew 2",
+    "ref": "Matthew 2:1-10 (KJV PCE)",
+    "audioFile": "audio/07_wisemen_star.mp3",
+    "verses": [
+      {
+        "v": 1,
+        "ref": "Matthew 2:1",
+        "t": "Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,"
+      },
+      {
+        "v": 2,
+        "ref": "Matthew 2:2",
+        "t": "Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him."
+      },
+      {
+        "v": 3,
+        "ref": "Matthew 2:3",
+        "t": "When Herod the king had heard [these things], he was troubled, and all Jerusalem with him."
+      },
+      {
+        "v": 4,
+        "ref": "Matthew 2:4",
+        "t": "And when he had gathered all the chief priests and scribes of the people together, he demanded of them where Christ should be born."
+      },
+      {
+        "v": 5,
+        "ref": "Matthew 2:5",
+        "t": "And they said unto him, In Bethlehem of Judaea: for thus it is written by the prophet,"
+      },
+      {
+        "v": 6,
+        "ref": "Matthew 2:6",
+        "t": "And thou Bethlehem, [in] the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel."
+      },
+      {
+        "v": 7,
+        "ref": "Matthew 2:7",
+        "t": "Then Herod, when he had privily called the wise men, inquired of them diligently what time the star appeared."
+      },
+      {
+        "v": 8,
+        "ref": "Matthew 2:8",
+        "t": "And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found [him], bring me word again, that I may come and worship him also."
+      },
+      {
+        "v": 9,
+        "ref": "Matthew 2:9",
+        "t": "When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was."
+      },
+      {
+        "v": 10,
+        "ref": "Matthew 2:10",
+        "t": "When they saw the star, they rejoiced with exceeding great joy."
+      }
+    ]
+  },
+  {
+    "id": "08_house_gifts",
+    "part": "Later · Matthew 2",
+    "ref": "Matthew 2:11-12 (KJV PCE)",
+    "audioFile": "audio/08_house_gifts.mp3",
+    "verses": [
+      {
+        "v": 11,
+        "ref": "Matthew 2:11",
+        "t": "And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh."
+      },
+      {
+        "v": 12,
+        "ref": "Matthew 2:12",
+        "t": "And being warned of God in a dream that they should not return to Herod, they departed into their own country another way."
+      }
+    ]
+  }
+]</script>
+</body>
+</html>

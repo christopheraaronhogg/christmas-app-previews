@@ -1,0 +1,83 @@
+[
+  {
+    "id": "lainey-wish",
+    "title": "Lainey's Christmas Wish",
+    "status": "wrapped",
+    "recipient": "Lainey",
+    "age": 4,
+    "ribbon": "berry-gold",
+    "section": "girls"
+  },
+  {
+    "id": "daisy-wish",
+    "title": "Daisy's Christmas Wish",
+    "status": "wrapped",
+    "recipient": "Daisy",
+    "age": 4,
+    "ribbon": "honey-sage",
+    "section": "girls"
+  },
+  {
+    "id": "kinsley-wish",
+    "title": "Kinsley's Christmas Wish",
+    "status": "wrapped",
+    "recipient": "Kinsley",
+    "age": 10,
+    "ribbon": "midnight-gold",
+    "section": "girls"
+  },
+  {
+    "id": "nativity-harmony",
+    "title": "The Birth of Christ",
+    "status": "playable",
+    "path": "./games/nativity-harmony/index.html",
+    "cover": "./games/nativity-harmony/art/06_bethlehem.jpg",
+    "subtitle": "Luke 2 & Matthew 2 · 8 Interactive Diorama Chapters",
+    "ages": "Ages 4–10+",
+    "section": "ready"
+  },
+  {
+    "id": "bramblewood",
+    "title": "Bramblewood",
+    "status": "coming_soon",
+    "subtitle": "Cozy Woodland Adventure",
+    "ages": "Ages 4–10+",
+    "cover": "./forest.webp",
+    "section": "ready"
+  },
+  {
+    "id": "mom-wish",
+    "title": "Mom",
+    "recipient": "Mom",
+    "status": "open",
+    "section": "family"
+  },
+  {
+    "id": "dad-wish",
+    "title": "Dad",
+    "recipient": "Dad",
+    "status": "open",
+    "section": "family"
+  },
+  {
+    "id": "aunts-wish",
+    "title": "Aunts",
+    "recipient": "Aunts",
+    "status": "open",
+    "section": "family"
+  },
+  {
+    "id": "uncles-wish",
+    "title": "Uncles",
+    "recipient": "Uncles",
+    "status": "open",
+    "section": "family"
+  },
+  {
+    "id": "cousins-wish",
+    "title": "Cousins",
+    "recipient": "Cousins",
+    "status": "open",
+    "section": "family"
+  }
+]

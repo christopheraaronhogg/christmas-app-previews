@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#062531">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Hogg Family Arcade</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mic" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4m-4 0h8"/></symbol>
+    <symbol id="camera" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M2 15q-1-7 10-7t10 7l-5 1-1-4q-4-1-8 0l-1 4z"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+    <symbol id="present" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M2 8h20v4H2zM12 21V8C0 8 6-5 12 8c6-13 12 0 0 0Z"/></symbol>
+    <symbol id="key" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="m12 12 10 10m-5-5 3-3m0 6 2-2"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol>
+  </svg>
+  <div class="sky" aria-hidden="true"></div>
+  <div id="loading" role="status">Opening the toy chest…</div>
+  <main hidden>
+    <button id="chimes" class="round" aria-label="Gift chimes" aria-pressed="true" title="Gift chimes"><svg><use href="#sound"/></svg></button>
+    <header>
+      <div class="crown" aria-hidden="true">✦</div>
+      <h1>Hogg Family <em>Arcade</em></h1>
+      <button class="primary" id="join"><svg><use href="#mic"/></svg><span>Join Clubhouse Voice</span><span id="friends" aria-hidden="true"></span></button>
+    </header>
+    <section>
+      <h2>The Girls’ Christmas Wishes</h2>
+      <div class="shelf" id="girls"></div>
+    </section>
+    <section>
+      <h2>Ready to Play Right Now</h2>
+      <div class="shelf" id="ready"></div>
+    </section>
+    <details>
+      <summary><svg><use href="#present"/></svg>Family Wish Chest</summary>
+      <p>The girls go first. Then it’s your turn to dream up a game!</p>
+      <div id="family"></div>
+    </details>
+  </main>
+  <div id="stage" hidden>
+    <nav><button id="back"><svg><use href="#arrow"/></svg>Toy Chest</button><span></span></nav>
+  </div>
+  <dialog id="gate" aria-labelledby="gate-title">
+    <svg class="large"><use href="#key"/></svg>
+    <h3 id="gate-title">Family Clubhouse Key</h3>
+    <form>
+      <label for="passcode">Enter the family passcode once on this device.</label>
+      <input id="passcode" required type="password" autocomplete="current-password">
+      <button class="primary">Open the Toy Chest</button>
+    </form>
+    <p role="alert"></p>
+  </dialog>
+  <dialog id="wish" aria-labelledby="wish-title">
+    <div class="parcel"></div>
+    <h3 id="wish-title">Christmas Morning Magic!</h3>
+    <p></p>
+    <form method="dialog"><button class="primary">Got it!</button></form>
+  </dialog>
+  <dialog id="choose" aria-labelledby="choose-title">
+    <button class="close round" aria-label="Close">×</button>
+    <h3 id="choose-title">Who’s joining?</h3>
+    <p>Tap your friend to talk. Your camera starts off.</p>
+    <div id="people"></div>
+    <form hidden>
+      <input aria-label="Guest name" placeholder="Your name" maxlength="40" required autocomplete="given-name">
+      <button class="primary">Join Clubhouse Voice</button>
+    </form>
+    <p role="status"></p>
+  </dialog>
+  <aside id="call" hidden aria-label="Family clubhouse">
+    <button id="mini" aria-label="Expand clubhouse"></button>
+    <div class="expanded">
+      <div id="handle"><span>⠿</span> <strong>Clubhouse</strong> <span>⠿</span></div>
+      <div id="tiles"></div>
+      <div class="controls">
+        <button id="audio"><svg><use href="#mic"/></svg><span>Mic on</span></button>
+        <button id="video"><svg><use href="#camera"/></svg><span>Camera off</span></button>
+        <button id="minimize"><svg><use href="#minus"/></svg>Minimize</button>
+        <button id="leave"><svg><use href="#phone"/></svg>Leave</button>
+      </div>
+      <div id="notice" role="status"></div>
+      <button id="hear" hidden>Tap to hear everyone</button>
+    </div>
+  </aside>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+  "region": {
+    "city": "Jonesboro, Arkansas",
+    "county": "Craighead County",
+    "landmark": "Crowley's Ridge & Mississippi Alluvial Plain (Delta)",
+    "usdaZone": "7b / 8a (5°F–15°F annual minimum)",
+    "lastSpringFrost": "April 1–7",
+    "firstFallFrost": "Late October – November 1",
+    "growingSeasonDays": "180–215 days"
+  },
+  "radio": {
+    "noaa": {
+      "callsign": "WXJ51",
+      "frequencyMHz": "162.550 MHz",
+      "transmitterLocation": "Near Bono, AR (NWS Memphis)",
+      "craigheadSameCode": "005031",
+      "neighborSameCodes": [
+        { "county": "Craighead County, AR", "code": "005031" },
+        { "county": "Poinsett County, AR", "code": "005111" },
+        { "county": "Greene County, AR", "code": "005055" },
+        { "county": "Lawrence County, AR", "code": "005075" },
+        { "county": "Mississippi County, AR", "code": "005093" },
+        { "county": "Cross County, AR", "code": "005037" },
+        { "county": "Jackson County, AR", "code": "005067" },
+        { "county": "Clay County, AR", "code": "005021" },
+        { "county": "Crittenden County, AR", "code": "005035" },
+        { "county": "Randolph County, AR", "code": "005121" },
+        { "county": "Woodruff County, AR", "code": "005147" },
+        { "county": "Dunklin County, MO", "code": "029069" },
+        { "county": "Pemiscot County, MO", "code": "029155" }
+      ]
+    },
+    "amateurRepeaters": [
+      { "callsign": "N5MOT", "output": "147.165 MHz", "input": "147.765 MHz", "tone": "Check local net", "role": "Primary Skywarn / Severe Weather Repeater" },
+      { "callsign": "W5JBR", "output": "146.610 MHz", "input": "146.010 MHz", "tone": "107.2 Hz", "role": "Jonesboro Amateur Radio Club (JARC) / ARES" },
+      { "callsign": "K5NEA", "output": "443.150 MHz", "input": "448.150 MHz", "tone": "107.2 Hz", "role": "Northeast Arkansas Radio Club (NARC) UHF" }
+    ]
+  },
+  "seismic": {
+    "zone": "New Madrid Seismic Zone (NMSZ) — southern arm over Reelfoot Rift",
+    "geology": "Mississippi Embayment has thick unconsolidated sand, silt, and clay that amplify seismic waves. Crowley's Ridge is an elevated wind-blown loess ridge running through the flat Delta.",
+    "liquefaction": "Saturated loose Delta sands and silts lose shear strength during strong shaking, causing sand blows, ground fissuring, and lateral spreading.",
+    "bridges": "Bridges and approaches over drainage ditches, Cache River, and St. Francis River are highly vulnerable to lateral spreading and piling support loss — plan redundant routes without assuming low-lying river crossings stay passable."
+  },
+  "waterDisinfection": {
+    "source": "CDC & EPA Emergency Disinfection Guidelines",
+    "boilingMinutesLowElevation": 1,
+    "boilingMinutesHighElevation": 3,
+    "bleachRules": "Use ONLY regular unscented liquid sodium hypochlorite bleach (fresh, < 1 year old). Never use scented, splashless, or color-safe bleach.",
+    "bleach6PercentDropsPerGallonClear": 8,
+    "bleach825PercentDropsPerGallonClear": 6,
+    "cloudyMultiplier": 2,
+    "waitMinutes": 30,
+    "recheckNote": "Water should have a slight chlorine odor after 30 minutes; if not, repeat dose once and wait another 15 minutes.",
+    "localAgRunoffWarning": "Northeast Arkansas Delta ditches and ponds adjacent to row-crop fields (rice, soybeans, cotton) carry agricultural herbicide/pesticide runoff. Boiling kills biological pathogens ONLY and does NOT remove chemical runoff — use activated carbon filtration after sediment pre-filtering, or prioritize rainwater catchment and upland Crowley's Ridge sources."
+  },
+  "gardeningCalendar": {
+    "source": "University of Arkansas Cooperative Extension (MP422 baseline)",
+    "springEarlyFebMar": ["English peas", "Carrots", "Broccoli", "Cabbage", "Radishes", "Spinach", "Irish potatoes", "Onions"],
+    "springMidAprMay": ["Tomatoes", "Peppers", "Squash", "Cucumbers", "Snap & pole beans", "Sweet corn", "Sweet potatoes", "Southern peas / cowpeas", "Okra"],
+    "summerJulAug": ["Fall tomatoes", "Fall sweet corn", "Bush beans", "Summer squash", "Cucumbers"],
+    "fallAugSep": ["Collards", "Turnips", "Mustard greens", "Kale", "Spinach", "Lettuce", "Radishes", "Garlic (Oct)"]
+  },
+  "wildEdiblesAndHazards": {
+    "crowleysRidgeEdibles": [
+      { "name": "American Persimmon (Diospyros virginiana)", "season": "Sep–Nov", "note": "Field edges & Ridge slopes. Eat ONLY when completely soft, mushy, and fallen ('frost-kissed'); unripe fruit is intensely astringent." },
+      { "name": "Muscadine Grapes (Vitis rotundifolia)", "season": "Aug–Oct", "note": "Thick-skinned native wild grapes on wooded slopes and thickets." },
+      { "name": "Black Walnut (Juglans nigra)", "season": "Sep–Nov", "note": "Moist bottomlands & lower Ridge slopes. High-calorie, protein-rich nut meat inside dark hull." },
+      { "name": "Pawpaw (Asimina triloba)", "season": "Aug–Sep", "note": "Shaded moist creek bottoms and ravines along Crowley's Ridge; North America's largest native edible fruit." },
+      { "name": "Hickory Nuts & Pecans", "season": "Oct–Nov", "note": "Dense fat and protein staple across upland hardwoods." },
+      { "name": "Elderberry (Sambucus canadensis)", "season": "Jul–Sep", "note": "Ripe dark purple-black berries ONLY, cooked before eating (raw stems, leaves, and unripe green berries are toxic)." }
+    ],
+    "foragingRule": "Never forage near sprayed agricultural fields, drainage ditches, or busy roadsides. Always confirm 100% positive ID and landowner/public-land permission.",
+    "venomousSnakes": [
+      { "name": "Eastern Copperhead", "id": "Tan/copper body with dark hourglass ('Hershey's Kiss') side crossbands; juveniles have bright yellow-green tail tip. Camouflages in Ridge leaf litter." },
+      { "name": "Northern Cottonmouth (Water Moccasin)", "id": "Heavy dark brown/black body in swamps, sloughs, bayous, and ditches; flashes stark white inner mouth when threatened." },
+      { "name": "Timber Rattlesnake", "id": "Heavy-bodied woodland snake with dark jagged crossbands, rust dorsal stripe, and dark tail ending in a rattle." }
+    ],
+    "snakebiteProtocol": {
+      "do": ["Call 911 or get to the nearest hospital immediately", "Keep victim calm and still", "Keep bitten limb at or slightly below heart level", "Remove rings, watches, and tight clothing before swelling starts", "Take a distant photo ONLY if safe"],
+      "dont": ["NEVER apply a tourniquet or constriction band", "NEVER cut or slice the wound", "NEVER try to suck out venom", "NEVER apply ice or immerse in cold water", "NEVER give alcohol or caffeine"]
+    },
+    "brownRecluse": {
+      "range": "Arkansas is in the heart of the brown recluse range (woodpiles, boots, gloves, closets, attics, stacked boxes).",
+      "id": "Light tan/yellow-brown spider with a dark violin marking pointing toward the abdomen.",
+      "firstAid": "Wash thoroughly with mild soap and water, apply cool cloth-wrapped compress (15 min/hr), elevate limb, and contact a doctor or Poison Control (1-800-222-1222). Do not cut or home-drain lesions."
+    },
+    "waterHemlock": {
+      "warning": "DEADLY — Most violently toxic native plant in North America (cicutoxin neurotoxin). Grows 3–6+ ft in wet ditches, marshes, and stream banks; hollow purple-streaked stems, toothed fern-like leaves, white umbrella flower clusters. Frequently mistaken for wild carrot or parsnip. Even a tiny nibble can trigger fatal seizures within 15–60 minutes — CALL 911 IMMEDIATELY, do not induce vomiting unless instructed by Poison Control."
+    },
+    "poisonControl": "1-800-222-1222"
+  }
+}

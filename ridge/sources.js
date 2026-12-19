@@ -1,0 +1,27 @@
+const references=[
+ ['NWS Memphis · WXJ51 coverage','www.weather.gov/meg/jonesboronwr'],
+ ['USGS · New Madrid','www.usgs.gov/programs/earthquake-hazards/new-madrid-seismic-zone'],
+ ['CDC · After an earthquake','www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html'],
+ ['NWS · Tornado shelter','www.weather.gov/pub/pnstornadosafety'],
+ ['CDC · Chain saw safety','www.cdc.gov/natural-disasters/safety/chain-saw-safety.html'],
+ ['Red Cross · Frozen pipes','www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html'],
+ ['EPA · Bleach doses and boiling','www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water'],
+ ['CDC · Water disinfection','www.cdc.gov/water-emergency/about/'],
+ ['CDC · Storage','www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html'],
+ ['CDC · Rainwater','www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html'],
+ ['Arkansas Extension · MP422','www.uaex.uada.edu/publications/pdf/MP422.pdf'],
+ ['FoodSafety.gov · Power loss','www.foodsafety.gov/blog/winter-weather-food-safety'],
+ ['NCHFP · Canning','nchfp.uga.edu/how/can/general-information/recommended-canners/'],
+ ['CDC · Outage safety','www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html'],
+ ['CDC · Carbon monoxide','www.cdc.gov/carbon-monoxide/about/index.html'],
+ ['Red Cross · Severe bleeding','www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external'],
+ ['Red Cross · Tourniquets','www.redcross.org/take-a-class/resources/articles/how-to-apply-a-tourniquet'],
+ ['Red Cross · Burns','www.redcross.org/take-a-class/resources/learn-first-aid/burns'],
+ ['WHO · Oral rehydration','www.who.int/news-room/questions-and-answers/item/cholera-outbreaks'],
+ ['CDC · Heat illness','www.cdc.gov/niosh/heat-stress/about/illnesses.html'],
+ ['CDC · Cold injury','www.cdc.gov/winter-weather/prevention/'],
+ ['CDC · Snakebite','www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html'],
+ ['Poison Control · Brown recluse','www.poison.org/articles/brown-recluse-spider-bites'],
+ ['CDC · Water hemlock','www.cdc.gov/mmwR/preview/mmwrhtml/00026056.htm']
+]
+export const about='<article class="read copy"><h1>Offline setup & sources</h1><p>Open over HTTPS. Choose Install app or Share → Add to Home Screen. Open the installed copy online, wait for Offline Ready ✓, then test reopening in airplane mode. Check each phone separately. Browser cleanup or low storage can remove downloads and saved entries.</p><p>Emergency calls require service. This reference cannot monitor alerts, diagnose illness or replace trained help. Keep a paper contact card and check radio settings and plans regularly.</p><h3>Field references</h3><p>Local details come from the supplied Jonesboro research file. The manual works offline. These optional original publications require internet access.</p><ul>'+references.map(([name,url])=>'<li><a target="_blank" rel="noreferrer" href="https://'+url+'">'+name+'</a></li>').join('')+'</ul></article>'
