@@ -1,0 +1,416 @@
+{
+  "id": "austere-medicine",
+  "number": "08",
+  "title": "Austere First Aid, Hygiene & Arkansas Field Medicine",
+  "subtitle": "Life-Saving Trauma Care, Infection Control, Pediatric Illness & Regional Hazards When EMS Is Delayed",
+  "summary": "Equips a Jonesboro and Crowley's Ridge household to stabilize life-threatening trauma, prevent wound sepsis, manage severe pediatric dehydration and Arkansas heat or winter emergencies, identify and respond to regional venomous wildlife and tick-borne diseases, and operate a disciplined four-tier family medical kit when roads, power, or emergency services are disrupted for days or weeks.",
+  "scripture": [
+    {
+      "ref": "Luke 10:34",
+      "text": "And went to [him], and bound up his wounds, pouring in oil and wine, and set him on his own beast, and brought him to an inn, and took care of him.",
+      "application": "Compassionate stewardship in crisis combines immediate hands-on field stabilization—cleaning and binding wounds—with sustained follow-through and transport to definitive care when available."
+    },
+    {
+      "ref": "Psalms 147:3",
+      "text": "He healeth the broken in heart, and bindeth up their wounds.",
+      "application": "In severe emergencies, calm presence and methodical physical care reflect the Lord's mercy toward frightened children, injured family members, and vulnerable neighbors."
+    },
+    {
+      "ref": "Proverbs 17:22",
+      "text": "A merry heart doeth good [like] a medicine: but a broken spirit drieth the bones.",
+      "application": "Steady, encouraging household leadership lowers panic and stress hormones during prolonged grid-down illness or injury, helping patients rest, hydrate, and recover."
+    }
+  ],
+  "sections": [
+    {
+      "id": "march-trauma-protocol",
+      "heading": "1. Immediate Life-Threatening Trauma: The MARCH Protocol",
+      "lead": "Catastrophic arterial bleeding kills in 2 to 5 minutes—long before an ambulance can cross damaged Craighead County roads or ice-blocked bridges. Work the CoTCCC MARCH sequence in exact order so you stop what kills fastest first.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "During a major New Madrid Seismic Zone earthquake, severe tornado, chainsaw cleanup after an ice storm, or structural collapse, normal EMS response in Jonesboro can be delayed from minutes to hours. Under these austere conditions, household responders must abandon haphazard bandaging and follow the Committee on Tactical Combat Casualty Care (CoTCCC) MARCH algorithm: Massive Hemorrhage, Airway, Respiration, Circulation, and Hypothermia Prevention. The order is rigid because an unchecked femoral or brachial arterial bleed drains lethal blood volume before an airway obstruction or shock can even be evaluated. Before touching a casualty, take three seconds to scan for immediate scene hazards—live downed Entergy or Craighead Electric lines, shifting masonry, gas leaks, or secondary collapse—and pull on nitrile gloves if within reach."
+        },
+        {
+          "type": "steps",
+          "title": "Massive Hemorrhage Control: Direct Pressure, Wound Packing & Tourniquets",
+          "items": [
+            "Identify life-threatening bleeding immediately: bright-red pulsatile spurting, steady pooling of dark blood that quickly soaks through clothing, blood loss exceeding roughly half a soda can (150–200 mL) and still actively flowing, or a partial/complete limb amputation.",
+            "Apply immediate, forceful direct pressure straight onto the bleeding vessel using gauze or a clean cloth while another helper retrieves your trauma kit. Do not lift the dressing to 'peek'—peeking rips away fragile early clots.",
+            "For life-threatening extremity (arm or leg) hemorrhage that does not stop immediately with direct pressure—or when working alone under active danger—apply a CoTCCC-recommended windlass tourniquet (such as a CAT Gen 7 or SOFTT-W). Place it 'high and tight' over clothing if the exact bleeding point cannot be seen, or directly on bare skin 2 to 3 inches above the wound (NEVER over a knee, elbow, wrist, or ankle joint, and empty pockets beneath the strap first).",
+            "Pull the tourniquet strap as tight as physically possible before turning the windlass; slack in the band is the #1 cause of tourniquet failure. Twist the windlass rod until bright-red bleeding completely stops and the distal pulse disappears—this will be severely painful for a conscious casualty, which is expected and must not stop you from tightening.",
+            "Lock the windlass securely in the clip, fasten the time strap over it, and write the exact application time (e.g., '14:22') on the strap and the casualty's forehead with a permanent marker. If bleeding continues despite maximum tightening, apply a second tourniquet directly side-by-side above the first. NEVER loosen or remove a properly applied tourniquet in the field without direct medical guidance.",
+            "For junctional wounds where a tourniquet cannot fit (groin, armpit/axilla, neck base, buttock, or deep scalp/torso laceration), expose the wound, wipe away pooled blood to locate the bleeding cavity, and pack hemostatic Z-fold gauze (QuikClot Combat Gauze or Celox) or plain sterile rolled gauze tightly right down to the bone/bleeding vessel using continuous finger-over-finger pressure.",
+            "Once the cavity is packed firm and mounded slightly above skin level, hold uninterrupted, heavy manual pressure for a minimum of 3 full minutes with hemostatic gauze (or 10 full minutes with plain sterile gauze), then lock it down tightly with an elastic pressure bandage (Israeli or OLAES wrap)."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Airway, Respiration, Circulation & Trauma Hypothermia Prevention",
+          "items": [
+            "AIRWAY (A): Check responsiveness. If the casualty is talking clearly, their airway is open. If unconscious and snoring or gurgling, sweep out visible vomit, broken teeth, or mud only if clearly seen, then open the airway with a gentle head-tilt/chin-lift (or jaw-thrust without tilting the neck if a fall, vehicle crash, or head/spine injury is suspected). Roll an unconscious, breathing casualty into the lateral recovery position (on their side, lower arm extended, top knee bent to stabilize, head tilted slightly down so fluids drain out of the mouth).",
+            "RESPIRATION (R): Expose and inspect the entire chest, armpits, and back (from navel to collarbones—never miss an exit wound on the back). Any penetrating chest wound that bubbles, sucks air, or bleeds frothily is an open pneumothorax ('sucking chest wound'). Wipe blood/sweat away swiftly and slap a commercial vented chest seal centered over the hole at the end of the casualty's exhalation. If no commercial seal is available, tape a square of heavy plastic (Ziploc bag or sterile packaging) on three sides only so the untaped bottom edge acts as a one-way flutter valve. Watch for tension pneumothorax—worsening gasping, severe anxiety, blue lips, or bulging neck veins—and briefly lift ('burp') an unvented seal to let trapped pressure hiss out before resealing.",
+            "CIRCULATION & SHOCK (C): Re-check every tourniquet and pressure dressing to confirm bleeding has not resumed. Assess for hemorrhagic shock: pale, cool, clammy skin; rapid weak/thready wrist pulse (>100–120 beats/min in adults); rapid shallow breathing; intense thirst; restlessness progressing to confusion or lethargy; and delayed nail-bed capillary refill (>2 seconds). Lay the casualty completely flat; if there is no head, spinal, chest, or pelvic/leg fracture, elevate the legs 8 to 12 inches. Do NOT give food or water to an unconscious casualty, anyone with penetrating abdominal trauma, or anyone who may need imminent surgery.",
+            "HYPOTHERMIA PREVENTION (H): Trauma casualties lose core heat catastrophically even on a mild 70°F–80°F Arkansas afternoon because blood loss shuts down metabolic heat production, triggering the 'lethal triad' of hypothermia, metabolic acidosis, and coagulopathy (below 95°F / 35°C, blood clotting enzymes fail and bleeding accelerates). Immediately slide insulated material UNDER the casualty (folded cardboard, foam sleeping pad, heavy blankets) to stop rapid conductive heat drain into concrete or soil, strip soaked clothing, and wrap dry blankets plus a windproof/Mylar vapor barrier OVER the entire body and head."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "MARCH Rapid Trauma Reference & Failure-Mode Matrix",
+          "headers": ["Phase", "Primary Lethal Threat", "Target Intervention", "Critical Failure Mode to Avoid"],
+          "rows": [
+            ["M — Massive Hemorrhage", "Arterial exsanguination (fatal in 2–5 min)", "Direct pressure; CAT/SOFTT-W tourniquet 2–3 in above limb bleed + time marked; deep wound packing + 3–10 min firm hold for junctional bleeds", "Leaving slack in tourniquet band; placing over a joint; using belts/shoelaces/counterfeit Amazon TQs; lifting gauze to 'peek'"],
+            ["A — Airway", "Tongue relaxation, blood, vomit, or debris obstruction", "Head-tilt/chin-lift (jaw-thrust if C-spine trauma); lateral recovery position for unconscious breathing casualty", "Leaving an unconscious trauma victim flat on their back where tongue or vomit silently blocks airflow"],
+            ["R — Respiration", "Open chest wound progressing to tension pneumothorax", "Check front AND back of torso; apply vented chest seal on exhalation (or 3-sided taped plastic)", "Forgetting to check the back for an exit wound; taping a non-vented improvised plastic sheet on all 4 sides without burping"],
+            ["C — Circulation", "Hemorrhagic shock & occult internal bleeding", "Re-verify all bleeds stopped; lay flat, elevate legs 8–12 in if safe; monitor pulse, skin, mental status q10–15 min", "Waiting for low blood pressure before treating shock—rapid weak pulse, pale clammy skin, and anxiety appear much earlier"],
+            ["H — Hypothermia", "Trauma lethal triad (clotting failure below 95°F)", "Insulate UNDER casualty (cardboard/pad) AND OVER casualty (dry blankets + tarp/Mylar); strip wet clothing", "Covering only the top of a casualty lying on cold ground or skipping warmth because the outside air feels mild"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Jonesboro Definitive Trauma Anchors & Post-Quake Access",
+          "text": "Craighead County is anchored by two Level III Trauma Centers: St. Bernards Medical Center (225 E. Washington Ave., Emergency entrance on South Church St.; 870-972-4100) and NEA Baptist Memorial Hospital (4800 E. Johnson Ave.; 870-936-1000). After a major New Madrid earthquake or severe ice storm, expect overpasses, Highway 63/I-555 approaches, and low-lying Delta drainage-ditch bridges to be obstructed or compromised by lateral spreading and downed trees. Pre-identify upland Crowley's Ridge surface routes to both campuses and keep a physical county road map in every vehicle."
+        }
+      ]
+    },
+    {
+      "id": "austere-wound-care-burns",
+      "heading": "2. Austere Wound Care, Infection Firewall & Thermal Burns",
+      "lead": "When antibiotics and surgical suites are hours or days away, aggressive high-pressure irrigation with potable water and strict refusal to close dirty wounds are your primary defense against lethal sepsis.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "In a prolonged disaster, small cuts from clearing storm debris, splintered lumber, rusted fencing, or kitchen accidents routinely turn into limb- or life-threatening infections if mishandled. Wilderness Medical Society (WMS) clinical guidelines establish a single overriding rule for wound decontamination: mechanical flushing volume and pressure—not harsh chemicals—determines whether bacteria are cleared before they multiply. Potable drinking water (or water boiled for 1 minute and cooled to body temperature) is clinically as effective as sterile normal saline for wound irrigation. Conversely, pouring full-strength hydrogen peroxide, rubbing alcohol, or undiluted povidone-iodine directly into an open wound destroys healthy fibroblasts and white blood cells, leaving dead tissue inside the wound bed that actually feeds bacterial growth. Save skin antiseptics strictly for cleaning intact skin surrounding the wound edges."
+        },
+        {
+          "type": "steps",
+          "title": "High-Pressure Wound Irrigation & Closure Decision Protocol",
+          "items": [
+            "Control active bleeding first with gentle direct pressure, wash your hands thoroughly for 20 seconds, and put on clean nitrile gloves.",
+            "Prepare irrigation fluid: use clean potable water, boiled-and-cooled water, or homemade isotonic saline (1 liter boiled water + 1.5 level teaspoons [~9 grams] non-iodized salt, cooled). Plan on at least 100 to 500 mL of fluid per centimeter of wound length—more for soil, grease, or sawdust contamination.",
+            "Generate 6 to 15 PSI of irrigation pressure (WMS target to dislodge bacteria without shredding tissue): draw water into a 35-mL syringe fitted with an 18-gauge or 19-gauge plastic angiocatheter tip (produces ~8 PSI at full thumb force). If you lack a syringe, fill a clean heavy-duty quart freezer bag with potable water, prick one tiny pinhole with a flame-sterilized needle, and squeeze firmly 1 to 2 inches from the wound bed.",
+            "Irrigate systematically from the deepest center of the wound outward across all pockets, lifting flaps gently with clean tweezers to remove visible gravel, wood splinters, or cloth fibers. Wear eye protection so contaminated splash-back cannot hit your eyes.",
+            "Apply the Austere Closure Firewall: NEVER close (with Steri-Strips, butterfly bandages, skin glue, or sutures) any puncture wound, animal or human bite, crush injury, visibly dirty/soil-contaminated cut, deep hand or foot wound, or any wound older than 6 to 12 hours. Trapping anaerobic bacteria inside a sealed pocket breeds abscesses, tetanus, and necrotizing infection. Leave high-risk wounds OPEN to drain freely.",
+            "For clean, fresh (<6 hours), shallow, straight-edged cuts on low-tension skin after thorough irrigation, dry the surrounding skin, apply tincture of benzoin outside the margins if available, and approximate the edges loosely with Steri-Strips leaving 2–3 mm gaps between strips for drainage.",
+            "Dress wounds cleanly: for minor clean abrasions or closed cuts, apply a thin coat of plain petrolatum (Vaseline) or bacitracin ointment and cover with a sterile non-stick pad. For open/high-risk wounds left to drain, pack lightly with saline-dampened sterile gauze (never dry cotton balls, which shed fibers), cover with dry absorbent gauze, and change dressings every 12 to 24 hours (or immediately if soaked through)."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Monitoring every healing wound with objective markings prevents subtle infections from ambushing a tired caregiver. At the first dressing change, use a fine-tip permanent marker to trace the exact outer boundary of any skin redness around the wound and write the date and time beside the line. Check that ink border every 6 to 12 hours. Mild redness staying within 2 to 5 mm of clean wound edges during the first 48 hours can be normal healing inflammation, but redness advancing steadily beyond your Sharpie border—accompanied by escalating throbbing pain, spreading hardness (induration), localized heat, foul-smelling yellow/green pus, or red streaks climbing up the arm or leg toward the armpit or groin (lymphangitis)—means infection has breached local barriers. Once systemic sepsis signs appear (fever >101°F or abnormally low temperature <96.8°F, shaking chills, resting heart rate >100 bpm, breathing >22 breaths/min, dizziness, or new confusion), oral home care has failed and immediate evacuation to hospital IV antibiotics is mandatory."
+        },
+        {
+          "type": "steps",
+          "title": "Thermal & Scald Burn Care Protocol (Wood Stoves, Generators & Camp Cooking)",
+          "items": [
+            "Stop the burning process immediately: move the casualty away from heat, extinguish flames by stop-drop-and-roll or smothering with a wool/cotton blanket, and remove hot liquid-soaked clothing right away.",
+            "Cool the burn under cool (NOT ice-cold) running potable water for 10 to 20 full minutes—or apply clean cool-water compresses changed every 2 minutes if running water is scarce. Cooling halts thermal penetration into deeper dermis layers and markedly reduces pain. Stop cooling large burns (>10% body surface area) early if the patient begins shivering to avoid hypothermia.",
+            "Gently remove rings, bracelets, watches, belts, and tight boots from the affected limb immediately before rapid edema swells tissues around them. NEVER peel away melted synthetic fabric (polyester, nylon) that is stuck to burned skin—cut cleanly around it and leave adhered fragments for hospital debridement.",
+            "NEVER apply ice, butter, shortening, cooking oil, mayonnaise, toothpaste, or thick petroleum salves to a fresh acute burn; fats trap residual heat and invite severe bacterial colonization.",
+            "Protect intact blisters: NEVER intentionally pop or unroof large intact blisters in a non-sterile household or field setting—the intact blister roof is nature's sterile biological dressing. If a blister ruptures on its own, irrigate gently with clean water/saline, leave loose skin gently laid down or trim only completely dead ragged edges with sterilized scissors, apply plain bacitracin/petrolatum, and cover.",
+            "Cover cooled burns loosely with sterile non-stick dressings (Telfa pads, sterile gauze, or clean unrolled plastic cling wrap laid lightly—not tightly wrapped—for large burns awaiting transport). Separate burned fingers or toes individually with sterile gauze so raw surfaces cannot fuse together."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Wound & Burn Evacuation Triage Matrix",
+          "headers": ["Condition", "Key Field Assessment", "Austere Household Care", "Mandatory Hospital Evacuation Trigger"],
+          "rows": [
+            ["Clean Shallow Laceration (<6 hr)", "Straight edges, minimal dirt, bleeding controlled", "High-pressure potable irrigation (6–15 PSI); Steri-Strips with drainage gaps; clean daily dressing", "Gap cannot stay closed; numbness/tendon loss distal to cut; unverified tetanus (>5 yr for dirty, >10 yr for clean)"],
+            ["Puncture / Animal Bite / Dirty Wound", "Nail, splinter, dog/cat/rodent bite, soil/manure debris", "Aggressive 6–15 PSI irrigation; LEAVE OPEN to drain; damp-to-dry sterile gauze changes q12–24h", "ALL cat bites, deep hand/foot punctures, human bites, unknown animal (rabies risk), or any spreading redness"],
+            ["Spreading Cellulitis / Sepsis", "Redness advancing past Sharpie border; warmth, pus, red streaks", "Elevate limb, warm moist compresses only if draining abscess; document border times", "Lymphangitis red streaks, fever >101°F or <96.8°F, chills, HR >100, RR >22, confusion, rapid expansion"],
+            ["Thermal / Scald Burn", "Estimate area using patient's palm + fingers ≈ 1% TBSA", "Cool water 10–20 min; remove jewelry; leave intact blisters alone; loose sterile non-stick wrap", "Any burn >10% TBSA (adult) or >5% (child); ANY full-thickness (white/charred/leathery) burn; face, hands, feet, groin, major joints, circumferential limb/chest, electrical, chemical, or smoke inhalation"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Generator & Stove Burn + Carbon Monoxide Double Trap",
+          "text": "During Northeast Arkansas ice-storm outages, severe scalds from boiling water pots on camp stoves and contact burns from indoor propane/wood heaters surge alongside carbon monoxide (CO) poisoning. Never refuel a hot portable generator (gasoline vapor flash-burns are devastating), keep a 3-foot child exclusion zone around every stove and heater, and never run a generator inside a garage, carport, or within 20 feet of doors and windows."
+        }
+      ]
+    },
+    {
+      "id": "dehydration-gi-pediatrics",
+      "heading": "3. Dehydration, GI Illness, Pediatric Fever & Sanitation Firewall",
+      "lead": "After a grid or municipal water disruption, diarrheal dehydration kills young children far faster than starvation. Exact WHO Oral Rehydration Solution (ORS), strict weight-based fever dosing, and chlorine sanitation break household outbreaks.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "When municipal water pressure drops in Craighead County or families rely on hauled water and bucket sanitation, viral gastroenteritis (norovirus, rotavirus) and bacterial pathogens can sweep through an entire household inside 48 hours. Adults can often tolerate 24 hours of fluid loss, but toddlers and young children—such as a 3- or 4-year-old weighing 30 to 40 pounds—have a much higher surface-area-to-mass ratio and far smaller fluid reserves, allowing severe hypovolemic dehydration and electrolyte collapse to develop inside a single day. Plain water alone is poorly absorbed by an inflamed intestine, while fruit juice, soda, or full-strength sports drinks contain excess sugar that osmotically pulls even more water into the gut and worsens watery diarrhea. World Health Organization (WHO) Oral Rehydration Solution exploits the intestine's intact sodium-glucose cotransport pump, pulling water rapidly into the bloodstream even during active diarrhea."
+        },
+        {
+          "type": "steps",
+          "title": "Exact WHO Homemade Oral Rehydration Solution (ORS) & Administration",
+          "items": [
+            "Prefer pre-measured commercial WHO/UNICEF ORS packets (such as Trioral or Pedialyte powder packets) whenever stocked—they include potassium chloride and trisodium citrate in addition to sodium and glucose.",
+            "When packets are exhausted, mix the EXACT WHO emergency homemade recipe using calibrated measuring spoons (NEVER estimate with kitchen silverware): 1 full liter (4¼ cups) of clean or boiled-and-cooled drinking water + 6 level teaspoons of granulated white sugar + ½ level teaspoon of table salt.",
+            "Stir or shake thoroughly until every crystal dissolves completely. Perform a mandatory safety taste check before giving it to a child: the liquid should taste faintly sweet and NO SALTIER THAN TEARS. If it tastes noticeably salty, DUMP IT OUT and start over.",
+            "NEVER over-salt ORS—excess sodium causes dangerous hypernatremia, brain swelling, and seizures in young children. NEVER over-sugar ORS—excess sugar accelerates osmotic diarrhea. Slightly more water (dilute) is far safer than too concentrated.",
+            "Discard any unused homemade ORS after 24 hours at room temperature to prevent bacterial growth in the sugar-water solution; keep covered in a clean, labeled pitcher.",
+            "If the child or adult is actively vomiting, wait 10–15 minutes after vomiting stops, then administer tiny, disciplined micro-doses: 5 mL (1 teaspoon via oral syringe or spoon) every 1 to 2 minutes. Small steady sips bypass the stomach's stretch reflex that triggers repeat vomiting; never let a parched child gulp a full cup at once.",
+            "Continue breastfeeding infants on demand alongside ORS, and resume bland solid foods (rice, toast, bananas, applesauce, crackers, broth) as soon as vomiting subsides—starving a child prolongs gut lining recovery."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Pediatric Dehydration Staging (Infants, Toddlers & 4-Year-Olds)",
+          "headers": ["Clinical Sign", "Mild Dehydration (~3–5% loss)", "Moderate Dehydration (~6–9% loss)", "Severe Dehydration (≥10% — EMERGENCY)"],
+          "rows": [
+            ["Urine Output / Wet Diapers", "Slightly reduced; darker yellow urine", "Infants <6 wet diapers/24h; toddlers/4-yr-olds <3 voids/day or >6–8 hrs completely dry", "Zero urine for 8–12+ hours; completely dry diapers"],
+            ["Mouth, Tongue & Tears", "Slightly dry lips; tears still present when crying", "Sticky/dry mouth and tongue; noticeably few tears", "Parched/cracked mouth; crying with NO tears at all"],
+            ["Eyes & Soft Spot", "Normal appearance", "Mildly sunken eyes; mildly depressed fontanelle (infants)", "Deeply sunken eyes; markedly sunken infant fontanelle"],
+            ["Mental Status & Energy", "Alert, thirsty, restless", "Irritable, fussy, fatigued, drinks eagerly when offered", "Lethargic, limp, listless, hard to wake, or too weak to drink"],
+            ["Skin & Circulation", "Warm hands/feet; capillary refill <2 sec", "Cool fingers/toes; skin pinch flattens slowly; fast pulse", "Pale/cool/mottled hands and feet; skin tenting >2 sec; rapid weak pulse & fast breathing — EVACUATE IMMEDIATELY"]
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Fever itself is an immune defense, not the enemy—treat the child's comfort, pain, and willingness to drink fluids rather than obsessively forcing a thermometer back to 98.6°F. American Academy of Pediatrics (AAP) guidelines mandate strict WEIGHT-BASED dosing rather than age charts because two 4-year-olds can easily differ by 12 pounds. Always verify concentration on the bottle label and draw every liquid dose with a calibrated oral syringe—household kitchen teaspoons vary by more than 50% and cause preventable pediatric overdoses. NEVER give ibuprofen to infants under 6 months of age or to any severely dehydrated child (NSAIDs can injure under-perfused kidneys), NEVER give acetaminophen to an infant under 12 weeks without immediate physician evaluation (any rectal temperature ≥100.4°F / 38.0°C in an infant under 3 months is an immediate ER emergency), and NEVER give aspirin or bismuth subsalicylate (Pepto-Bismol) to children or teenagers because of Reye's syndrome risk. If a physician recommends alternating acetaminophen and ibuprofen for high, miserable fevers during an austere outage, maintain a written ink log with exact drug name, milligram/mL dose, and clock time for every dose so fatigued parents never double-dose."
+        },
+        {
+          "type": "table",
+          "title": "AAP Weight-Based Pediatric Fever & Pain Dosing Guardrails",
+          "headers": ["Medication", "Weight Formula", "Interval & 24-Hr Cap", "Standard U.S. Liquid Concentration & Critical Warnings"],
+          "rows": [
+            ["Acetaminophen (Tylenol / generic)", "10–15 mg/kg per dose (standard target: 15 mg/kg)", "Every 4–6 hours; MAX 5 doses/24 hr (max 75 mg/kg/day; adult cap 3,000–4,000 mg/day)", "Standard pediatric liquid is 160 mg / 5 mL. Check ALL combo cold/flu meds to avoid hidden duplicate acetaminophen (liver toxicity). No unsupervised dosing <3 months old."],
+            ["Ibuprofen (Advil / Motrin / generic)", "10 mg/kg per dose", "Every 6–8 hours; MAX 4 doses/24 hr (max 40 mg/kg/day)", "Children's suspension: 100 mg / 5 mL. Infant concentrated drops: 50 mg / 1.25 mL (DO NOT mix up concentrations!). NEVER <6 months old; avoid if severely dehydrated or actively vomiting."],
+            ["Aspirin / Bismuth Subsalicylate", "CONTRAINDICATED IN CHILDREN & TEENS", "Do not use under age 18 for viral illness/fever", "Risk of fatal Reye's syndrome (acute liver failure + brain swelling). Reserve strictly for adult use."]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Strict Household GI Sanitation Firewall (Stopping Norovirus & Cholera-Like Spread)",
+          "items": [
+            "Isolate the sick zone immediately: assign one dedicated bedroom/pallet and one dedicated bathroom or twin-bucket emergency toilet exclusively to the ill family member(s), plus one primary caregiver if household size allows.",
+            "Scrub hands with soap and running water for at least 20 full seconds after every caregiving contact, diaper change, or bucket emptying—alcohol-based hand sanitizers DO NOT reliably kill norovirus or C. difficile spores.",
+            "Disinfect vomit and fecal contamination on hard non-porous surfaces using CDC high-strength chlorine solution: 1,000 to 5,000 ppm (5 to 25 tablespoons of fresh regular unscented 5.25%–8.25% household bleach per 1 gallon of water). Wipe up bulk matter first with disposable towels wearing gloves, flood the surface with bleach solution, leave visibly wet for at least 5 full minutes, then rinse food-contact surfaces with clean water.",
+            "Segregate eating and drinking gear: the ill person uses a dedicated marked cup, spoon, and bowl washed last in hot soapy water followed by a sanitizing rinse (1 tablespoon bleach per gallon clean water, 1 minute immersion, air dry). Never allow a sick person to handle family food or shared drinking water taps for at least 48 hours after symptoms completely resolve.",
+            "Quarantine soiled bedding and clothes: wear gloves, carry without shaking (shaking aerosolizes viral particles), and wash separately on the hottest water cycle with detergent (or soak in diluted chlorine solution for colorfast whites) and dry completely in hot sun or high heat."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Weight-Conversion Quick Check for Your Medicine Chest",
+          "text": "To calculate kilograms quickly under stress, divide body weight in pounds by 2.2 (for example, a 35-lb 4-year-old weighs 15.9 kg: a 15 mg/kg acetaminophen dose is ~238 mg, or 7.5 mL of 160 mg/5 mL liquid; a 10 mg/kg ibuprofen dose is ~159 mg, or 7.5 mL of 100 mg/5 mL children's suspension). Pre-calculate and laminate each family member's exact current weight and mL doses inside the lid of your Tier 3 kit every 6 months."
+        }
+      ]
+    },
+    {
+      "id": "arkansas-environmental-emergencies",
+      "heading": "4. Arkansas Environmental Emergencies: Heatstroke, Hypothermia & Frostbite",
+      "lead": "Northeast Arkansas swings from 115°F Delta heat indexes in July to multi-week ice storms in January. Recognizing altered mental status in heatstroke and enforcing gentle core-first rewarming in hypothermia save lives.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "In Craighead County and the surrounding Mississippi Alluvial Plain, summer air temperatures of 95°F to 102°F combine with heavy rice-country evapotranspiration to push heat indexes past 110°F–120°F. When a derecho, tornado, or summer substation failure strips away air conditioning and families are hauling generator fuel or clearing limbs outdoors, heat illness escalates rapidly. The single most decisive clinical line in all of environmental medicine separates Heat Exhaustion from Heatstroke: Central Nervous System (CNS) dysfunction. Heat exhaustion causes heavy sweating, headache, dizziness, nausea, weakness, and muscle cramps, but the patient remains mentally sharp and oriented. The moment a heat-stressed person develops confusion, slurred speech, staggering gait, irrational agitation, combativeness, hallucinations, seizures, or collapse—usually with a core temperature exceeding 104°F (40°C)—they are in life-threatening Heatstroke. NEVER rely on 'dry hot skin' to diagnose heatstroke: exertional heatstroke victims in humid Arkansas summers are frequently drenched in sweat right up to the moment their brain and kidneys begin to cook."
+        },
+        {
+          "type": "steps",
+          "title": "Heatstroke Emergency Protocol: 'Cool First, Transport Second'",
+          "items": [
+            "Call 911 immediately, move the victim out of direct sun, strip outer clothing down to underwear, and BEGIN AGGRESSIVE COOLING ON THE SPOT BEFORE MOVING THEM—every minute above 104°F destroys brain, liver, kidney, and gut linings.",
+            "Gold Standard — Cold Water Immersion (CWI): if a stock tank, bathtub, kiddie pool, or shaded creek is immediately available, immerse the trunk and limbs in cold/ice water while holding the head and airway securely above water. Shivering or skin constriction will NOT block conductive cooling—water pulls heat roughly 25 times faster than air.",
+            "Field Gold Standard — TACO Method (Tarp-Assisted Cooling with Oscillation): when no tub is available, lay the patient semi-recumbent on a sturdy waterproof tarp with 2 to 4 helpers lifting the tarp perimeter like a hammock. Pour 10 to 20 gallons of cold water and ice slurry over the torso and legs while continuously oscillating/sloshing the tarp so fresh cold water constantly sweeps across the skin (achieves ~0.14°C/min rapid cooling).",
+            "No-Ice Backup — Continuous Evaporative Wet-Sheet Fanning: soak bedsheets or towels in the coolest water available, drape over the bare torso, keep continuously drenched, place cool packs against the neck, armpits, and groin, and fan aggressively (battery fan, cardboard, or vehicle breeze) to maximize evaporation.",
+            "Stop aggressive cold immersion once rectal temperature drops to 101°F–102°F (38.3°C–38.9°C)—or, without a rectal thermometer, after roughly 15 to 20 minutes of vigorous CWI/TACO when the casualty regains clear mental alertness and begins sustained shivering—so you do not overshoot into hypothermia.",
+            "NEVER force oral liquids into a confused, stumbling, or vomiting heatstroke casualty (high aspiration risk); wait for hospital IV fluids unless fully alert and clearly diagnosed with mild heat exhaustion only."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "On the opposite extreme, Northeast Arkansas sits squarely in the Mid-South freezing-rain corridor—proven by the catastrophic January 2009 ice storm that left rural Craighead County homes without power for weeks in sub-freezing temperatures. Hypothermia (core temperature below 95°F / 35°C) does not require sub-zero Arctic air; wet clothing, 40°F rain, wind, or sitting immobile inside an unheated 45°F house drains elderly adults and small children into dangerous hypothermia overnight. As core temperature drops from Mild (90°F–95°F: vigorous shivering, fumbles with buttons, apathy) to Moderate (82°F–90°F: shivering STOPS, slurred speech, stumbling, poor judgment, paradoxical undressing) and Severe (<82°F: unconscious, rigid muscles, barely detectable slow pulse and breathing), the heart becomes electrically irritable. Rough handling, vigorous rubbing, or standing a moderately/severely hypothermic patient upright can trigger lethal ventricular fibrillation (cardiac arrest)."
+        },
+        {
+          "type": "steps",
+          "title": "Hypothermia Gentle Core-First Rewarming & Frostbite Protocol",
+          "items": [
+            "Handle any moderately or severely hypothermic casualty EXCEEDINGLY GENTLY and keep them strictly horizontal—never let them stand or walk, never jostle them roughly, and never massage or rub their arms and legs.",
+            "Remove wet clothing (cut it off rather than wrestling limbs through sleeves) and build a complete 'Hypothermia Burrito Wrap': lay a waterproof tarp on the floor, add thick bottom insulation (foam pad, folded blankets, corrugated cardboard), place the casualty in dry wool/fleece layers and a dry hat inside a sleeping bag/blankets, and seal the outer tarp/Mylar layer to trap heat and stop convective wind loss.",
+            "Warm the CORE FIRST: place wrapped warm water bottles, chemical hand warmers wrapped in cloth, or warmed rice socks against the neck sides, armpits (axillae), chest, and groin—NEVER place bare scalding objects directly on cold numb skin (causes severe burns). Do NOT place a cold patient into a hot bath or hot shower (rapid peripheral vasodilation flushes cold acidic blood back to the heart, causing 'afterdrop' shock).",
+            "If—and ONLY if—the patient is fully awake, alert, and able to swallow safely, give frequent warm, sweet, non-alcoholic, non-caffeinated drinks (warm sugar water, sweet tea, warm cider, hot cocoa) and high-calorie simple carbohydrates to fuel internal shivering thermogenesis.",
+            "FROSTBITE GOLDEN RULE: distinguish reversible frostnip (pale/tingling superficial skin that stays soft and warms cleanly with no tissue loss) from true frostbite (waxy white, gray, or bluish hard/wooden skin with complete numbness). NEVER rewarm frostbitten fingers, toes, or feet if there is ANY chance the tissue could refreeze before reaching sustained warm shelter—freeze-thaw-refreeze injury causes catastrophic tissue necrosis.",
+            "When permanent warm shelter IS secured, rapidly rewarm frostbitten extremities in a circulating warm water bath maintained strictly between 98.6°F and 102.2°F (37°C–39°C)—verify with a thermometer or test on your own inner wrist so it feels comfortably warm, never hot—for 20 to 30 minutes until tissue turns pliable and flushed red/purple. Expect intense throbbing pain as blood returns (give ibuprofen 400–600 mg for adults if no contraindications, which also blocks prostaglandin tissue damage). NEVER rub frostbite with hands or snow, NEVER thaw over open fires/stoves/heaters, gently pat dry, place dry sterile gauze between each toe/finger, pad loosely, and elevate."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Arkansas Heat & Cold Emergency Diagnostic Matrix",
+          "headers": ["Emergency", "Hallmark Clinical Signs", "Immediate Priority Action", "Fatal Mistake to Avoid"],
+          "rows": [
+            ["Heat Exhaustion", "Heavy sweat, dizziness, nausea, cramps, weakness; MENTALLY CLEAR & ORIENTED; temp <104°F", "Move to shade/cool area, loosen clothing, cool wet cloths, sip WHO ORS/electrolytes, rest 24h", "Returning to heavy outdoor labor the same day (high relapse to heatstroke)"],
+            ["Heatstroke (EMERGENCY)", "CONFUSION, slurred speech, staggering, combativeness, seizure, or collapse; temp >104°F (may still sweat!)", "CALL 911 + COOL FIRST: cold-water immersion or TACO tarp slurry immediately until 101°F–102°F", "Waiting for EMS before cooling; assuming sweating rules out heatstroke; forcing fluids into a confused victim"],
+            ["Mild Hypothermia (90°F–95°F)", "Vigorous shivering, clumsy hands ('umbles': mumbles, fumbles, stumbles), alert", "Dry clothes, full ground-and-top wrap, warm sweet drinks, gentle calories, core heat packs", "Giving alcohol (vasodilates skin and accelerates heat loss) or leaving wet cotton against skin"],
+            ["Moderate/Severe Hypothermia (<90°F)", "Shivering STOPS, confusion, lethargy, slurred speech, unconsciousness, slow pulse/breathing", "Handle gently & keep horizontal; full insulated wrap + gentle core heat; prepare careful evacuation", "Rough movement, standing victim up, rubbing limbs, or hot shower/bath (triggers cardiac arrest)"],
+            ["Frostbite", "Waxy white/gray/blue hard frozen skin, complete numbness in digits, nose, ears, or cheeks", "Protect from trauma; ONLY thaw if zero refreeze risk in 98.6°F–102.2°F water bath 20–30 min; pad between digits", "Thawing then refreezing; rubbing skin; warming near woodstove/open fire (severe thermal burn on numb flesh)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arkansas-venom-ticks-toxins",
+      "heading": "5. Northeast Arkansas Venomous Wildlife, Tick Triad & Toxic Plants",
+      "lead": "Crowley's Ridge hardwood litter and Delta ditches harbor three venomous pit vipers, Brown Recluse and Black Widow spiders, deadly Rocky Mountain Spotted Fever ticks, and Water Hemlock. Memorize exact IDs and Poison Control (1-800-222-1222).",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "When storm recovery forces a Northeast Arkansas family to haul downed limbs along Crowley's Ridge, wade near drainage ditches, clear outbuildings, or forage woodpiles, biological hazards become immediate medical threats. Every venomous snake native to Craighead County is a pit viper whose hemotoxic/cytotoxic venom destroys local tissue and disrupts blood clotting—antivenom (CroFab or Anavip) in a hospital emergency department is the ONLY definitive cure, and outdated folk remedies like tourniquets or cutting the bite dramatically increase amputation risk. Equally urgent is the Arkansas Tick Triad: Arkansas consistently ranks among the highest-incidence states in the nation for Rocky Mountain Spotted Fever (RMSF) and Ehrlichiosis, and Lone Star tick bites have made Alpha-Gal red-meat allergy widespread across Northeast Arkansas. Every adult in the household should keep the national Poison Control number (1-800-222-1222) programmed in phones and written on the inside lid of the medical kit."
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Venomous Snakes, Spiders, Ticks & Toxic Plants",
+          "headers": ["Species / Hazard", "Positive Field ID & Local Habitat", "Primary Medical Threat", "Immediate Field Response"],
+          "rows": [
+            ["Eastern Copperhead (Agkistrodon contortrix)", "Tan/copper body with dark hourglass ('Hershey's Kiss') side crossbands; juveniles have bright yellow-green tail tip. Camouflages in Crowley's Ridge leaf litter, brush, and woodpiles.", "Painful swelling, tissue injury, coagulopathy (rarely fatal with care, serious in children)", "Call 911 / hospital immediately; keep calm & still; limb at/slightly below heart; remove rings/tight clothing; mark swelling edge q15–30m"],
+            ["Northern Cottonmouth / Water Moccasin (Agkistrodon piscivorus)", "Heavy dark brown/black body in Delta swamps, sloughs, bayous, and ditches; flashes stark white inner mouth when threatened.", "Severe tissue necrosis, swelling, coagulopathy", "Same exact pit-viper protocol—immediate hospital transport for antivenom; NEVER tourniquet, cut, suck, or ice"],
+            ["Timber Rattlesnake (Crotalus horridus)", "Heavy-bodied woodland snake with dark jagged crossbands, rust dorsal stripe, and dark tail ending in a rattle.", "High-volume potent venom; rapid swelling, shock, severe bleeding disorder", "Highest-priority 911 / trauma evacuation for antivenom; immobilize limb neutrally; zero folk remedies"],
+            ["Brown Recluse Spider (Loxosceles reclusa)", "Light tan/yellow-brown spider with dark violin marking pointing toward abdomen. Arkansas is heart of range: woodpiles, boots, gloves, closets, attics, stacked boxes.", "Localized dermonecrosis (slow-developing dark ulcer over days); rare systemic hemolysis in children", "Wash thoroughly with mild soap & water; cool cloth-wrapped compress 15 min/hr; elevate limb; call doctor or Poison Control (1-800-222-1222); NEVER cut or home-drain"],
+            ["Black Widow Spider (Latrodectus mactans)", "Glossy black bulbous abdomen with red/orange hourglass on underside; dark sheds, meter boxes, crawlspaces, woodpiles.", "Neurotoxic venom: severe muscle cramps, board-like abdominal pain, sweating, high blood pressure", "Wash with soap & water, cool compress, seek prompt medical evaluation (urgent for kids/elderly); call Poison Control 1-800-222-1222"],
+            ["American Dog Tick (Dermacentor variabilis)", "Brown tick with mottled white/cream markings on dorsal shield; grassy fields, trails, brush edges.", "ROCKY MOUNTAIN SPOTTED FEVER (RMSF): sudden high fever, severe headache, spotted rash starting on wrists/ankles (days 2–5)", "Fine-tip tweezer removal; ANY fever + headache/rash within 14 days = URGENT MEDICAL EMERGENCY requiring immediate doxycycline (all ages!)"],
+            ["Lone Star Tick (Amblyomma americanum)", "Aggressive reddish-brown tick; adult female has unmistakable single white dot ('lone star') on back; abundant in AR woods/brush.", "EHRLICHIOSIS (fever, headache, chills, confusion — urgent doxycycline) & ALPHA-GAL SYNDROME (delayed allergy 2–8 hrs after beef/pork/venison/dairy)", "Fine-tip tweezer removal; save tick taped to dated card; seek doxycycline urgently for post-bite fever; avoid mammalian meat/carry epinephrine if Alpha-Gal develops"],
+            ["Poison Ivy (Toxicodendron radicans)", "Compound leaves in clusters of 3 ('leaves of three'), glossy or dull, hairy climbing vines on Ridge trees and fence rows.", "Urushiol oil allergic contact dermatitis (weeping blisters, severe swelling); fatal airway edema if smoke is inhaled", "Scrub vigorously within 10–30 min with degreasing dish soap (or rubbing alcohol) + cool water + washcloth friction; NEVER burn vines"],
+            ["Water Hemlock (Cicuta maculata)", "3–6+ ft tall in wet Craighead ditches, marshes, stream banks; hollow purple-streaked stems, toothed fern-like leaves, white umbrella flower clusters (resembles wild carrot/parsnip).", "DEADLY CICUTOXIN NEUROTOXIN — most violently toxic native plant in North America; tiny nibble triggers fatal seizures in 15–60 min", "CALL 911 & Poison Control (1-800-222-1222) IMMEDIATELY; protect airway during seizures; do NOT induce vomiting unless instructed by Poison Control"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Verified Pit-Viper Snakebite DO & DON'T Protocol",
+          "items": [
+            "DO move calmly out of striking range—never waste time or risk a second bite trying to kill or capture the snake; take a distant zoom photo ONLY if completely safe.",
+            "DO call 911 or initiate immediate calm vehicle transport to St. Bernards or NEA Baptist Emergency Department. Notify Poison Control (1-800-222-1222) en route if phone service works.",
+            "DO keep the victim calm, reassured, and physically still (carry a bitten child rather than letting them walk) to slow lymphatic venom spread.",
+            "DO position the bitten limb comfortably at or slightly below heart level, and IMMEDIATELY remove all rings, watches, bracelets, tight sleeves, and boots before massive tissue swelling traps them.",
+            "DO gently wash the surface with soap and water, cover lightly with a clean dry dressing, and trace the leading edge of swelling/bruising with a pen plus clock time every 15 to 30 minutes to give ER doctors an exact progression rate.",
+            "DON'T EVER apply a tourniquet, constriction band, or tight pressure wrap—concentrating pit-viper venom in one limb guarantees catastrophic tissue death and amputation.",
+            "DON'T EVER cut or slice the fang marks, NEVER attempt to suck out venom by mouth or commercial 'extractor' pump (proven ineffective and increases tissue injury/infection), NEVER apply ice or immerse in cold water, and NEVER give alcohol, caffeine, aspirin, or ibuprofen."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "CDC Fine-Tip Tick Removal & Arkansas Post-Bite Surveillance",
+          "items": [
+            "Inspect every family member head-to-toe every evening after outdoor exposure—check scalp, behind ears, armpits, belly button, waistband, groin, and behind knees. Pre-treat field boots, socks, and pants with 0.5% permethrin spray (let dry completely before wearing; keep away from cats while wet) and use DEET or picaridin on exposed skin.",
+            "Grasp an attached tick with clean fine-tipped tweezers as close to the skin's surface as possible, squeezing gently across the mouthparts rather than the swollen abdomen.",
+            "Pull straight upward with steady, even pressure. NEVER twist, jerk, squeeze the engorged belly, or coat the tick in petroleum jelly, nail polish, rubbing alcohol, or a hot match—those irritants force the tick to regurgitate infectious saliva straight into the bloodstream.",
+            "If tiny dark mouthparts break off in the skin, try once gently with clean tweezers; if they do not come easily, leave them alone—the skin will expel them naturally and the headless mouthparts cannot continue transmitting bacteria.",
+            "Wash the bite site and your hands thoroughly with rubbing alcohol or soap and water. Tape the removed tick onto an index card labeled with the date, patient name, and body location so a doctor can identify the species if illness develops.",
+            "Watch closely for 14 to 21 days. If ANY sudden high fever, severe headache, muscle aches, nausea, or spotted rash (especially starting on wrists and ankles) develops after an Arkansas tick bite, treat it as an URGENT MEDICAL EMERGENCY and demand immediate empirical DOXYCYCLINE (CDC gold-standard first-line treatment for both adults and young children)—waiting for lab confirmation of RMSF can be fatal within days."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "RMSF & Water Hemlock: Zero-Delay Arkansas Red Lines",
+          "text": "Two local biological emergencies allow zero 'wait-and-see' delay: (1) Rocky Mountain Spotted Fever kills rapidly if doxycycline is not started within the first 5 days of fever—even if no rash has appeared yet or you never noticed the tick bite. (2) Water Hemlock growing along Craighead County ditches and creek banks can kill a child or adult within an hour from a single chewed stem or root—teach children never to put any white umbrella-flowered wild plant near their mouths, and call 911 plus Poison Control (1-800-222-1222) immediately on any suspected ingestion."
+        }
+      ]
+    },
+    {
+      "id": "orthopedics-dental-eye",
+      "heading": "6. Austere Orthopedics, Dental Trauma & Emergency Eye Flushing",
+      "lead": "Splinting in the position of function with strict before-and-after CSM checks prevents permanent nerve or limb loss, while rapid milk-storage of knocked-out teeth and 15-minute chemical eye flushes preserve lifelong function.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Falls on ice-glazed Jonesboro steps, shifting earthquake debris, chainsaw kickback, and flying sawdust or battery acid create non-lethal injuries that quickly become permanently disabling if mismanaged during delayed EMS access. In austere orthopedics, your mission is not to diagnose hairline fractures without an X-ray—treat any painful, swollen, deformed, or weight-intolerant limb as fractured until proven otherwise. Good splinting stops bone ends from shredding adjacent arteries and nerves, drastically cuts pain and internal bleeding, and allows safe transport. Equally important are rapid field protocols for teeth and eyes: an avulsed permanent tooth loses viability rapidly after 60 minutes outside its socket, and caustic chemicals splashed into the cornea cause irreversible blindness within seconds unless flushed continuously with huge volumes of clean water."
+        },
+        {
+          "type": "steps",
+          "title": "SAM / Improvised Splinting & Mandatory CSM Verification",
+          "items": [
+            "Expose the injured limb gently (cut away tight boots or sleeves if swelling is severe) and control any bleeding first. If bone protrudes through the skin (open/compound fracture), irrigate gently with clean potable water, cover the exposed bone with sterile moistened gauze, and DO NOT push the bone back inside.",
+            "Perform and record a BASELINE CSM check distal to the injury BEFORE touching or splinting: (C) Circulation — feel radial/pedal pulse or pinch a fingernail/toenail and confirm pink color returns in <2 seconds + check skin warmth; (S) Sensation — touch the fingers or toes lightly while patient looks away and confirm normal feeling; (M) Motion — ask patient to wiggle fingers or toes gently without forcing the broken bone.",
+            "Shape a rigid splint: fold a 36-inch SAM aluminum-foam splint into a structural 'C-curve' or 'T-fold' lengthwise (flat SAM splints bend easily; structural curves create girder-like strength), or improvise with tightly rolled heavy magazines, layered corrugated cardboard, or padded wooden slats.",
+            "Immobilize the joint ABOVE and the joint BELOW a broken long bone (or the bone above and below an injured joint) in the anatomical 'position of function': hand curled naturally around a soft rolled bandage with thumb slightly opposed, wrist angled slightly upward (~15°–20°), elbow bent ~90° in a sling-and-swathe, knee slightly flexed (~10°–15°), ankle at 90°.",
+            "Pad every bony prominence and hollow gap (wrist crease, ankle malleoli, palm, knee hollow) with soft cloth or gauze before wrapping with elastic bandage, cohesive wrap, or triangular cravats. Leave fingertips or toes exposed so you can visually monitor them.",
+            "Repeat the COMPLETE CSM CHECK immediately after wrapping, and re-check every 15 to 30 minutes as swelling progresses. If fingers/toes turn pale, blue, cold, numb, or tingly—or capillary refill exceeds 2 seconds—LOOSEN THE WRAP IMMEDIATELY and re-check."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Austere Dental Emergencies: Avulsed Teeth, Lost Fillings & Abscesses",
+          "items": [
+            "KNOCKED-OUT (AVULSED) PERMANENT TOOTH (60-Minute Golden Window): Locate the tooth immediately and pick it up ONLY by the white chewing CROWN—NEVER touch, wipe, or scrub the root, which destroys living periodontal ligament cells needed for reattachment. (Do NOT re-implant a knocked-out baby/primary tooth, as it can injure the developing adult tooth underneath.)",
+            "If visibly dirty, rinse the permanent tooth gently for no more than 5 to 10 seconds in clean saline, cold milk, or brief clean water—no soap, no scrubbing, no alcohol.",
+            "Best option: if the casualty is fully alert and cooperative, gently push the tooth straight back into its socket facing the right way and have them bite steadily on damp sterile gauze to hold it seated while traveling to a dentist or ER.",
+            "Storage backup (if re-implantation is impossible or patient is too young/injured): immerse the tooth immediately in cold whole milk, Hank's Balanced Salt Solution (Save-A-Tooth), or have a calm adult hold it tucked inside their cheek bathed in saliva. NEVER store an avulsed tooth in plain tap water (osmotic shock bursts root cells) or dry tissue.",
+            "LOST FILLING OR EXPOSED PAINFUL CAVITY: Rinse mouth gently with warm salt water (½ teaspoon salt in 8 oz warm clean water). To calm throbbing exposed dentin nerve pain, touch a TINY drop of clove oil (eugenol) on a cotton pellet directly onto the cavity floor—keep concentrated clove oil off gums, lips, and tongue to prevent chemical tissue burns—then pack temporarily with pharmacy zinc-oxide/eugenol temporary dental cement (e.g., Dentemp/Cavit) or softened orthodontic/paraffin wax. NEVER use household superglue, epoxy, or nail polish inside the mouth.",
+            "DENTAL ABSCESS RED FLAGS: Treat jaw pain with warm saltwater rinses and ibuprofen/acetaminophen only as a bridge. If facial or cheek swelling expands, fever develops, the patient cannot fully open their jaw (trismus), or swelling spreads under the tongue/floor of mouth or down the neck, evacuate IMMEDIATELY—deep neck space infection (Ludwig's angina) can close the airway rapidly."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Emergency Eye Chemical Flushing & Ocular Trauma Protocol",
+          "items": [
+            "CHEMICAL SPLASH (bleach, battery acid, lye/drain cleaner, pool shock, agricultural ammonia/fertilizer): Seconds determine sight versus blindness. Begin continuous flushing IMMEDIATELY with the nearest clean potable water or sterile eyewash—do not hunt for 'neutralizing' solutions.",
+            "Position the head tilted with the INJURED EYE LOWER than the uninjured eye. Hold the eyelids gently open with clean fingers and pour a steady, gentle stream from the inner corner (bridge of the nose) outward across the eye so chemical runoff drains away from the good eye.",
+            "Flush continuously for a minimum of 15 to 20 FULL MINUTES by the clock (extend to 30+ minutes for strong alkalis such as lye, lime, cement dust, or ammonia, which keep penetrating corneal tissue). Gently remove contact lenses during flushing if they do not float out.",
+            "LOOSE DEBRIS (sawdust, grit, ash): Flush gently from nose bridge outward with clean saline or water; NEVER let the patient rub the eye (rubbing grinds grit straight across the cornea). Never use tweezers on the eyeball surface.",
+            "IMPALED OBJECT OR SUSPECTED GLOBE RUPTURE (cut eyeball, distorted pupil, blood pooling in front of iris): NEVER pull out an embedded splinter, wire, or glass shard, and NEVER put pressure or ointment onto the eyeball. Tape a rigid protective shield (such as the cut bottom of a clean paper cup or commercial eye shield) resting strictly on the bony brow and cheekbone around the eye, lightly patch BOTH eyes to stop sympathetic movement of the injured eye, keep the head elevated ~30°, and transport urgently to an ER/ophthalmologist."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "tip",
+          "title": "Practice SAM Splint Folds Before Anyone Is Hurt",
+          "text": "Pull one 36-inch SAM splint out of your trunk kit on a quiet Saturday and practice folding a forearm 'sugar-tong' splint with a C-curve ridge and an ankle stirrup splint on a family member, checking radial/pedal pulses and capillary refill before and after. Five minutes of calm hands-on rehearsal eliminates fumbling in the dark."
+        }
+      ]
+    },
+    {
+      "id": "family-medical-kit-architecture",
+      "heading": "7. Tiered Family Medical Kit Architecture & Chronic Prescriptions",
+      "lead": "Never bury a tourniquet beneath cough drops. Organize supplies into four distinct functional tiers, build a resilient off-grid cooling plan for insulin and temperature-sensitive prescriptions, and run a written patient log.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Most household first-aid kits fail during real emergencies because they are disorganized plastic boxes stuffed with expired adhesive strips and half-used ointment tubes—missing the few high-leverage items that actually stop arterial bleeding, flush contaminated wounds, rehydrate a vomiting 4-year-old, or sustain a diabetic through a two-week July blackout. A serious family medical architecture divides supplies into four clearly labeled tiers by speed of need and clinical mission: Tier 1 (Immediate Trauma IFAK, reachable in under 15 seconds), Tier 2 (Household Wound, Burn & Orthopedic Trunk), Tier 3 (Illness, GI, Allergy & Pediatric Medicine Chest), and Tier 4 (Chronic Prescriptions, Cold-Chain Buffer & Documentation Binder). Buy trauma hardware—especially tourniquets and hemostatic gauze—exclusively from authorized medical distributors (such as North American Rescue, Rescue Essentials, or Dark Angel Medical), never unverified third-party marketplace listings where counterfeit plastic windlasses snap under real tension."
+        },
+        {
+          "type": "table",
+          "title": "Four-Tier Household Medical Kit Bill of Materials",
+          "headers": ["Tier & Storage Location", "Mission", "Core Mandatory Contents (Concrete Quantities)", "Inspection & Rotation Cadence"],
+          "rows": [
+            ["Tier 1: Trauma IFAK (Grab-and-Go Pouch, Kitchen Hook & Each Vehicle)", "Stop MARCH threats in <60 seconds", "1–2 genuine CAT Gen 7 or SOFTT-W tourniquets (pre-staged, Velcro clean); 2× Z-fold hemostatic gauze (QuikClot/Celox); 1× 4\" or 6\" Israeli/OLAES pressure bandage; 1× twin-pack vented chest seals (HyFin); trauma shears; 3 pairs nitrile gloves; black Sharpie; 2× Mylar thermal blankets", "Every 6 months (spring/fall clock change): verify seals intact, hemostatic expiration date, Velcro cleanliness"],
+            ["Tier 2: Wound, Burn & Ortho Trunk (Watertight Bin, Cool Closet)", "Prevent wound sepsis, manage burns, splints, dental & eye trauma", "2× 35-mL irrigation syringes + 18G/19G splash tips; 50× sterile 4×4 gauze pads; 6× sterile Kling rolls; 10× Telfa non-stick burn pads; Steri-Strips + benzoin swabs; bacitracin & plain petrolatum; chlorhexidine/povidone-iodine (skin prep only); 2× 36\" SAM splints + 4× ACE/cohesive wraps + 4× triangular cravats; fine-tip tick tweezers; 16-oz sterile eyewash; temporary dental kit (zinc-oxide/eugenol paste, clove oil, orthodontic wax); digital thermometer, manual BP cuff, pulse oximeter", "Every 6 months: test thermometer & pulse-ox batteries, check tape/adhesive tackiness, replace used sterile items"],
+            ["Tier 3: Illness, GI & Pediatric Chest (Child-Locked Cool Cabinet)", "Treat dehydration, fever, allergies & GI outbreaks", "20+ commercial WHO ORS packets + sealed backup salt/sugar + dedicated 1-L pitcher & level measuring spoons; calibrated 1/5/10-mL oral syringes; weight-based pediatric & adult acetaminophen + ibuprofen (liquid + chewable + caplets) + laminated current-weight dosing card; diphenhydramine (Benadryl) & cetirizine; 1% hydrocortisone cream + calamine; loperamide (adults only—never bloody diarrhea); bismuth subsalicylate (adults only); fresh regular unscented bleach (rotate every 6–12 mo) for GI disinfection", "Every 6 months: rotate liquid meds & bleach; re-weigh every child and update laminated dosing card"],
+            ["Tier 4: Chronic Prescriptions & Medical Binder (Climate-Protected Grab Bag)", "Sustain life-critical daily medications & hospital handoff", "Legal 30–90 day rotating buffer of essential prescriptions (insulin, inhalers, EpiPens, blood pressure, thyroid, seizure meds); glucometer + extra test strips/lancets; FRIO evaporative wallet or 12V LiFePO4 cooler + min/max thermometer; waterproof binder with printed med/dose/allergy cards, doctor contacts, vaccination/tetanus dates, and blank bedside patient log sheets", "Monthly Rx rotation (first-in, first-out) + check EpiPen clarity/expiration & cooler battery readiness"]
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Managing temperature-sensitive chronic prescriptions—above all insulin—requires explicit planning for both Northeast Arkansas extremes. Under FDA and American Diabetes Association (ADA) standards, unopened insulin vials and pens stored refrigerated between 36°F and 46°F (2°C–8°C) maintain full potency until the printed expiration date. Once opened or moved to room temperature (59°F to 86°F / 15°C–30°C), most modern insulins remain safe and effective for up to 28 days (always verify exact product labeling, as a few formulations allow 14 to 42 days). Two temperature walls are absolute: heat above 86°F rapidly degrades potency, and FREEZING (below 32°F) permanently destroys insulin's protein structure—ANY insulin that has ever frozen must be discarded immediately, even after thawing, because it will silently fail to lower blood sugar."
+        },
+        {
+          "type": "steps",
+          "title": "Off-Grid Insulin Cooling, Freeze Protection & Chronic Medication Continuity",
+          "items": [
+            "Build a lawful rotating buffer before crisis hits: ask your prescribing doctor for 90-day prescription fills when clinically appropriate, refill on the earliest eligible calendar day each cycle, and rotate older vials to the front (first-in, first-out) so nothing expires on the shelf.",
+            "Summer grid-down cooling (keeping insulin <86°F in 95°F+ Jonesboro heat): Primary method — run a compact 12V compressor mini-cooler powered off a LiFePO4 portable power station + solar panel, holding 38°F–44°F with a min/max probe thermometer inside (never let insulin vials touch bare freezer plates). Passive backup — store in-use insulin inside a water-activated evaporative cooling wallet (such as FRIO) or a shaded terracotta clay pot-in-pot (zeer pot) filled with damp sand between the pots. Because high Delta humidity (>75–80%) slows evaporative cooling, keep evaporative pouches in the coolest shaded room with airflow and monitor actual internal temperature with a digital thermometer.",
+            "Winter ice-storm freeze protection (preventing <32°F destruction): if indoor temperatures drop toward freezing during a prolonged January outage, keep in-use insulin pens/vials in an insulated hard case tucked inside an interior shirt/vest pocket close to body heat (around 65°F–75°F) and sleep with the case inside your sleeping bag—never leave insulin in an unheated vehicle, cooler with frozen ice packs touching the glass, or cold pantry.",
+            "Keep a written austere bedside care chart whenever caring for a sick or injured family member for more than 4 hours: record exact time, temperature, resting pulse, breathing rate, mental alertness, fluid ounces in, wet diapers/urinations out, wound Sharpie border measurements, and every medication + exact mg/mL dose given. If evacuation to St. Bernards or NEA Baptist becomes necessary, handing emergency physicians a crisp timeline prevents dangerous duplicate dosing and dramatically speeds accurate treatment."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Critical Emergency Numbers & Austere Reality Check",
+          "text": "Post these numbers inside your medical binder and kitchen cabinet: Emergency EMS 911 | National Poison Control 1-800-222-1222 | St. Bernards Medical Center (Jonesboro) 870-972-4100 | NEA Baptist Memorial Hospital (Jonesboro) 870-936-1000 | NOAA Weather Radio WXJ51 162.550 MHz (Craighead SAME 005031). Field medicine is a bridge to definitive medical care, never a reckless substitute for it—whenever hospitals are reachable and a red-flag sign appears (sepsis, heatstroke, pit-viper bite, RMSF fever/rash, severe pediatric dehydration, open fracture, or chest/abdominal trauma), evacuate without hesitation."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Committee on Tactical Combat Casualty Care (CoTCCC) Guidelines — MARCH PAWS Trauma Protocol (Deployed Medicine / NAEMT)",
+    "American Red Cross — Wilderness and Remote First Aid Reference Guide & First Aid for Severe Trauma (FAST)",
+    "Wilderness Medical Society (WMS) Clinical Practice Guidelines — Wound Management, Heat-Related Illness, Hypothermia & Frostbite (wms.org)",
+    "World Health Organization (WHO) & UNICEF — Oral Rehydration Salts (ORS) and Diarrhoeal Disease Treatment Guidelines",
+    "Centers for Disease Control and Prevention (CDC) — Tickborne Diseases of the United States (RMSF, Ehrlichiosis, Alpha-Gal), Tick Removal, Norovirus Disinfection & Poisonous Plants (cdc.gov)",
+    "Arkansas Department of Health & University of Arkansas Division of Agriculture Cooperative Extension — Arkansas Ticks, Venomous Snakes & Spider Hazards (healthy.arkansas.gov / uaex.uada.edu)",
+    "American Academy of Pediatrics (AAP) — HealthyChildren.org Weight-Based Acetaminophen & Ibuprofen Dosing and Pediatric Dehydration Recognition",
+    "U.S. Food and Drug Administration (FDA) & American Diabetes Association (ADA) — Information Regarding Insulin Storage and Switching Between Products in an Emergency",
+    "Jonesboro Verified Regional Baseline — research/jonesboro-verified-data.json (St. Bernards Medical Center, NEA Baptist Memorial Hospital, Craighead County hazards)"
+  ]
+}

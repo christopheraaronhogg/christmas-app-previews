@@ -1,0 +1,372 @@
+{
+  "id": "regional-catastrophe",
+  "number": "06",
+  "title": "New Madrid & Regional Catastrophe",
+  "subtitle": "Earthquake, Ice Storm, Violent Tornado, Extreme Heat & Extended Grid-Down Playbooks for Jonesboro and Craighead County",
+  "summary": "Equips a Jonesboro and Craighead County household with concrete, step-by-step operational playbooks for Northeast Arkansas's highest-consequence disasters: a Magnitude 7.0+ New Madrid Seismic Zone earthquake, regional bridge and supply-chain isolation, a multi-week 2009-scale ice storm, Dixie Alley EF3–EF5 tornadoes, 100°F+ high-humidity grid failures, and cascading infrastructure collapse from Hour 1 through Month 3+.",
+  "scripture": [
+    {
+      "ref": "Proverbs 22:3",
+      "text": "A prudent [man] foreseeth the evil, and hideth himself: but the simple pass on, and are punished.",
+      "application": "Foresight is not fear; it is sober household stewardship. Knowing the fault lines beneath Northeast Arkansas, the ice-storm history of Craighead County, and the physics of extreme heat lets a family prepare shelter, shutoffs, and reserves before the crisis hits."
+    },
+    {
+      "ref": "Psalm 46:1",
+      "text": "<<To the chief Musician for the sons of Korah, A Song upon Alamoth.>> God [is] our refuge and strength, a very present help in trouble.",
+      "application": "Gear and procedures serve the household, but God Himself is the anchor when the ground heaves or the grid goes dark. Calm leadership under stress starts with settled trust in His presence."
+    },
+    {
+      "ref": "Psalm 46:2",
+      "text": "Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;",
+      "application": "Even in a catastrophic New Madrid rupture that fractures roads, ridges, and riverbanks, a prepared family can act with clarity and steadiness rather than panic."
+    },
+    {
+      "ref": "Proverbs 21:31",
+      "text": "The horse [is] prepared against the day of battle: but safety [is] of the LORD.",
+      "application": "We do our full duty—bolting down hazards, storing water, staging helmets, and drilling shutoffs—while resting the final outcome of our household in the Lord's hands."
+    }
+  ],
+  "sections": [
+    {
+      "id": "new-madrid-m7-playbook",
+      "heading": "Major New Madrid Seismic Zone Earthquake (M7.0+ Scenario in Jonesboro)",
+      "lead": "A major rupture on the southern arm of the New Madrid Seismic Zone will hit Craighead County with 60 to 90+ seconds of violent, sediment-amplified shaking, followed by weeks of destructive aftershocks.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Jonesboro sits directly atop Crowley's Ridge on the western margin of the southern New Madrid Seismic Zone (NMSZ), whose active faults over the buried Reelfoot Rift extend south past Marked Tree into Poinsett and Mississippi counties right beside Craighead County. Unlike California's warm, fractured crust, the Central United States sits on ancient, cold, rigid bedrock that transmits seismic waves roughly 10 times farther with far less attenuation. Once those waves enter the Mississippi Embayment—hundreds to thousands of feet of loose, unconsolidated river sand, silt, and clay—the deep sediments amplify low-frequency surface waves and prolong shaking to 60–90 seconds or more. In USGS and Mid-America Earthquake (MAE) Center M7.5–M7.7 scenarios, Craighead County experiences severe to violent Modified Mercalli Intensity (MMI) VII to IX ground motion."
+        },
+        {
+          "type": "prose",
+          "text": "Ground failure in Craighead County splits sharply by landform. Across the flat, water-saturated Delta east toward the St. Francis River and west toward the Cache River, cyclic shaking spikes pore-water pressure in loose sands until the soil loses shear strength and behaves as a dense liquid—triggering sand blows (pressurized fountains of muddy sand erupting through fields and roadways), 1-to-6-foot-wide ground fissures, foundation settling, and lateral spreading toward drainage ditches. Up on Crowley's Ridge—which rises 100 to 250+ feet above the Delta and is capped with thick Pleistocene wind-blown loess silt—liquefaction is lower on high crests, but steep road cuts, creek ravines, and saturated loess bluffs suffer rapid slope cracking, rotational slumping, and debris landslides that shear driveways, retaining walls, and underground utilities. Unreinforced brick chimneys, brick veneers built before modern seismic ties, and unanchored piers fail first."
+        },
+        {
+          "type": "steps",
+          "title": "First 90 Seconds: Drop, Cover, and Hold On",
+          "items": [
+            "Indoors: Immediately DROP to hands and knees before shaking knocks you down; take COVER under a heavy solid-wood table or desk (or against an interior load-bearing wall away from windows, mirrors, brick fireplaces, tall bookcases, and hanging fixtures); HOLD ON to the table leg and shield your head and neck with your free arm until 10 seconds after shaking stops.",
+            "Do NOT stand in a doorway (modern doorways are no stronger than surrounding framing and swinging doors crush fingers) and do NOT run outside during shaking—falling brick facades, chimneys, glass, and energized overhead power lines kill people exiting buildings.",
+            "In bed at night: Stay in bed, roll face-down, and pull a thick pillow firmly over your head and neck. Do not step onto the floor barefoot in the dark; shattered glass and fallen drywall are the top immediate injury sources.",
+            "Driving in Craighead County: Pull safely off the pavement away from overpasses (especially I-555), ditch bridges, trees, and utility poles. Set the parking brake and stay buckled inside the vehicle until shaking stops. If a power line falls across the car, stay inside and call/signal for help; exit only if the vehicle catches fire by jumping clear with both feet together and shuffling away.",
+            "Outdoors: Move into an open clear area at least 1.5 times the height of nearby buildings, brick chimneys, pine/oak trees, and utility lines; drop low and protect your head."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Immediate Post-Shaking Household Checklist (Minutes 2–30)",
+          "items": [
+            "Put on pre-staged thick-soled leather boots/shoes and turn on a headlamp or flashlight kept beside every bed BEFORE walking through the house. Never light matches, lighters, or candles until you are certain no natural gas is leaking.",
+            "Account for every household member and perform rapid trauma triage (control severe bleeding first with direct pressure or tourniquet). Check on children, elders, and trapped pets; use a whistle if anyone is separated.",
+            "Inspect for natural gas leaks using smell, sound, and meter movement ONLY. Follow the strict FEMA/Ready.gov and Summit Utilities rule: shut off your main gas valve ONLY if you smell rotten-egg mercaptan odor, hear a hissing/blowing sound, or see the small test dial on the exterior gas meter spinning rapidly with all appliances off.",
+            "If a gas leak is confirmed: Do NOT flip any light switches, unplug appliances, or use phones inside the house. Evacuate everyone upwind immediately, use a 12-inch adjustable or dedicated gas shutoff wrench at the exterior meter to turn the inlet valve a quarter-turn (90 degrees) so the tang sits perpendicular to the pipe, and leave the structure. NEVER turn natural gas back on yourself—only Summit Utilities or a licensed plumber may pressure-test the system and relight pilot lights.",
+            "Shut off the main water supply valve (at the house entry or City Water & Light street meter box) immediately after severe shaking to trap 40–50 gallons of clean, pressurized potable water inside your hot water heater and interior pipes before sheared municipal mains siphon out your supply or draw sewage/groundwater back into your lines. Turn off the electric water heater breaker (or gas control to Pilot/Off) so the tank cannot dry-fire.",
+            "Conduct a 360-degree exterior structural survey before re-entering: stay outside if you see diagonal X-cracks wider than 1/4 inch in brick/CMU walls, a leaning or detached masonry chimney, foundation shear/offset, a sagging roofline, or doors jammed permanently out of square. Expect major M5.0–M6.5+ aftershocks for weeks to months (the 1811–1812 sequence spanned December 16 through February 7 with thousands of felt aftershocks); damaged chimneys and walls that survived the mainshock routinely collapse during aftershocks."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Craighead County Seismic Hazard Profile by Terrain (M7.0–M7.7 NMSZ Scenario)",
+          "headers": ["Terrain / Zone", "Primary Ground Failure Mode", "Structural & Utility Impacts", "Immediate Family Action"],
+          "rows": [
+            ["Crowley's Ridge Crest (Central/North Jonesboro)", "Strong MMI VII–VIII shaking; localized settlement of fill", "Brick chimney toppling, veneer separation, sheared gas/water service risers, interior contents thrown", "Drop-Cover-Hold; verify gas/water shutoffs; inspect chimney before re-entry; stay clear of brick gable walls"],
+            ["Crowley's Ridge Slopes, Bluffs & Ravines", "Loess slope cracking, rotational slumping, driveway/culvert landslides", "Foundation undermining, severed buried pipes/power, blocked neighborhood access roads", "Evacuate downhill/bluff-edge rooms if ground cracks open along slope crest; stage vehicle on level crest ground"],
+            ["Delta Flats & Bottomlands (Cache & St. Francis Basins)", "Severe MMI VIII–IX shaking, widespread liquefaction, sand blows, 1–6 ft fissures", "Submerged or cracked highways, dropped bridge approaches, ruptured drainage levees, floating buried septic tanks", "Do NOT drive onto cracked/sand-covered pavement; expect multi-week vehicle isolation; treat all surface water as chemically contaminated"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "The Natural Gas Shutoff Rule — Do Not Turn Off Unless Leaking, Never Relight Yourself",
+          "text": "Do not shut off your Summit Utilities gas meter \"just in case\" after minor shaking—if no leak exists, shutting it off removes your only heat and cooking fuel during a winter catastrophe while utility restoration queues stretch for weeks. Conversely, if you smell gas, hear hissing, or see the meter test dial spinning with appliances off, evacuate immediately without touching electrical switches, turn the valve 90 degrees perpendicular to the pipe, and NEVER turn it back on yourself."
+        }
+      ]
+    },
+    {
+      "id": "post-quake-isolation-and-routing",
+      "heading": "Post-Quake Infrastructure & Transportation Isolation",
+      "lead": "Liquefaction turns Northeast Arkansas's dense network of drainage ditch bridges, river crossings, and interstate overpasses into impassable choke points, cutting Jonesboro off from regional resupply for weeks.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Even if a Jonesboro home survives an M7.0+ earthquake intact, regional transportation collapses almost instantly. Northeast Arkansas is stitched together by hundreds of bridges, box culverts, and raised highway embankments crossing saturated alluvial soils over the Cache River to the west, the St. Francis River and sunken lands to the east, and countless agricultural drainage ditches in between. Under prolonged seismic shaking, saturated subsoils undergo lateral spreading—sliding horizontally toward open river and ditch channels—which snaps bridge pilings, buckles abutments, and drops approach slabs 1 to 4 feet below the bridge deck. Interstate 555 (former US-63) runs directly across Delta floodplains and overpasses that are prime liquefaction and approach-settlement targets."
+        },
+        {
+          "type": "prose",
+          "text": "The FEMA-sponsored MAE Center M7.7 Catastrophic Planning Project and national exercises such as Shaken Fury modeled virtually all major Mississippi River highway and rail crossings from south of St. Louis down past Memphis—including the I-40 Hernando de Soto Bridge, the I-55 Memphis-Arkansas Bridge, and adjacent rail spans—as unusable or severely compromised after a major New Madrid rupture. At the same time, sunken barges, slumped banks, and fallen spans choke Mississippi River freight, while major regional liquid-fuel and natural gas transmission pipelines crossing the alluvial valley face shear failure. Because modern supermarkets and gas stations operate on 24-to-72-hour just-in-time trucking from Memphis, Little Rock, and St. Louis distribution hubs, Jonesboro must plan for 2 to 8+ weeks without commercial grocery, fuel, pharmacy, or hardware resupply."
+        },
+        {
+          "type": "steps",
+          "title": "Building a No-Bridge Craighead County Mobility & Rally Plan",
+          "items": [
+            "Obtain and waterproof-laminate current paper maps: the Arkansas Department of Transportation (ARDOT) Craighead County General Highway Map, a Jonesboro street grid, and a regional Arkansas/Missouri highway atlas. GPS apps fail as soon as cell towers drain.",
+            "Highlight Crowley's Ridge high-ground spine corridors in green and mark every bridge, drainage ditch culvert, railroad overpass, and steep loess cut-bank in red. Pre-drive at least two alternate non-bridge neighborhood routes connecting home, church, workplace, and extended family.",
+            "Establish two written family rally points with zero ambiguity: Rally Point A (on-property open lawn/driveway at least 50 feet clear of chimneys, brick walls, and overhead lines) and Rally Point B (a pre-agreed high-ground Ridge landmark or church parking lot reachable on foot if the neighborhood burns or slopes fail).",
+            "Maintain the Half-Tank Discipline year-round: treat 1/2 tank as empty on every family vehicle (preserving 150–250 miles of range plus emergency phone-charging capacity), and rotate 10–20 gallons of stabilized fuel in UL-listed Jerry cans stored in a detached, ventilated outbuilding.",
+            "Keep a permanent vehicle recovery and get-home kit in every daily driver: broken-in hiking boots, wool socks, 2 gallons water, work gloves, folding shovel, 20-foot 20,000-lb tow strap, tire plug kit + 12V compressor, jumper cables/lithium pack, headlamp, paper county map, and $150–$300 cash in $1, $5, $10, and $20 bills.",
+            "Plan for foot and bicycle fallback: on fractured, debris-choked streets, a rugged mountain bike with puncture-resistant tires covers 8–10 mph where cars cannot pass; an adult on foot with a 20–25 lb pack realistically averages 2–2.5 mph across rubble and detours."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Transportation Lifeline Vulnerabilities & Countermeasures",
+          "headers": ["Corridor / Crossing", "Primary Failure Mechanism", "Operational Impact on Jonesboro", "Household Countermeasure"],
+          "rows": [
+            ["I-40 & I-55 Mississippi River Bridges (Memphis)", "Span displacement, bearing failure, approach liquefaction, structural closure", "Severs primary eastbound freight, medical transfer, and supply-chain pipeline from Memphis", "Assume zero regional grocery or pharmacy restock for 30+ days; maintain 30–90 days critical meds & staples"],
+            ["I-555 (former US-63) & Overpasses", "Embankment settlement, lateral spreading on Delta clay/sand, sheared overpass abutments", "Blocks rapid north-south highway movement toward Trumann, Marked Tree, and I-55", "Stay off elevated overpasses after shaking; use surface Ridge roads only after visual inspection"],
+            ["Cache River & St. Francis River Bridges", "Piling shear from bank slumping toward active channels; dropped approach ramps", "Cuts east-west travel across Craighead, Poinsett, Greene, and Lawrence counties", "Never assume a distant family member can drive across the river bottoms; assign self-sufficient shelter-in-place plans"],
+            ["Agricultural Drainage Ditch Culverts & County Bridges", "Soil liquefaction collapses small timber/concrete spans and washes out gravel approaches", "Traps rural Delta homes and blocks farm-to-market detours", "Plot high-ground Ridge connectors on paper county map; scout culvert crossings on foot before driving over cracked asphalt"],
+            ["Underground Fuel, Gas & Water Mains", "Differential ground movement shears cast-iron/steel pipes at soil-type transitions", "No fuel tanker deliveries + dry municipal pipes + localized fire hazards", "Pre-stage stored water (14+ gal/person minimum + rainwater), stabilized fuel, and manual cooking/heating redundancy"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Crowley's Ridge Island Reality",
+          "text": "In a catastrophic New Madrid event, Crowley's Ridge functions as a drier, elevated spine above a liquefied Delta basin—which is a major advantage for staying above sand blows and ponded water, but also means steep Ridge road cuts can slump across streets while river bridges below fail on both flanks. Plan to live completely out of your own pantry, water reserves, and immediate neighborhood network for at least 30 days."
+        }
+      ]
+    },
+    {
+      "id": "multi-week-ice-storm-grid-failure",
+      "heading": "Multi-Week Ice Storm & Sub-Zero Grid Failure (2009 Arkansas Blueprint)",
+      "lead": "The January 2009 ice storm proved that 1 to 2 inches of glaze can collapse Northeast Arkansas's power grid for 2 to 4 weeks; surviving without burst pipes, hypothermia, or carbon monoxide poisoning requires strict thermal and plumbing discipline.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "From January 26 to 28, 2009, warm Gulf moisture overrode a shallow Arctic air mass across Northern and Northeast Arkansas, depositing 1 to 2+ inches of solid glaze ice across Craighead County and surrounding counties. Statewide, the storm severed power to more than 450,000 customers and snapped over 30,000 utility poles; several rural electric cooperatives experienced nearly 100% outages, and full restoration in hard-hit Northeast Arkansas neighborhoods stretched from one week to nearly a month. In Jonesboro, emergency shelters including the Arkansas State University Convocation Center peaked above 350 overnight evacuees while municipal water pumping, gas stations, and telecoms struggled on limited backup generators."
+        },
+        {
+          "type": "prose",
+          "text": "The deadliest lesson of the 2009 Arkansas ice storm was that secondary hazards killed more people than the freezing rain itself. Direct fatalities included residents struck by snapping ice-laden oak and pine limbs (including a fatality in Craighead County and the police chief of nearby Trumann while clearing debris), alongside hypothermia deaths. Indirect fatalities across the storm zone were overwhelmingly driven by carbon monoxide poisoning from generators placed in garages or too close to houses, unvented outdoor grills or camp stoves brought indoors for heat, and house fires ignited by candles and improvised heaters. Preparing for a repeat means executing plumbing winterization before pipes split, shrinking your heated living volume to a single insulated thermal core, and enforcing zero-compromise CO rules."
+        },
+        {
+          "type": "steps",
+          "title": "Emergency Home Plumbing Drain-Down (Before Indoor Temps Hit 34°F)",
+          "items": [
+            "Watch indoor wall thermometers—if the grid is out, outdoor lows are below 20°F, and your home has no continuous whole-house heat, initiate drain-down BEFORE indoor air drops below 35°F (exterior-wall pipes freeze hours before room air hits 32°F).",
+            "Shut off the main water valve at the house entry (or CWL curb box). Open the main electrical breaker to an electric water heater—or turn a gas water heater control valve to OFF/PILOT—so heating elements cannot burn out.",
+            "Open the highest hot and cold faucets in the house (upstairs sinks/showers first) to break airlock vacuum, then open the lowest faucet, basement/crawlspace drain valve, and outdoor frost-free sillcocks to gravity-drain supply lines into buckets.",
+            "Attach a short garden hose to the water heater drain valve at the base of the tank and drain 40–50 gallons of clean drinking water into food-grade storage jugs, pots, and coolers before opening the hot-side pressure relief valve to finish draining.",
+            "Flush every toilet once after shutting off the main supply to empty the tank, then bail or sponge standing water out of both the tank bottom and the bowl trap.",
+            "Pour 1 to 2 cups of PINK non-toxic propylene glycol RV/marine antifreeze (rated -50°F burst protection—NEVER toxic green/orange automotive ethylene glycol) into every sink P-trap, tub/shower drain, washing machine standpipe, dishwasher sump, and toilet bowl/tank. Open cabinet doors under sinks and leave all faucets cracked open."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Building a Single-Room Thermal Core & Enforcing Carbon Monoxide Defense",
+          "items": [
+            "Select the smallest, most central interior room (or a small south-facing bedroom with minimal exterior wall exposure). Close off every unused room and stuff rolled towels along the bottom of exterior and interior doors.",
+            "Insulate windows by taping heavy cardboard, bubble wrap, or rigid foam board against the glass, then hanging thick wool blankets or quilts tightly over the curtain rods to trap dead air.",
+            "Pitch a 3-to-4-person dome camping tent directly inside the thermal core room. A tent shrinks the air volume your bodies must warm from ~1,500 cubic feet down to ~150 cubic feet—raising inside-tent temperatures 10°F–15°F above room air purely from sleeping body heat.",
+            "Never sleep directly on a cold floor or uninsulated air mattress (which conducts body heat away rapidly). Layer from bottom to top: heavy rug/cardboard + closed-cell foam sleeping pad (R-2.0+) or stacked wool blankets + cold-rated sleeping bags + outer quilt. Sleep in dry synthetic or merino wool base layers, dry thick socks, and a knit watch cap (never cotton; never wear sweaty clothes to bed).",
+            "Operate portable generators OUTDOORS ONLY, at least 20 feet away from any house, garage, porch, door, window, or attic soffit vent (CDC/CPSC 20-foot rule), with exhaust pointed strictly away from the structure. Never run a generator inside an open garage or carport.",
+            "If using an indoor-rated portable propane radiant heater (such as a 4,000–9,000 BTU unit with factory Oxygen Depletion Sensor [ODS] and tip-over shutoff): use 1-lb cylinders or a manufacturer-approved filter/hose from an outdoor 20-lb tank, maintain ≥36 inches clearance from tent fabric/bedding, crack a window 1–2 inches for fresh oxygen exchange, and shut the heater OFF while everyone sleeps. Never use charcoal grills, camp stoves, or construction torpedo heaters indoors.",
+            "Deploy at least two independent battery-powered carbon monoxide alarms (digital ppm display preferred) with fresh batteries—one inside the thermal core and one just outside the sleeping area. If any alarm sounds or anyone develops headache, dizziness, nausea, or confusion, evacuate to fresh outdoor air immediately."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Cold-Weather Backup Heating & Carbon Monoxide Safety Matrix",
+          "headers": ["Heat / Power Source", "Indoor Safe?", "Mandatory Safeguards", "Primary Failure / Fatality Mode"],
+          "rows": [
+            ["Wood Stove / EPA Insert (properly flued)", "YES (best long-term)", "Clean chimney annually; 36-inch hearth clearance; seasoned hardwood (<20% moisture); working smoke + CO alarms", "Creosote chimney fire from wet green wood; backdrafting smoke/CO"],
+            ["Indoor-Rated Catalytic/Radiant Propane Heater (with ODS)", "YES (conditional)", "Factory ODS + tip-over switch; 36-inch clearance from fabrics/tent; 1–2 in cracked window vent; OFF while sleeping; 20-lb tank kept outdoors", "CO buildup if ODS malfunctions/clogged; fire if bedding touches grill; heavy window condensation"],
+            ["Kerosene Heater (indoor-rated, 1-K clear fuel only)", "CONDITIONAL (strict vent)", "Light and extinguish OUTDOORS to prevent flare-ups/fumes; use 1-K water-clear kerosene only; continuous window crack + CO alarm", "Severe soot/CO if wick misadjusted or red-dyed/contaminated fuel used; tip-over flash fire"],
+            ["Portable Gas/Dual-Fuel Generator", "NEVER INDOORS", "Strictly outdoors ≥20 ft from home/garage/windows; exhaust pointed away; heavy 12-AWG outdoor cords or interlocked transfer switch", "Lethal CO poisoning in minutes even inside an open garage; electrocution via illegal backfeeding"],
+            ["Charcoal Grill, Propane Camp Stove, Construction Torpedo Heater", "NEVER INDOORS", "Outdoor cooking ONLY (≥10 ft clear of eaves/porches)", "Silent, rapid fatal carbon monoxide poisoning (leading cause of post-ice-storm indoor deaths)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Ice-Loaded Trees & Downed Power Lines Kill Days After the Rain Stops",
+          "text": "Half an inch of radial glaze adds hundreds of pounds to mature oak and pine limbs; 1 to 2 inches snaps trunks without warning even during sunny midday thaws. Stay out from under tree canopies on Crowley's Ridge until ice fully drops. Treat EVERY downed wire as live at 7,200+ volts—stay at least 35 feet away, never drive over fallen cables, and keep children indoors away from sagging service drops."
+        }
+      ]
+    },
+    {
+      "id": "dixie-alley-violent-tornadoes",
+      "heading": "Dixie Alley Violent Tornadoes (EF3–EF5 Lessons from March 2020 Jonesboro)",
+      "lead": "Northeast Arkansas tornadoes are frequently fast-moving, rain-wrapped, and nocturnal; surviving an EF3+ direct hit depends on pre-staged helmets, heavy boots, whistles, and immediate low-level sheltering.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Craighead County sits in the heart of Dixie Alley, where Gulf moisture and strong wind shear produce violent, long-track tornadoes not only in March–May but also during a dangerous secondary cool-season peak from November through February. On March 28, 2020, an EF3 tornado with peak winds estimated at 140 to 150 mph carved a 12.55-mile path up to 600 yards wide straight across Jonesboro's commercial and residential corridor—heavily damaging The Mall at Turtle Creek before intensifying toward the Jonesboro Municipal Airport and nearby subdivisions. Unlike open Plains storms that remain visible for miles, Northeast Arkansas supercells are routinely obscured by heavy rain curtains, dense Ridge tree lines, and nighttime darkness while racing northeast at 45 to 65 mph—leaving under 5 minutes between sight and impact."
+        },
+        {
+          "type": "prose",
+          "text": "Because commercial sirens are outdoor warning systems not engineered to wake sleeping families inside insulated brick homes during pounding rain, every Craighead County household must maintain a battery-backed NOAA Weather Radio locked to WXJ51 (162.550 MHz, Bono transmitter) programmed with SAME code 005031 for Craighead County—plus adjacent upstream counties to the southwest and west (Poinsett 005111, Jackson 005067, Lawrence 005075, Cross 005037) to give 15–30 minutes of early tactical warning before a supercell crosses the county line. In an EF3–EF5 impact, flying structural lumber, roofing nails, masonry fragments, and shattered glass turn ordinary rooms into shrapnel zones; blunt-force skull trauma is the leading cause of death, and severe foot lacerations during post-storm evacuation are among the top preventable injuries."
+        },
+        {
+          "type": "steps",
+          "title": "Pre-Staged Shelter Protocol & Post-Tornado Stabilization",
+          "items": [
+            "Stage a permanent Shelter Kit INSIDE your designated safe room/closet year-round (never in the garage): one fitted bicycle, batting, or football helmet per person (including infants/toddlers in secured rear-facing car seats with padded blankets), thick-soled leather or steel-toe boots for every family member, a 100+ dB pealess rescue whistle on a lanyard per person, leather work gloves, N95/P100 dust masks, headlamps, NOAA SAME radio (WXJ51 / 005031), trauma IFAK with tourniquet, and 2 gallons of drinking water.",
+            "On a Tornado Watch: Charge all phones/power banks, move vehicles away from large trees if safe, put sturdy shoes near the shelter, and review shelter assignments. If you live in a mobile or manufactured home, leave for a pre-arranged sturdy shelter or underground community safe room on the WATCH—do not wait for a Warning.",
+            "On a Tornado Warning: Put on helmets and boots FIRST, grab pets/car seats, and move immediately to the lowest interior windowless room putting maximum walls between you and the exterior. Pull heavy couch cushions, thick blankets, or a spare mattress over your bodies, crouch low protecting your head and neck, and stay clear of exterior walls and heavy overhead appliances.",
+            "Immediately after passage: Put on leather gloves and N95 masks before shifting debris (blown fiberglass insulation and wet drywall dust cause severe respiratory injury). Blow whistles in bursts of three if trapped—voices fail within minutes in rubble dust.",
+            "Exit with extreme electrical and gas discipline: assume every fallen wire is energized (≥35 ft clearance); listen for hissing natural gas or propane tanks and smell for mercaptan—if detected, evacuate upwind immediately with zero sparks or light switches.",
+            "Emergency Roof Tarping (FEMA/USACE Blue Roof Standard): Wait until lightning and high gusts pass and wear fall protection on steep pitches. Lay a heavy 6-mil reinforced poly tarp across the hole extending at least 3 to 4 feet UP AND OVER the roof ridge peak onto the intact opposite slope so wind cannot peel it from the top. Wrap the tarp edges 2 to 3 full turns around 1×3 or 2×4 wood furring strips and nail/screw through the strips into solid rafters or decking (never nail through bare plastic). Anchor intermediate horizontal furring strips every 2 to 4 feet across the slope.",
+            "Chainsaw Storm-Cleanup Safety (OSHA Kickback Protocol): Never operate a chainsaw without UL-rated Kevlar chainsaw chaps, helmet with mesh face shield, hearing protection, and leather boots. Keep both hands locked on the handles with your left thumb wrapped fully UNDER the front handlebar. Never let the upper-right quadrant of the bar tip (the kickback zone) contact wood, brush, or hidden fence wire. Identify spring poles (bent saplings under extreme tension) and leaning blowdowns before cutting—make shallow relief cuts on the compression side first and stand strictly clear of the recoil arc."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "NWS Tornado Shelter Hierarchy & Survivability Margins",
+          "headers": ["Tier", "Shelter Type", "Protection Level", "Critical Rules & Failure Modes"],
+          "rows": [
+            ["Tier 1 (Gold Standard)", "FEMA P-320 / ICC-500 Underground Storm Shelter or Certified Above-Ground Safe Room", "Survivable up to EF5 (200+ mph) & 100 mph 2×4 debris missiles", "Keep door unlocked/unblocked; stash pry bar, crowbar, and jack inside in case collapsed home debris blocks outward-opening door; register GPS coordinates with Craighead County OEM"],
+            ["Tier 2 (Strong)", "Full Concrete Basement (under sturdy stairs or heavy workbench)", "High survival through EF3–EF4 if shielded from falling floor debris", "Stay away from basement windows and do NOT shelter directly beneath heavy brick chimneys, pianos, or refrigerators on the floor above"],
+            ["Tier 3 (Standard Home)", "Lowest-Floor Interior Windowless Room (closet, hallway, interior bathroom)", "Good protection through EF2–EF3 when paired with helmets + heavy padding", "Put as many interior walls as possible between you and outside; avoid wide-span rooms (garages, gyms, sanctuaries); helmets and boots mandatory"],
+            ["Tier 4 (UNSAFE — Evacuate)", "Mobile / Manufactured Homes & Vehicles", "Catastrophic failure even in EF1–EF2 (90–130 mph) winds", "Evacuate to a sturdy permanent building BEFORE Warning is issued. NEVER shelter under a highway overpass—Venturi wind acceleration and flying debris turn underpasses into death traps"],
+            ["Tier 5 (Absolute Last Resort)", "Low Drainage Ditch or Culvert (only if caught outdoors with zero sturdy buildings)", "Minimal—protects only from low-angle wind; high debris/flood risk", "Lie flat face-down covering head with arms; watch for flash flooding in Delta ditches; stay clear of overhanging trees and vehicles that can roll onto you"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Northeast Arkansas Nocturnal Tornado Rule",
+          "text": "When NWS Memphis issues an Enhanced/Moderate Risk or Tornado Watch covering Craighead County overnight, do not rely on phone silent modes or outdoor sirens. Place your NOAA WXJ51 radio on alarm standby beside the bed, stage helmets and leather boots at the closet door before turning out the lights, and sleep in clothes you can run into the hallway wearing in 15 seconds."
+        }
+      ]
+    },
+    {
+      "id": "severe-delta-heatwaves",
+      "heading": "Severe Delta Heatwaves (100°F+ High-Humidity Grid Failure)",
+      "lead": "When a summer blackout hits Northeast Arkansas during 100°F heat and Delta humidity, electric fans alone can accelerate heat stroke above 90°F–95°F indoor air; survival depends on wet-cloth evaporative cooling, night-flush ventilation, and dawn-only labor.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Summer grid failures in Craighead County—whether triggered by a violent June derecho, substation failure, or warm-season earthquake—rapidly create life-threatening indoor conditions. Between June and early September, Jonesboro routinely combines 96°F–105°F afternoon temperatures with 65%–80% relative humidity driven by evapotranspiration from millions of acres of irrigated Delta rice and soybean fields, pushing heat indices to 110°F–120°F+ while overnight lows linger at 76°F–82°F. Without air conditioning, standard attic-roofed frame homes absorb solar load all afternoon and trap 95°F–105°F air indoors well past midnight."
+        },
+        {
+          "type": "prose",
+          "text": "A critical, widely misunderstood CDC and EPA rule governs electric fans powered by small solar generators or inverters during a blackout: electric fans do NOT cool the air—they only move air across skin to speed sweat evaporation. Normal human skin temperature is roughly 95°F. Once indoor air temperature climbs above 90°F (and especially at 95°F–99°F+ in high Delta humidity where sweat cannot evaporate efficiently), blowing hot room air over dry or sweat-saturated skin transfers convective heat INTO the body like a convection oven—accelerating dehydration, cardiovascular strain, and progression to fatal heat stroke. Above 90°F–95°F indoor air, shut off dry airflow fans and switch immediately to direct conductive and evaporative cooling."
+        },
+        {
+          "type": "steps",
+          "title": "Off-Grid Extreme Heat Survival & Cooling Protocol",
+          "items": [
+            "Block solar heat gain BEFORE 8:00 AM: shut all blinds, hang white sheets or reflective emergency blankets on the OUTSIDE of east-, south-, and west-facing windows (blocking radiation before it penetrates the glass cuts heat load dramatically), and seal off sun-baked upstairs rooms.",
+            "Run night-flush cross-ventilation ONLY when outdoor air drops cooler than indoor air (typically 9:00 PM to 6:30 AM): open shaded opposite windows and use a low-watt battery fan positioned as an exhaust fan blowing hot indoor air OUT a leeward window while drawing cooler night air in through a shaded ground-floor window. Close windows again by 7:00–8:00 AM to trap the cooler morning air.",
+            "Sleep as low as possible: heat stratifies strongly inside a two-story home (upstairs bedrooms routinely run 10°F–15°F hotter than ground floors). Move mattresses to ground-floor tile/concrete rooms or a shaded, bug-screened porch with airflow.",
+            "Execute wet-cloth conductive/evaporative cooling every 15–20 minutes during peak afternoon heat (1:00 PM–6:00 PM): soak cotton bandanas, washcloths, or T-shirts in cool tap/well/shaded water and press directly against major surface blood vessels—back and sides of neck, armpits, groin, wrists, and ankles. Mist exposed skin with a hand spray bottle and re-wet cloths as soon as they warm.",
+            "Enforce strict dawn-only physical labor: schedule all heavy chores (water hauling, wood cutting, gardening, debris cleanup) strictly between 5:00 AM and 10:00 AM (and light chores after 7:30 PM). Ban heavy physical exertion from 11:00 AM to 6:00 PM.",
+            "Hydrate proactively with electrolytes: a working adult in 100°F Delta humidity requires 1.0 to 1.5+ gallons of water daily. Replace lost sodium to prevent hyponatremia by alternating plain water with field Oral Rehydration Solution (WHO ratio: 1/2 level teaspoon table salt + 6 level teaspoons sugar dissolved in 1 liter of clean water—or 1/2 tsp salt + 2 level tablespoons sugar per quart). Strictly avoid alcohol and minimize heavy caffeine.",
+            "Monitor vulnerable family members hourly: infants, young children, adults over 65, and anyone taking diuretics, beta-blockers, antihistamines, or blood-pressure medications sweat less efficiently and fail to feel thirst until dangerously dehydrated. Check urine color (pale straw = hydrated; dark amber/infrequent = immediate cooling + fluids) and mental sharpness."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Indoor Heat Thresholds, Fan Rules & Medical Heat Emergency Triage",
+          "headers": ["Condition / Threshold", "Physiological Reality", "Immediate Action Required", "Critical Warning"],
+          "rows": [
+            ["Indoor Air < 90°F", "Air is cooler than skin (~95°F); moving air aids sweat evaporation", "Battery/solar fans safe and effective; pair with shaded cross-ventilation", "Monitor thermometer—indoor rooms can cross 90°F by midday"],
+            ["Indoor Air 90°F–95°F+ (High Delta Humidity)", "CDC threshold: fan airflow approaches/exceeds skin temperature; evaporation stalls", "Turn OFF dry-blowing fans; apply wet cool cloths to neck/armpits/groin; take cool sponge baths; relocate to shaded low-level space or public cooling center if open", "Never leave an elderly adult alone in a 95°F room under an electric fan assuming they are safe"],
+            ["Heat Exhaustion (Heavy sweat, pale clammy skin, cramps, weakness, dizziness, nausea)", "Core temp elevated (100°F–103°F); severe fluid/salt depletion; mental status still clear", "Stop ALL work immediately; move to coolest shade/floor; loosen clothing; apply wet cool cloths + fan ONLY while skin is actively wetted; sip cool electrolyte water slowly", "Progresses rapidly to fatal heat stroke if work resumes or cooling stops"],
+            ["HEAT STROKE (Confusion, slurred speech, staggering, irritability, fainting, hot red skin dry OR damp, temp ≥103°F–104°F)", "LIFE-THREATENING MEDICAL EMERGENCY—thermoregulation has failed; organ/brain damage underway", "Call 911 immediately if comms exist; initiate AGGRESSIVE rapid cooling AT ONCE (cold water immersion/tarp taco if available, or continuous cold water dousing + ice/cold packs on neck, armpits, groin)", "NEVER force fluids into a confused, vomiting, or semi-conscious victim—aspiration risk. Cool FIRST, transport second"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Never Trust \"Dry Skin\" as the Only Sign of Heat Stroke",
+          "text": "Classic exertional heat stroke victims—especially working adults and teens in humid Arkansas summers—are frequently STILL SWEATING profusely when their brain begins shutting down. Any confusion, slurred speech, irrational behavior, stumbling, or collapse in extreme heat is HEAT STROKE until proven otherwise: start full-body cold water cooling immediately."
+        }
+      ]
+    },
+    {
+      "id": "extended-grid-down-timeline",
+      "heading": "The Extended Grid-Down Timeline (Hour 1 → Day 1 → Day 3 → Week 2 → Month 3+)",
+      "lead": "Modern infrastructure fails in predictable cascades—water towers drain within 24 hours, cell towers go dark in hours, fuel pumps stop at Minute 1, and survival past Week 2 requires shifting from emergency kits to sustainable homestead rhythms.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Most household disaster plans stop at 72 hours, which is precisely when a regional New Madrid earthquake or 2009-scale ice storm shifts from inconvenience to genuine danger. In Jonesboro and Craighead County, electric power (City Water & Light and Craighead Electric Cooperative), municipal water pressure, sewage lift stations, gas station submersible pumps, electronic payment networks, telecommunications, and cold-chain pharmacies are tightly coupled. Understanding the exact failure sequence from Hour 1 to Month 3+ allows a household to execute high-leverage actions BEFORE each window closes—such as filling bathtubs while gravity water pressure still exists, shifting generators to tactical charge blocks before fuel vanishes, and transitioning smoothly to long-term water, sanitation, food, and community rhythms."
+        },
+        {
+          "type": "steps",
+          "title": "Phase-by-Phase Household Execution: Hour 1 Through Month 3+",
+          "items": [
+            "HOUR 1 (Immediate Lock-In): Confirm safety and utility integrity. Immediately fill bathtubs (using a food-grade WaterBOB bladder liner if stocked, or thoroughly scrubbed tubs for non-potable flushing/washing) and every clean pitcher/pot BEFORE municipal water tower gravity reserves drain. Keep refrigerator and freezer doors CLOSED (a closed fridge holds safe <40°F for ~4 hours; a full chest freezer stays frozen ~48 hours, half-full ~24 hours). Switch cell phones to Low Power Mode and use brief SMS texts instead of voice calls. Tune NOAA WXJ51 (162.550 MHz) and local ham repeaters for situational awareness. Expect ATMs, credit card readers, and gas station pumps to be dead immediately.",
+            "DAY 1 (Hours 6–24 — First Cascade): Standard macro cell tower backup batteries (typically 2–8 hours without permanent site generators) exhaust and local cell networks collapse under overload. Municipal water towers lose gravity head (typically 6–24 hours depending on demand and quake pipe breaks), triggering loss of tap pressure and automatic boil-water orders. Triage refrigerator perishables first (cook dairy/meats on outdoor propane/charcoal camp stove before they exceed 40°F). Protect refrigerated medications—under FDA/ADA guidelines, insulin retains potency at controlled room temperature (59°F–86°F) for up to 28 days, but degrades rapidly above 86°F and is permanently ruined if frozen; store vials inside an evaporative clay pot (zeer pot), Frio cooling wallet, or shaded insulated cooler with cool water packs (never direct ice contact).",
+            "DAY 2–3 (72-Hour Transition): Do NOT flush municipal toilets once water pressure drops or sewer lift stations lose power (forcing solids into unpumped sewer mains causes raw sewage backups into ground-floor tubs and drains). Transition immediately to a twin-bucket emergency sanitation system: Bucket 1 for urine (diluted and poured safely onto distant soil/mulch away from wells/gardens) and Bucket 2 lined with heavy 3-mil contractor bags for solids covered after every use with 1–2 cups of sawdust, peat moss, kitty litter, or dry Crowley's Ridge leaf mold/soil to eliminate odor and flies. Process thawing freezer meat immediately by pressure-canning, salting, or cooking/sharing with neighbors rather than letting calories spoil.",
+            "WEEK 1–2 (Supply-Chain Void & Fuel Rationing): Retail food, fuel, and over-the-counter medicines are completely exhausted across the region. Running a 5,000–7,500W portable generator 24/7 burns 8–14 gallons of gasoline per day and empties a 50-gallon reserve in 4 days. Immediately shift to tactical generator blocks: run 2 hours morning and 2 hours evening ONLY to pull deep freezers down to 0°F, recharge LiFePO4 battery banks/radios/tools, and run well pumps—stretching the same fuel 4–6× longer. Activate rainwater catchment (roof gutters with first-flush diversion) and enforce CDC emergency disinfection on all questionable water: 1 full minute rolling boil, OR fresh (<1 year) unscented household bleach at 8 drops/gal (6% sodium hypochlorite) or 6 drops/gal (8.25%) for clear water, DOUBLED for cloudy water, wait 30 minutes and verify faint chlorine odor. Because Northeast Arkansas Delta ditches and ponds carry agricultural herbicide/pesticide runoff that boiling NEVER removes, pre-filter and pass any surface water through activated carbon—or prioritize roof rainwater and upland Crowley's Ridge sources.",
+            "WEEK 3 – MONTH 3+ (Sustainable Homestead Rhythm): Shift mentally and logistically from short-term camping to steady household production. Establish a fixed daily schedule: dawn water/sanitation/garden chores, midday shade/maintenance/study, evening meal prep, radio check-in, and family Scripture reading and prayer. Ration dry staples (rice, dried beans, oats, wheat, cornmeal, cooking oils, salt) with strict calorie accounting (~2,000–2,400 kcal/adult/day) and plant fast-turnaround Zone 7b/8a seasonal crops per U of A Extension MP422 (Feb–Mar peas/greens/radishes/potatoes; Apr–May beans/squash/sweet potatoes/cowpeas/okra; Aug–Sep turnips/collards/mustard/kale/spinach). If municipal sewer remains out past Week 2, dig a properly sited slit/composting trench latrine at least 100–200 feet downhill from any well, spring, or drainage course, covering each use with 2–4 inches of soil and capping with 12+ inches when within 1 foot of ground level. Maintain strict handwashing (dedicated soap/bleach station at latrine and kitchen) and aggressive first-aid care for minor cuts, blisters, and brown recluse/tick bites—when hospitals are overwhelmed, preventing wound infection and diarrheal dehydration saves more lives than any tactical gear."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Cascading Grid-Down Infrastructure & Household Action Matrix",
+          "headers": ["Timeframe", "Infrastructure Failures", "Critical Household Risks", "Primary Operational Focus"],
+          "rows": [
+            ["Hour 0–6", "Grid out; traffic lights, POS/cards, ATMs, and electric fuel pumps dead; cell voice congested", "Panic travel; opening fridge/freezer repeatedly; missing final window of municipal tap pressure", "Verify gas/water safety; fill tubs & containers NOW; lock freezers shut; tune WXJ51; cash-only readiness"],
+            ["Hour 6–24 (Day 1)", "Municipal water towers drain (6–24 hr); unbacked cell towers offline (2–8 hr); grocery aisles stripped", "Running out of clean water; spoiling fridge food; insulin overheating (>86°F) or freezing", "Cook/eat fridge perishables; deploy passive medication cooling; switch to SMS/radio schedules"],
+            ["Day 2–3", "Tap pressure zero; boil-water orders; sewer lift stations backing up; freezer thaw begins", "Raw sewage backup; dehydration/GI illness from unsafe water; carbon monoxide from hurried generator use", "Start twin-bucket sanitation; pressure-can/cook thawing meat; verify 20-ft generator clearance + CO alarms"],
+            ["Day 4–14 (Week 2)", "72-hr kits gone; continuous-run generators dry; retail supply chain empty; prescription refills unavailable", "Fuel exhaustion; wound infections; agricultural chemical contamination in Delta ditch water", "Switch to 2-hr tactical generator blocks; activate rainwater + carbon/bleach purification; launch church/neighbor mutual-aid checks"],
+            ["Week 3–Month 3+", "Long-term utility reconstruction; isolated county roads/bridges; cash/barter local economy", "Calorie/fat deficits; sanitation fatigue; hypothermia or heat stress; morale/isolation breakdown", "Establish homestead daily cadence; plant seasonal Zone 7b/8a crops; trench/compost sanitation; weekly Sabbath rest & community mutual aid"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Delta Agricultural Runoff Warning for Emergency Water",
+          "text": "Never treat Craighead County row-crop drainage ditches, irrigation tailwater pits, or farm ponds adjacent to rice, cotton, or soybean fields as safe drinking sources by boiling or bleaching alone. Boiling kills bacteria, viruses, and protozoa—it does NOT remove dissolved herbicides, pesticides, or heavy nitrates. Prioritize stored municipal water, water heater reserves, roof rainwater (with first-flush bypass), and upland Crowley's Ridge springs, and run any suspect surface water through sediment pre-filtration plus granular activated carbon BEFORE disinfection."
+        }
+      ]
+    },
+    {
+      "id": "household-command-comms-and-drills",
+      "heading": "Household Command, Off-Grid Comms & Seasonal Readiness Drills",
+      "lead": "Playbooks fail if tools are buried and family members do not know the frequencies, shutoffs, or muster points; four short seasonal drills keep every Craighead County playbook automatic.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "In the first ten minutes of a catastrophic earthquake, violent tornado, or sub-zero blackout, no one has time to hunt for a curb key in a cluttered shed or guess which county SAME code covers an approaching supercell. Turning this volume into reliable household protection requires three permanent installations: a labeled utility-shutoff kit, a laminated local emergency radio card with pre-programmed frequencies, and a simple quarterly family drill cycle matched to Northeast Arkansas's seasonal hazard calendar. Every adult and capable teenager in the household must physically turn the water shutoff, point to the gas meter valve, test the NOAA radio, and locate the shelter helmets with their own hands at least once a year."
+        },
+        {
+          "type": "steps",
+          "title": "Setting Up Your Permanent Jonesboro Household Readiness Station",
+          "items": [
+            "Utility Shutoff Kit: Hang a dedicated 12-inch adjustable wrench (or non-sparking gas shutoff wrench) right beside the exterior Summit Utilities meter (tagged: \"SHUT OFF ONLY IF SMELL/HISS/SPINNING DIAL — NEVER TURN BACK ON YOURSELF\"). Store a T-handle water meter curb key beside the interior main water shutoff valve and tag the house ball valve in bright orange tape. Label every circuit on your main electrical panel clearly.",
+            "Off-Grid Radio Ladder: Program your NOAA Weather Radio to WXJ51 (162.550 MHz, Bono transmitter) with SAME codes for Craighead (005031), Poinsett (005111), Greene (005055), Lawrence (005075), Jackson (005067), Cross (005037), and Mississippi (005093) counties. Program handheld 2m/70cm amateur radios (licensed operator for TX; legal for anyone to monitor RX) with Jonesboro's Skywarn/ARES repeaters—N5MOT (147.165 MHz), W5JBR (146.610 MHz, PL 107.2 Hz), and K5NEA (443.150 MHz, PL 107.2 Hz)—plus simplex 146.520 MHz.",
+            "Family Radio Check-In Schedule: To preserve handheld batteries during multi-week outages, never leave FRS/GMRS or ham radios scanning 24/7. Agree on fixed 5-minute check-in windows at the top of the hour—07:00, 12:00, and 19:00 Central Time—on a pre-selected primary FRS/GMRS channel (plus one backup channel). Designate one out-of-state family member (at least 300+ miles outside the NMSZ, e.g., Texas, Georgia, or Colorado) as your central SMS relay contact.",
+            "Quarterly Seasonal Drill Cycle: (1) Late February — Dixie Alley Tornado Drill: verify helmet fit on growing kids, check shelter boots/whistles/N95s, test WXJ51 SAME alert, and practice 60-second shelter entry. (2) Late May — Heatwave & Grid Drill: inspect window shading sheets, test battery fans and oral rehydration salt stock, verify 14+ gal/person water rotation. (3) Late October — Ice Storm & Plumbing Drill: verify 4–6 gallons of pink propylene glycol RV antifreeze, test CO alarms and fresh batteries, inspect propane heater/woodstove flue, and review the 6-step plumbing drain-down card. (4) Quarterly (Any Season) — 90-Second New Madrid Drill: practice Drop-Cover-Hold, bedside shoes/flashlight grab, Rally Point A muster, and paper county map review."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Jonesboro / Craighead County Emergency Comms & Utility Quick-Reference Card",
+          "headers": ["Resource / System", "Local Identifier / Frequency / Code", "Operational Role", "Grid-Down Contingency"],
+          "rows": [
+            ["NOAA Weather Radio", "WXJ51 — 162.550 MHz (Bono, AR; NWS Memphis)", "24/7 tornado warnings, winter storm/ice alerts, post-disaster civil advisories", "Keep AA alkaline/lithium spares + hand-crank/solar backup; set SAME alert standby overnight"],
+            ["Craighead & Neighbor SAME Codes", "Craighead 005031; Poinsett 005111; Greene 005055; Lawrence 005075; Mississippi 005093; Cross 005037; Jackson 005067", "Early upstream severe weather alerting for fast-moving Dixie Alley storms", "Include southwest/west neighbor counties (Jackson, Poinsett, Lawrence) for 15–30 min lead time"],
+            ["Local Amateur Radio Repeaters", "N5MOT 147.165 MHz (Skywarn); W5JBR 146.610 MHz PL 107.2 (JARC/ARES); K5NEA 443.150 MHz PL 107.2 (NARC UHF)", "Real-time damage reports, road/bridge status, shelter locations when cell/internet fail", "Fallback to 2m simplex 146.520 MHz or local FRS/GMRS family channel if repeater batteries die"],
+            ["Local Utilities", "Electric/Water: City Water & Light (Jonesboro) or Craighead Electric Coop (rural); Natural Gas: Summit Utilities", "Power, water pressure, sewer, and natural gas distribution", "Know exact valve/breaker locations; NEVER relight gas yourself; NEVER backfeed generator into wall outlets"],
+            ["Poison Control & Medical", "Poison Control: 1-800-222-1222; Emergency: 911", "CO exposure guidance, chemical/plant poisoning (water hemlock, brown recluse), trauma", "Keep printed local hospital/urgent-care routes on paper county map avoiding bridge choke points"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "tip",
+          "title": "Print & Laminate Your One-Page Shutoff & Radio Card",
+          "text": "Phones die and cloud notes vanish when cell towers go dark in Hour 6. Print your household rally points, out-of-state relay number, Craighead SAME codes, local repeater frequencies, gas/water shutoff instructions, and plumbing drain-down steps on one laminated sheet taped inside your pantry door and a second copy inside your tornado shelter kit."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "U.S. Geological Survey (USGS) — New Madrid Seismic Zone Hazard & Scenario Assessments (https://www.usgs.gov/programs/earthquake-hazards)",
+    "Mid-America Earthquake (MAE) Center & FEMA — Impact of Earthquakes on the Central USA (M7.7 NMSZ Catastrophic Planning Project, University of Illinois / CUSEC)",
+    "Arkansas Geological Survey & Arkansas State University — Northeast Arkansas Liquefaction Potential & Crowley's Ridge Loess Geology",
+    "FEMA / Ready.gov — Earthquakes: Natural Gas & Utility Shutoff Safety Guidelines (https://www.ready.gov/earthquakes)",
+    "National Weather Service (NWS) Memphis — January 26–28, 2009 North/Northeast Arkansas Ice Storm Event Summary & March 28, 2020 Jonesboro EF3 Tornado Survey (https://www.weather.gov/meg/)",
+    "National Weather Service (NWS) — Tornado Safety & Sheltering Rules, NOAA Weather Radio WXJ51 (162.550 MHz) & SAME Codes (https://www.weather.gov/safety/tornado)",
+    "Centers for Disease Control and Prevention (CDC) & EPA — Extreme Heat Safety & Electric Fan Temperature Guidance (<90°F Rule) (https://www.cdc.gov/extreme-heat/)",
+    "CDC & U.S. Consumer Product Safety Commission (CPSC) — Portable Generator 20-Foot Rule & Carbon Monoxide Prevention (https://www.cdc.gov/carbon-monoxide/)",
+    "CDC & U.S. EPA — Emergency Disinfection of Drinking Water (https://www.cdc.gov/water-emergency/)",
+    "U.S. Food and Drug Administration (FDA) & American Diabetes Association — Emergency Insulin Storage & Temperature Guidelines (https://www.fda.gov/)",
+    "OSHA & FEMA/USACE — Chainsaw Kickback Safety & Blue Roof Emergency Tarping Procedures (https://www.osha.gov/)",
+    "University of Arkansas System Division of Agriculture Cooperative Extension Service — Home Gardening in Arkansas (MP422)"
+  ]
+}

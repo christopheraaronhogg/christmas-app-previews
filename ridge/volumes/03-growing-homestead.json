@@ -1,0 +1,664 @@
+{
+  "id": "growing-homestead",
+  "number": "03",
+  "title": "Growing Food, Building Soil, Seed-Saving & Backyard Livestock",
+  "subtitle": "Northeast Arkansas Agronomic Field Manual — Crowley's Ridge & Delta (USDA Zone 7b/8a)",
+  "summary": "This volume equips a Jonesboro and Craighead County household to transform Crowley's Ridge silt loam or heavy Delta clay into self-renewing fertile beds without commercial fertilizer, produce high-calorie survival staples through 100°F Arkansas summers, save genetically pure heirloom seed for multi-year independence, and manage backyard laying hens, meat rabbits, and unrefrigerated egg reserves without electricity.",
+  "scripture": [
+    {
+      "ref": "Genesis 2:15",
+      "text": "And the LORD God took the man, and put him into the garden of Eden to dress it and to keep it.",
+      "application": "Stewarding soil, seed, and water is not a fallback hobby—it is the oldest human calling. Tending living ground with discipline protects both the land and the household that depends on its harvest."
+    },
+    {
+      "ref": "Proverbs 27:23",
+      "text": "Be thou diligent to know the state of thy flocks, [and] look well to thy herds.",
+      "application": "Daily physical inspection of laying hens, breeding rabbits, waterers, latches, and stored eggs catches heat stress, predator probing, and spoilage early before small failures wipe out a family's protein supply."
+    }
+  ],
+  "sections": [
+    {
+      "id": "jonesboro-climate-and-soil",
+      "heading": "1. Jonesboro Climate, Frost Windows & Building Living Soil Without Bagged Fertilizer",
+      "lead": "Craighead County sits astride two completely different soil worlds—wind-blown Crowley's Ridge loess and heavy Delta alluvial clay—within a generous 180-to-215-day growing season that rewards biological soil building and punishes bare, tilled ground.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Under the 2023 USDA Plant Hardiness Zone map, Jonesboro and Craighead County sit on the transition between Zone 7b and Zone 8a (average annual extreme minimum temperatures of 5°F to 15°F). Historical climate records place the average last spring freeze between April 1 and April 7 (with late frosts occasionally striking through April 15 in low pockets) and the average first autumn freeze between October 24 and November 1, yielding roughly 190 to 210 frost-free days. Microclimate matters sharply across just a few miles: upland gardens on the crest of Crowley's Ridge drain cold air downhill and often escape marginal 31°F spring and fall frosts, whereas bottomland sites near Big Creek, Bayou DeView, or the Cache River act as cold-air sinks that freeze five to ten days earlier in autumn and thaw later in spring. Rainfall averages roughly 48 to 50 inches per year, but distribution is notoriously lopsided—waterlogged, cold springs followed by brutal 95°F–102°F July and August stretches with high overnight dewpoints that stall fruit set and ignite fungal blight."
+        },
+        {
+          "type": "prose",
+          "text": "Your soil strategy depends on which side of the Ridge your property occupies. On Crowley's Ridge itself, native upland soils (such as the Jonesboro, Loring, and Memphis series) are deep, stone-free Pleistocene loess silt loams—naturally fertile and moisture-retentive, yet structurally fragile. Left bare on even a 3% slope, loess silts seal into a rain-baked crust and wash away in rills during a single two-inch spring thunderstorm. Off the Ridge in the flat Mississippi Alluvial Plain, heavy Delta clays (often called buckshot or Sharkey clay) swell into sticky, oxygen-starved gumbo when wet and shrink into concrete-hard blocks with inch-wide cracks in August. In a long-term grid or supply-chain failure where bagged 10-10-10 synthetic fertilizer and lime disappear from farm stores, the cure for both soils is identical: permanent 4-foot-wide raised or contoured beds that are never walked on, zero tillage when soil is wet enough to form a mud ribbon in your palm, continuous living roots via cover crops, and 4 to 6 inches of organic mulch."
+        },
+        {
+          "type": "table",
+          "title": "Zero-Purchased-Input Fertility Sources & Carbon-to-Nitrogen (C:N) Ratios (U of A FSA6036)",
+          "headers": [
+            "Local Material",
+            "Typical C:N Ratio",
+            "Role in Soil Building",
+            "Safe Field Application & Aging Rule"
+          ],
+          "rows": [
+            [
+              "Fresh Vegetable Scraps / Garden Culls",
+              "10:1 – 12:1",
+              "Fast nitrogen activator for hot compost",
+              "Bury inside active compost pile to deter raccoons and rodents; never leave raw on surface."
+            ],
+            [
+              "Rabbit Manure (Pellets)",
+              "12:1 – 15:1",
+              "Balanced 'cold' N-P-K + trace minerals",
+              "Safe to top-dress directly around established plants without burning; still wait 90–120 days before harvesting raw root/leafy crops touching uncomposted manure."
+            ],
+            [
+              "Poultry Litter / Chicken Coop Bedding",
+              "13:1 – 18:1",
+              "High-nitrogen, high-phosphorus booster",
+              "HOT manure: will burn roots and carry pathogens if fresh. Hot-compost at 131°F+ or age minimum 120 days before applying to crops whose edible parts contact soil."
+            ],
+            [
+              "Green Grass Clippings (Unsprayed)",
+              "12:1 – 25:1",
+              "Rapid microbial heating green",
+              "Mix 1 part grass to 2–3 parts dry leaves/straw; thick unmixed layers mat into foul anaerobic slime."
+            ],
+            [
+              "Fallen Hardwood Leaves (Oak, Hickory, Beech)",
+              "30:1 – 80:1",
+              "Fungal-rich leaf mold & carbon base",
+              "Shred with mower if possible; pile wet in 4-ft wire rings for 12–18 months to yield dark, crumbly humus that unlocks Delta clay."
+            ],
+            [
+              "Corn Stalks / Wheat Straw",
+              "40:1 – 100:1",
+              "Deep bed mulch & compost aeration",
+              "Apply 4–6 inches thick on beds after soil warms in May; keeps July root zones 10–15°F cooler and stops blight splash."
+            ],
+            [
+              "Wood Chips / Sawdust",
+              "100:1 – 500:1",
+              "Permanent walkway armor",
+              "Keep strictly in footpaths—never till into planting beds, where microbes tie up plant-available nitrogen for 1–2 seasons."
+            ],
+            [
+              "Hardwood Stove Ash (Clean Oak/Hickory)",
+              "Mineral (No N)",
+              "Fast potassium (3–7% K2O) & liming agent",
+              "Max 10–20 lbs (one 5-gal bucket) per 1,000 sq ft per year ONLY if soil pH is below 6.5. Never apply to Irish potatoes or blueberries."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Building a 3-Bin Hot Compost System (U of A FSA6033 / FSA6036 Protocol)",
+          "items": [
+            "Construct three adjacent 3 ft x 3 ft x 3 ft bays (minimum 27 cubic feet per bin) from salvaged pallets, untreated lumber, and 1/2-inch wire mesh. Smaller piles lose heat too fast to kill weed seeds or fungal spores.",
+            "Target an overall 30:1 C:N blend by layering roughly 2 to 3 parts dry 'browns' (shredded oak/hickory leaves, straw, dry stalks) by volume to 1 part 'greens' (poultry litter, kitchen scraps, fresh weeds before seeding, green clippings).",
+            "Water each 6-inch layer as you build until the mix feels like a wrung-out sponge (40%–60% moisture): squeezing a fistful should release 1 or 2 drops of water, never a stream.",
+            "Monitor the core temperature with a long-stem compost thermometer or bare metal rebar rod. Within 48–72 hours the core should hit 131°F–160°F. Hold at 131°F+ for at least 3 consecutive days to neutralize weed seeds and common human/plant pathogens.",
+            "Turn the entire pile into Bin 2 once the core drops below 120°F (typically every 4–7 days), pitching the cool outer edges into the hot center and re-wetting dry pockets. Repeat into Bin 3.",
+            "Allow the finished dark, earthy-smelling compost to cure for 3 to 4 weeks before applying 1 to 2 inches across bed surfaces as top-dressing. Finished compost returns 100% of your household organic waste into living soil structure within 6 to 10 weeks in warm weather."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Closed-Loop Cover Cropping for Northeast Arkansas Beds (Seeding Rates per 1,000 sq ft)",
+          "items": [
+            "Fall Nitrogen Fixer — Crimson Clover (Trifolium incarnatum): Broadcast 0.25 to 0.4 lb (4 to 6.5 oz) per 1,000 sq ft between September 15 and October 15, raking 1/4 inch into moist soil. Overwinters cleanly in Zone 7b/8a and fixes 70–100+ lbs nitrogen/acre when cut down at 50% bloom in mid-April.",
+            "Fall Biomass & Erosion Shield — Cereal Rye (Secale cereale): Broadcast 0.8 to 1.3 lbs (13 to 21 oz) per 1,000 sq ft from late September through November (can be mixed with crimson clover at 0.7 lb rye + 0.3 lb clover). Deep fibrous roots shatter compacted loess and clay plowpans.",
+            "Spring Termination Timing: Cut or crimp cereal rye and clover at flowering (mid-to-late April) before viable seed forms, laying the cut stalks flat as in-place mulch. Wait 14 to 21 days after terminating cereal rye before direct-sowing small-seeded crops (carrots, lettuce, beans) because decaying rye releases natural allelopathic compounds that inhibit small-seed germination; large transplants (tomatoes, sweet potato slips) can be set immediately into slit openings.",
+            "Summer Fallow Restorer — Iron-Clay Cowpeas (Vigna unguiculata): On any empty June–August bed, sow 1.0 to 2.0 lbs per 1,000 sq ft at 1 inch deep. Cowpeas thrive in 100°F drought, smother pigweed and crabgrass, suppress root-knot nematodes, and add heavy organic matter before fall brassica planting."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Hardwood Ash pH Trap & Potato Scab Caution",
+          "text": "Wood-stove ash is a potent, fast-acting liming agent with 30%–50% the neutralizing power of agricultural limestone. Applying more than 10–20 lbs (one 5-gallon bucket) per 1,000 sq ft per year can spike soil pH above 7.5, locking out iron, manganese, and phosphorus. Never scatter wood ash on Irish potato beds: potatoes require acidic soil (pH 5.0–5.5), and raising pH triggers severe common potato scab (Streptomyces scabies). Never burn pressure-treated lumber, painted wood, or glossy cardboard for garden ash."
+        }
+      ]
+    },
+    {
+      "id": "high-calorie-survival-crops",
+      "heading": "2. High-Calorie Survival Crops That Thrive in Arkansas Heat & Humidity",
+      "lead": "In an extended grid or supply-chain disruption, salad greens prevent vitamin deficiency but starchy roots, dry legumes, field corn, and hard-rind winter squash keep your household from starving—prioritize crops that deliver maximum calories per 100 square feet in 98°F July heat.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "An active adult doing physical homestead labor requires 2,200 to 2,800 kilocalories per day; a family of four needs roughly 3.2 to 3.8 million kilocalories per year. Most backyard gardeners make the fatal mistake of filling 80% of their beds with low-calorie water crops (lettuce, cucumbers, summer squash, radishes) that produce less than 150 kilocalories per pound and rot within days without refrigeration. Northeast Arkansas's long, humid summer gives a decisive advantage to four cornerstone survival crops that store for months or years at ambient room or root-cellar temperatures: sweet potatoes (~390 kcal/lb), winter squash (~160–200 kcal/lb, storing up to a year), southern peas and dry beans (~1,500–1,550 kcal/lb dry), and open-pollinated dent or flint corn (~1,650 kcal/lb dry). Together with early Irish potatoes, heat-proof okra, Arkansas-bred tomatoes, and frost-hardy fall collards and turnips, these nine crops form a resilient four-season calorie and micronutrient engine."
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Survival Crop Master Specification Table (U of A MP422 & Extension Standards)",
+          "headers": [
+            "Crop & Arkansas-Proven Varieties",
+            "Planting Depth & Spacing",
+            "Days to Maturity",
+            "Yield per 100 sq ft",
+            "Ambient Storage Life & Notes"
+          ],
+          "rows": [
+            [
+              "Sweet Potatoes (Beauregard, Centennial, Vardaman)",
+              "Rooted slips buried 3–4\" deep; 12–16\" apart in 36–48\" hilled ridges",
+              "90–120 days",
+              "65–70 lbs roots (~25,000+ kcal)",
+              "6–12 months at 55–60°F after 4–7 day cure at 85°F & 85–90% RH (FSA6018). NEVER store below 50°F or chilling injury causes hard-core rot."
+            ],
+            [
+              "Southern Peas / Cowpeas (Pinkeye Purple Hull, Whippoorwill, Mississippi Silver)",
+              "Direct seed 1\" deep; 2–3\" apart in 36\" rows",
+              "55–75 days green; 80–90 days dry",
+              "6–7 lbs dry shelled (~10,000 kcal)",
+              "3–5+ years dry (<10% moisture) in airtight jars. Sets pods effortlessly at 98°F when snap beans drop blossoms; fixes soil nitrogen."
+            ],
+            [
+              "Dent & Flint Corn (Hickory King, Reid's Yellow Dent, Trucker's Favorite, Cherokee Long Ear)",
+              "Direct seed 1–1.5\" deep; 8–12\" apart in 36\" rows (minimum 4x4 block for wind pollination)",
+              "100–120 days to hard dry dent",
+              "10–15 lbs dry shelled grain / 35–40 ears (~16,500–24,000 kcal)",
+              "5–10+ years dry (<12% moisture). Grind for meal/grits or nixtamalize with pickling lime/wood ash to unlock bound niacin."
+            ],
+            [
+              "Winter Squash — C. moschata (Waltham Butternut, Seminole Pumpkin, Tromboncino)",
+              "Direct seed 1\" deep; 24–36\" apart in 48–60\" rows (or 2–3 plants/hill)",
+              "85–110 days",
+              "30–50 lbs fruit (~6,000–9,500 kcal)",
+              "4–12 months (Seminole keeps 9–12 mo) cured 10–14 days at 80–85°F, stored 50–55°F. Solid stems resist Arkansas squash vine borer."
+            ],
+            [
+              "Irish Potatoes (Red Pontiac, Kennebec, Yukon Gold)",
+              "2-oz seed pieces (2+ eyes) 3–4\" deep; 12\" apart in 36\" rows; hill twice",
+              "90–110 days",
+              "65–70 lbs tubers (~23,000 kcal)",
+              "3–6 months dark at 40–45°F, 85–90% RH. Plant Feb 15–Mar 15; harvest by late June before soil tops 85°F. Keep soil pH 5.0–5.5."
+            ],
+            [
+              "Pole & Bush Dry Beans (Cherokee Trail of Tears, Rattlesnake, Kentucky Wonder, Pinto)",
+              "Direct seed 1–2\" deep; bush 2–3\" / pole 4–6\" apart in 36\" rows",
+              "50–65 days snap; 80–100 days dry",
+              "4–6 lbs dry shelled (~6,500–9,000 kcal)",
+              "3–5+ years dry in sealed jars. Sow early April or August 1 to dodge 95°F+ July pollen sterilization window."
+            ],
+            [
+              "Okra (Clemson Spineless, Burgundy, Cowhorn)",
+              "Soak seed 8–12 hrs; sow 0.5–1\" deep; thin 12–18\" apart in 36\" rows",
+              "55–65 days",
+              "25–40 lbs pods",
+              "Dehydrate sliced rings or lacto-ferment/pickle for 1+ year. Harvest every 48 hrs at 3–4\" long; thrives in 100°F drought."
+            ],
+            [
+              "Tomatoes (Arkansas Traveler, Homestead, Roma VF, Cherokee Purple)",
+              "Transplant deep (bury 2/3 of stem); 24–36\" apart in 48\" rows; stake/trellis",
+              "70–85 days from transplant",
+              "50–80 lbs fruit",
+              "Water-bath or pressure-can acidified sauce/paste/diced (1–3+ yrs) or dehydrate to leathers. Arkansas Traveler sets fruit cleanly in humid heat."
+            ],
+            [
+              "Fall Brassicas — Collards & Turnips (Georgia Southern, Vates, Purple Top White Globe)",
+              "Direct seed 1/4–1/2\" deep; collards 18\" / turnips 2–4\" apart in 24–36\" rows",
+              "50–75 days",
+              "55–60 lbs greens/roots",
+              "Field-stores alive through 15–20°F freezes into winter; frost converts starches to sugar. High calcium, vitamin C, and vitamin K."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Growing Your Own Sweet Potato Slips & Off-Grid Curing (U of A FSA6018)",
+          "items": [
+            "Reserve 6 to 8 clean, unblemished, medium-sized sweet potatoes from your autumn harvest as next year's propagation stock—one root generates 15 to 30 slips.",
+            "In mid-March (6–8 weeks before early May planting), bed the roots horizontally half-buried in a shallow tray of damp sand or loose compost in a warm, bright south window or cold frame kept at 75°F–85°F.",
+            "When sprouts reach 6 to 9 inches with 4 to 6 leaves (late April to mid-May, once night temperatures stay above 55°F and soil exceeds 65°F), gently twist each slip off the mother root at the soil line—leaving the root intact to produce a second flush.",
+            "Root detached slips in 2 inches of clean water for 3 to 5 days (changing water daily) until white root nubs form, then transplant into loose 8-inch-tall ridges spaced 12–16 inches apart, burying all but the top 3–4 leaves and watering heavily.",
+            "Dig roots in late September or October BEFORE soil temperatures drop below 55°F or frost blackens the vines (frost-damaged vines send bitter rot compounds into roots within 48 hours—if frost hits unexpectedly, cut vines off at ground level that same morning).",
+            "Do NOT wash freshly dug roots; brush off loose dry dirt gently so you do not skin the tender peel. Cure immediately for 4 to 7 days in a warm, humid space (85°F and 85%–90% relative humidity—a sunlit car trunk with cracked windows, a closed shed with open water pans, or a dark bathroom with a hot water tub works off-grid) so wounds suberize and starches convert to sugar.",
+            "Wrap cured roots individually in dry newspaper or nestle in dry sawdust/sand inside ventilated crates stored at 55°F–60°F (never a 40°F refrigerator or freezing garage). Inspect monthly and pull any softening root immediately."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Why Nixtamalization Matters If Field Corn Becomes Your Staple Grain",
+          "text": "If a family eats untreated dent or flint corn as a primary daily calorie source for months, niacin (vitamin B3) remains chemically bound and unavailable, risking pellagra. Simmering dry field corn kernels for 45–60 minutes in water with 1 tablespoon of food-grade pickling lime (calcium hydroxide) or 1/2 cup of clean sifted hardwood ash per quart of dry corn, steeping overnight, and rinsing off the loosened hulls converts corn into hominy/masa—unlocking niacin, adding bioavailable calcium, and dramatically improving protein digestibility."
+        }
+      ]
+    },
+    {
+      "id": "craighead-12-month-calendar",
+      "heading": "3. Complete 12-Month Craighead County Planting & Harvest Calendar",
+      "lead": "Northeast Arkansas delivers three distinct growing seasons—early spring cool crops, high-summer heat staples, and a crucial autumn second-season push—if you hit tight planting windows before July heat and late-October freezes close the gate.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "University of Arkansas Cooperative Extension publication MP422 divides the state into five frost zones (A through E). Jonesboro and Craighead County straddle the boundary of Zones C and D, meaning spring plantings happen roughly 7 to 10 days later than Little Rock and fall plantings must go into the ground 7 to 10 days earlier than southern Arkansas so crops reach full size before daylight drops below 10 hours in mid-November. The single greatest mistake new Arkansas homesteaders make is shutting down their gardens in August heat: planting your fall brassicas, turnips, collards, bush beans, carrots, lettuce, and spinach between August 1 and September 15 produces nearly half of your year's fresh nutrition and supplies living greens well into January."
+        },
+        {
+          "type": "table",
+          "title": "Craighead County / Jonesboro 12-Month Homestead Production Schedule (USDA Zone 7b/8a)",
+          "headers": [
+            "Month",
+            "Indoor Starts & Propagation",
+            "Direct Sow & Outdoor Transplants",
+            "Soil, Water & Pest Maintenance",
+            "Harvest & Preservation"
+          ],
+          "rows": [
+            [
+              "January",
+              "Run 10-seed germination tests on saved seeds; inventory tools, lime, twine, and hardware cloth. Late Jan: start onions, leeks, broccoli, cabbage, and cauliflower indoors under lights.",
+              "None outdoors in open beds; sow cold-hardy spinach or radishes inside cold frames on sunny days.",
+              "Turn compost piles; shred and stockpile oak/hickory leaves; vent cold frames whenever sunny temps exceed 45°F.",
+              "Harvest overwintered collards, kale, turnip greens, leeks, and cold-frame spinach. Inspect stored sweet potatoes and winter squash."
+            ],
+            [
+              "February",
+              "Start tomatoes (late Feb), peppers, and eggplant indoors 6–8 weeks before mid-April transplant; cut Irish potato seed pieces 48 hrs before planting so cut surfaces callous.",
+              "Mid-to-late Feb: direct-sow English peas, spinach, radishes, turnips, mustard, beets, carrots, and onion sets; plant Irish potatoes (Feb 15–Mar 15).",
+              "Spread cured compost 1–2\" on spring beds; avoid working wet clay or loess soils. Keep frost cloth ready for teens/20s freezes.",
+              "Continued harvest of wintered collards, kale, and overwintered garlic scapes/chives; check water-glassed eggs and root storage."
+            ],
+            [
+              "March",
+              "Bed sweet potatoes in warm damp sand (mid-March) for slip production; start early herbs and Blue Hubbard trap-crop squash in biodegradable pots late March.",
+              "Early-to-mid Mar: transplant hardened-off broccoli, cabbage, cauliflower, lettuce, and Swiss chard; finish Irish potato planting by Mar 20.",
+              "Hill emerging potato shoots to protect against late 28°F snaps; erect trellises and bean poles while ground is soft; prepare drip lines and ollas.",
+              "First spring radishes, baby spinach, lettuce thinnings, green onions, and overwintered greens."
+            ],
+            [
+              "April",
+              "Keep sweet potato slip beds warm (75–85°F) and moist; pot up tomatoes into deeper containers if cold snaps delay planting past Apr 10.",
+              "Apr 1–7 avg last frost. Apr 10–25: transplant tomatoes, peppers, eggplant; direct-sow bush/pole beans, dent/sweet corn (1st block), cucumbers, summer squash, and Blue Hubbard trap perimeter.",
+              "Terminate crimson clover and cereal rye cover crops at bloom (mid-April); scout daily for cabbage loopers and flea beetles; install foil collars on cucurbit stems.",
+              "English peas, lettuce, spinach, radishes, beets, early broccoli, and turnip greens."
+            ],
+            [
+              "May",
+              "Detach and water-root sweet potato slips; sow second succession of dent/sweet corn 14–21 days after April block (or isolate by 21+ days for pure seed).",
+              "Soil >65°F: plant sweet potato slips (May 1–25), southern peas/cowpeas, okra, winter squash (Butternut/Seminole), cantaloupe, and lima beans.",
+              "Apply 4–6\" straw or shredded-leaf mulch once soil is warm; prune lower 12–18\" of tomato leaves against early blight; begin daily squash-bug egg patrols.",
+              "Spring cabbage, broccoli, carrots, beets, English peas, snap beans, first zucchini, and early new Irish potatoes."
+            ],
+            [
+              "June",
+              "Mid-June: sow fall tomato transplants in shaded pots for July 1–15 field setting (U of A MP422).",
+              "Second succession of southern peas, okra, and winter squash (through June 15); sow Iron-Clay cowpeas on any harvested spring beds.",
+              "Switch to deep early-morning drip/olla irrigation (1–1.5\"/wk); check tomato hornworms at dusk; harvest Irish potatoes before soil reaches 85°F.",
+              "Main Irish potato dig (mid-to-late June), snap beans, first tomatoes, squash, cucumbers, okra, garlic harvest and curing."
+            ],
+            [
+              "July",
+              "July 1–15: start fall broccoli, cabbage, cauliflower, and collard transplants in shaded nursery trays (4 weeks before August field planting).",
+              "July 1–15: set fall tomato transplants and sow final corn block. July 15–Aug 1: direct-sow fall southern peas and summer squash.",
+              "Peak heat & drought defense: refill ollas every 2–3 days, deploy 30–50% shade cloth over vulnerable seedlings and rabbit hutches, remove blight-struck spring tomato vines.",
+              "Peak tomatoes, okra (pick every 48 hrs), southern peas, sweet corn, cucumbers, peppers; begin canning, dehydrating, and wet-fermenting tomato seed."
+            ],
+            [
+              "August",
+              "Keep fall brassica seedlings shaded and evenly moist; prepare damp-burlap shading boards for cool-season direct-sown beds.",
+              "Aug 1–15: direct-sow bush/lima beans, carrots, beets, cucumbers; transplant fall broccoli/cauliflower (Aug 1–Sept 1) and cabbage (Aug 10–Sept 1). Aug 15–31: collards, turnips, mustard, kale, lettuce.",
+              "Pre-water hot seed furrows at dusk and cover with wet burlap or wooden boards until sprouts break ground (check daily!); inspect fall brassicas for migrating loopers and harlequin bugs.",
+              "Dry bean and cowpea seed pods (harvest before late-Aug rains mold pods), dry dent corn ears, okra, peppers, first cured winter squash."
+            ],
+            [
+              "September",
+              "Collect and dry open-pollinated bean, cowpea, okra, pepper, and squash seeds; label envelopes with variety and harvest date.",
+              "Sept 1–15: final sowing of spinach, lettuce, radishes, turnips, mustard, kale, and collards. Sept 15–30: sow crimson clover and cereal rye cover crops on emptied summer beds.",
+              "Reduce watering on maturing sweet potatoes and winter squash to prevent skin cracking; stage curing crates and cold-frame glazing before first cold fronts.",
+              "Early sweet potato harvest (late Sept), winter squash harvest and 10–14 day curing, fall snap beans, late tomatoes, okra, dry corn."
+            ],
+            [
+              "October",
+              "Complete germination drying (<8% moisture) and jar storage for all saved summer seeds.",
+              "Oct 1–31: plant hardneck/softneck garlic cloves (1.5\" deep, 6\" apart) and overwintering cereal rye cover crop; install PVC hoops and 6-mil poly low tunnels over fall greens.",
+              "Avg first frost Oct 24–Nov 1. Finish sweet potato dig BEFORE soil drops below 55°F or frost kills vines; cure 4–7 days at 85°F/90% RH. Pull and burn/bag diseased solanaceous stalks.",
+              "Main sweet potato harvest, final winter squash and pumpkins, fall tomatoes (pick mature-green before frost to ripen indoors), fall broccoli, radishes, turnips, lettuce."
+            ],
+            [
+              "November",
+              "Clean, oil, and sharpen hoes, forks, and pruners; audit winter firewood, rabbit hay, and chicken scratch reserves.",
+              "Finish garlic planting by Nov 15 and mulch 4\" deep with straw; finish broadcast cereal rye by Nov 10.",
+              "Gather abundant Crowley's Ridge oak/hickory leaves for leaf-mold cages and deep winter bed blankets; insulate exposed spigots and rain barrels against freeze bursts.",
+              "Peak frost-sweetened collards, kale, cabbage, turnips, carrots (mulched 6\" deep in-ground for live winter storage), spinach, and lettuce."
+            ],
+            [
+              "December",
+              "Update garden map for next year's 3-year family rotation (keep tomatoes/potatoes/peppers/eggplant off any bed used in the past 2 years).",
+              "Dormant month outdoors; protect cold frames with double blankets or straw bales on nights dipping below 18°F.",
+              "Inspect stored sweet potatoes, Irish potatoes, winter squash, and seed jars for condensation or rodent gnawing; check poultry coop ventilation and rabbit water crocks twice daily during freezes.",
+              "Live harvest from cold frames and heavy-mulched beds: collards, kale, spinach, turnips, carrots, leeks, and stored root/grain/egg pantry."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "tip",
+          "title": "Beating August Thermodormancy in Craighead County Fall Gardens",
+          "text": "Lettuce and spinach seeds go dormant when soil exceeds 80°F–85°F, and carrot seeds die instantly if the top 1/4 inch of crusted loess dries out in an August afternoon. Pre-soak furrows deeply at sunset, sow seed, cover with fine compost instead of crusting clay, and lay damp burlap or weathered 1x6 boards directly over the row. Lift the boards every morning at dawn—the instant the first pale hooks emerge (2–4 days for lettuce/brassicas, 7–10 days for carrots), remove the boards and erect 30%–50% shade cloth 18 inches above the row for two weeks."
+        }
+      ]
+    },
+    {
+      "id": "true-seed-saving",
+      "heading": "4. True Seed-Saving for Multi-Year Household Independence",
+      "lead": "Buying new seed packets every spring ends the day supply lines break—only open-pollinated heirloom varieties, isolated properly by species, dried below 8% moisture, and germination-tested each winter guarantee food in Year Two and Year Five.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Before saving a single seed, understand the genetic line between open-pollinated (OP / heirloom) varieties and F1 hybrids. An F1 hybrid is the controlled first-generation cross of two proprietary inbred parent lines; it grows vigorously in Year One, but seed saved from its fruit genetically unravels in the F2 generation into wildly inconsistent, lower-yielding, or disease-prone offspring. Stock your pre-crisis seed vault exclusively with proven open-pollinated varieties adapted to the Mid-South (such as Arkansas Traveler tomato, Beauregard or Centennial sweet potato stock, Pinkeye Purple Hull cowpea, Hickory King dent corn, Waltham Butternut and Seminole pumpkin, Clemson Spineless okra, and Georgia Southern collards). Equally important is maintaining minimum population sizes to prevent inbreeding depression: save seed from at least 10 to 20 healthy plants of self-pollinating crops (beans, cowpeas, tomatoes), 20+ plants for squash or okra where feasible, and at least 100 to 200 plants for wind-pollinated corn (saving kernels from the middle of at least 50 ears rather than one giant ear)."
+        },
+        {
+          "type": "table",
+          "title": "Seed-Saving Species Compatibility, Isolation Distances & Longevity (Seed Savers Exchange Standards)",
+          "headers": [
+            "Crop & Botanical Species",
+            "Pollination Mode",
+            "Isolation Distance (Same Species)",
+            "Small-Garden Isolation Workaround",
+            "Expected Viability (<8% Moisture, Cool)"
+          ],
+          "rows": [
+            [
+              "Common Dry/Snap Beans (Phaseolus vulgaris)",
+              "Self-pollinated (cleistogamous)",
+              "10–20 ft (50 ft if heavy bees)",
+              "Separate varieties with a taller buffer crop (corn or okra). Does NOT cross with lima beans (P. lunatus) or cowpeas.",
+              "3–5 years"
+            ],
+            [
+              "Southern Peas / Cowpeas (Vigna unguiculata)",
+              "Mostly self, moderate bumblebee outcrossing",
+              "20–50 ft (150 ft for strict purity)",
+              "Grow one variety per season, or stagger planting dates by 30+ days.",
+              "3–5 years"
+            ],
+            [
+              "Tomatoes (Solanum lycopersicum)",
+              "Self-pollinated",
+              "10 ft (standard enclosed stigma); 35–50+ ft (potato-leaf / exerted stigma)",
+              "Bag unopened blossom trusses in organza mesh bags and tap flowers daily to vibrate pollen.",
+              "4–10 years"
+            ],
+            [
+              "Okra (Abelmoschus esculentus)",
+              "Self + heavy insect cross-pollination",
+              "800 ft (1/6 mile)",
+              "Grow only one variety, OR slip fine organza bags over unopened flower buds the evening before they bloom and tag the stalk with yarn.",
+              "3–5 years"
+            ],
+            [
+              "Squash & Pumpkins (4 distinct Cucurbita species)",
+              "Insect-pollinated (bees)",
+              "1,600 ft (1/2 mile) within same species",
+              "Grow ONE variety from each species simultaneously—they will NOT cross: C. moschata (Butternut/Seminole), C. pepo (Zucchini/Acorn), C. maxima (Hubbard), C. argyrosperma (Cushaw). Or tape blossoms shut dusk-before and hand-pollinate at dawn.",
+              "4–6 years"
+            ],
+            [
+              "Corn — Dent, Flint, Sweet, Popcorn (Zea mays)",
+              "Wind-pollinated",
+              "1–2 miles (all corn types cross freely!)",
+              "Temporal isolation: stagger silking dates by at least 21 days from any neighbor's field corn (crucial in Craighead County!), or hand-bag tassels and shoots.",
+              "2–4 years"
+            ],
+            [
+              "Brassicas — Collards, Kale, Cabbage, Broccoli (Brassica oleracea) & Turnips (B. rapa)",
+              "Insect-pollinated (biennial—flowers Year 2)",
+              "1,600 ft (1/2 mile) within same species",
+              "Overwinter one B. oleracea crop (e.g., collards) to bolt in Year 2, and keep all other B. oleracea pinched from flowering. Turnips (B. rapa) will not cross with collards.",
+              "4–5 years"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Dry-Seed Harvesting & Weevil-Proofing (Beans, Cowpeas, Corn, Okra, Greens)",
+          "items": [
+            "Leave designated seed pods on the healthiest, earliest, most disease-free plants past edible stage until pods turn papery tan/brown and seeds rattle loosely inside (for okra, pods turn woody brown and split at seams; for corn, husks turn bleached dry and kernels resist a thumbnail dent).",
+            "Harvest dry pods on a low-humidity afternoon after dew evaporates; if multi-day rain threatens rot, pull whole vines and hang upside down in a dry barn, carport, or porch out of direct rain to finish ripening on the stem.",
+            "Thresh small batches by placing crisp pods inside a clean pillowcase or burlap sack and beating gently against a smooth floor or stomping lightly, then winnow chaff away by pouring slowly from bucket to bucket across a light breeze.",
+            "Protect legumes from Arkansas cowpea and bean weevils (Callosobruchus maculatus), whose invisible eggs hatch inside stored jars and turn beans to dust: if grid power exists, freeze thoroughly dried seed (<8% moisture) in sealed jars at 0°F for 72 hours, then let jars warm fully to room temperature BEFORE opening so condensation never wets the seed. Off-grid, mix 1 tablespoon of food-grade diatomaceous earth per gallon of dry beans or coat seed-stock jars with a tight lid and inspect every 30 days."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Wet-Fermentation Seed Extraction (Tomatoes & Seed-Mature Cucumbers)",
+          "items": [
+            "Select fully vine-ripened, blemish-free tomatoes (for cucumbers, allow fruit to grow bloated, tough, and bright yellow or orange on the vine—green eating cucumbers contain immature, non-viable seed).",
+            "Slice fruit horizontally across the equator and squeeze seeds, gel, and juice into a clean labeled glass jar; add 1 to 2 tablespoons of non-chlorinated water only if the pulp is too thick to stir.",
+            "Cover jar mouth loosely with cheesecloth or a coffee filter secured by a rubber band (keeps fruit flies out while letting gases escape) and place in a warm shaded spot at 70°F–86°F for 48 to 72 hours (stirring twice daily).",
+            "Stop fermentation as soon as a thin white-gray mold film caps the surface and the slippery germination-inhibiting gel sac dissolves cleanly (do NOT exceed 72–96 hours in 80°F+ weather or seeds will germinate inside the jar!).",
+            "Skim off surface mold, add 3x volume of clean cool water, swirl vigorously, and wait 30 seconds: heavy viable seeds sink cleanly to the bottom while hollow seeds and pulp float. Slowly decant the floating debris; repeat 3 to 4 times until water runs crystal clear over clean sunken seeds.",
+            "Pour clean seeds into a fine-mesh strainer, blot underside with a towel, and spread in a single thin layer on a glazed ceramic plate, glass baking dish, or unbleached coffee filter (NEVER paper towels, which bond permanently to wet tomato seeds). Dry 7 to 14 days in moving indoor air under 95°F—never in an oven or direct hot sun."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Drying Below 8% Moisture, Harrington's Rule of 100 & Germination Testing",
+          "items": [
+            "Verify dryness before sealing: Harrington's Rules establish that between 5% and 14% moisture, every 1% drop in seed moisture doubles storage life, and every 10°F drop in storage temperature doubles storage life. Aim for Temperature (°F) + Relative Humidity (%) < 100, and dry all seed below 8% moisture.",
+            "Perform the field shatter/snap test without a moisture meter: strike a single test bean or corn kernel on a hard surface with a hammer—at <8% moisture it shatters cleanly into brittle fragments; if it dents or smashes flat, keep drying! Bend a dry squash or cucumber seed—it must snap crisply in half rather than flexing.",
+            "Seal dried seeds inside labeled paper envelopes tucked into airtight Mason jars with two-piece lids or rubber gaskets. Drop a porous cloth packet of food-grade silica gel beads—or an emergency desiccant made from equal weight of dry powdered milk or oven-toasted dry white rice wrapped in tissue—at the bottom of each jar to pull residual Arkansas humidity down below 30% RH.",
+            "Store jars in the coolest, darkest interior closet or floor-level crawlspace vault (target 45°F–60°F, stable temperature, zero sunlight).",
+            "Every January, run a Damp-Paper-Towel Germination Test on every lot older than 1 year: place 10 (or 25) counted seeds evenly spaced on a moist (not dripping) folded paper towel or clean cotton rag, seal inside a labeled zip bag or covered glass jar at 70°F–75°F, and count sprouted roots after 7–14 days. Multiply sprouted count by 10 (for 10 seeds) for germination %: 80%–100% = normal seeding; 50%–79% = sow double density; under 50% = prioritize immediate grow-out to regenerate fresh stock."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Craighead County Field Corn Contamination Alert",
+          "text": "Craighead County is surrounded by thousands of acres of commercial hybrid field corn that sheds clouds of wind-borne pollen from mid-June through early July. If you grow open-pollinated dent or sweet corn for seed within a mile of commercial cornfields, your crop WILL cross unless you stagger your planting date so your garden corn silks at least 21 days earlier or 21 days later than surrounding farm fields (for example, an early July planting silking in late August after commercial fields have dried down)."
+        }
+      ]
+    },
+    {
+      "id": "pests-blight-drought-extension",
+      "heading": "5. Managing Arkansas Pests, Fungal Blight & Drought Without Commercial Sprays",
+      "lead": "When chemical shelves are empty, surviving Northeast Arkansas insects, fungal blights, and 100°F July droughts comes down to physical barriers, daily dawn scouting, perimeter trap crops, root-zone olla irrigation, and winter cold frames.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Warm, humid Mid-South nights turn gardens into an incubator for both chewing/sucking insects and soil-borne fungal spores. Commercial gardeners spray weekly with chlorothalonil, permethrin, or carbaryl, but off-grid food security cannot depend on synthetic chemicals that vanish in a crisis and wipe out the native lady beetles, spiders, and parasitic wasps doing free pest control for you. Instead, effective zero-spray defense layers four tactics: (1) genetic resistance (choosing solid-stem Cucurbita moschata squash and Arkansas Traveler tomatoes), (2) physical exclusion (fine insect netting, foil stem collars, 4-inch straw splash barriers), (3) concentrated trapping and dawn hand-destruction before first-generation females lay hundreds of eggs, and (4) disciplined moisture and airflow control."
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Zero-Spray Pest & Disease Countermeasure Matrix (U of A Extension IPM)",
+          "headers": [
+            "Pest / Disease Threat",
+            "Field Identification & Peak Timing",
+            "Zero-Chemical Countermeasures",
+            "Critical Failure Mode to Avoid"
+          ],
+          "rows": [
+            [
+              "Squash Bug (Anasa tristis)",
+              "Flat gray-brown adults & clusters of shiny bronze/copper oval eggs tucked in V-veins on leaf undersides; May–Sept.",
+              "Lay flat wooden boards between rows overnight—adults congregate underneath and are crushed at dawn. Strip egg clusters weekly using duct tape wrapped sticky-side-out around fingers; drop nymphs into soapy water.",
+              "Waiting until July when gray nymphs swarm hundreds-strong; once established, they inject toxins causing rapid 'Anasa wilt.'"
+            ],
+            [
+              "Squash Vine Borer (Melittia cucurbitae)",
+              "Orange-and-black clear-winged day-flying moth; sawdust-like wet yellow frass oozing from stem base followed by sudden midday wilt; May–July.",
+              "Plant Blue Hubbard (C. maxima) as a perimeter trap crop 2 weeks early—moths overwhelmingly prefer it; destroy infested trap vines before larvae exit to pupate. Wrap main stems in 4\" aluminum foil collars; rely on solid-stem C. moschata (Butternut/Seminole). If bored, slit stem lengthwise with razor, extract white grub, and bury stem node under damp compost to re-root.",
+              "Spraying leaves after wilting starts—U of A Extension confirms once larvae tunnel inside the hollow stem, external sprays cannot reach them."
+            ],
+            [
+              "Tomato Hornworm (Manduca quinquemaculata)",
+              "Thumb-sized green caterpillars with diagonal white stripes and rear horn; stripped upper tomato branches & black grenade-like droppings; June–Sept.",
+              "Scout at dawn/dusk (or scan leaves at night with a cheap 365–395nm UV LED flashlight—hornworms glow neon green!). Hand-pick and feed to laying hens.",
+              "Killing a hornworm covered in tiny white rice-like cocoons—those are parasitic braconid wasp pupae (Cotesia congregata) already killing the worm; leave it alive to hatch dozens of allies!"
+            ],
+            [
+              "Cabbage Looper & Harlequin Bug",
+              "Green inchworms chewing ragged holes; black-and-orange shield bugs laying black-and-white striped 'barrel' eggs on collards/cabbage; Apr–May & Aug–Oct.",
+              "Drape fine tulle or agricultural insect netting (0.8 mm mesh) over PVC hoops the EXACT day you seed or transplant brassicas; seal edges with soil/bricks. Hand-crush striped barrel eggs every 3 days.",
+              "Covering beds AFTER moths have already laid eggs inside, trapping caterpillars under the net away from predatory wasps."
+            ],
+            [
+              "Early Blight (Alternaria solani) & Septoria Leaf Spot",
+              "Brown-black concentric 'target' rings (Early Blight) or tiny dark speckles with tan centers (Septoria) starting on lowest oldest tomato leaves after warm rains; June–Sept (U of A FSA7509).",
+              "Enforce strict 3-year rotation off solanaceous beds; prune all foliage off bottom 12–18\" of tomato stems; lay 4\" clean straw mulch to block rain-splash spores; space 36\" wide for airflow; water ONLY at soil level in early morning.",
+              "Overhead sprinkler watering at dusk (wet leaves overnight guarantee spore germination) or throwing diseased vines into cold compost."
+            ],
+            [
+              "Blossom End Rot (Tomatoes & Peppers)",
+              "Flat, leathery black sunken patch on bottom blossom end of green/ripening fruit; hot dry spells June–Aug.",
+              "Caused by erratic soil moisture halting calcium transport up the stem—not usually a lack of calcium in Crowley's Ridge soils. Apply 4\" mulch and deliver steady root-zone moisture via drip or buried ollas.",
+              "Dumping raw baking soda or excessive lime onto beds mid-summer, which worsens nutrient lockout without fixing moisture swings."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Drought-Proofing July–August Heat with Buried Clay Ollas & Gravity Drip",
+          "items": [
+            "Build low-cost DIY clay ollas from unglazed terracotta flower pots (6-to-10-inch diameter): seal the bottom drainage hole permanently using aquarium-grade silicone, mortar, or a tight wooden cork sealed with melted beeswax.",
+            "For double-capacity jugs, mortar two matching unglazed terracotta pots rim-to-rim (leaving one drainage hole open at the top as a fill spout) and let cure 48 hours.",
+            "Bury each olla up to its rim right in the center of your planting bed every 3 feet before setting transplants or sowing seed, and cap the open mouth with a flat saucer or smooth stone to block mosquito breeding and evaporation.",
+            "Fill ollas with rainwater every 2 to 4 days (more often in 100°F July heat). Water seeps slowly through the microscopic clay pores ONLY as surrounding soil dries and creates suction—cutting water consumption by 50% to 70% versus surface hose watering while keeping foliage bone-dry against fungal blight.",
+            "For larger row crops (corn, potatoes, beans), elevate 55-gallon food-grade rain barrels on solid cinderblock stands 4 feet high (producing ~1.7 PSI gravity head) and feed low-pressure 1/2-inch mainline tubing with pin-pricked 1/4-inch drip lines laid UNDER your 4-inch straw mulch. Deliver roughly 1 to 1.5 inches of water per week (620 gallons per 1,000 sq ft per inch) in two deep soakings rather than shallow daily sprinkles."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Cold Frames & Low Tunnels to Stretch Craighead County Harvests Through Winter",
+          "items": [
+            "Site cold frames on a well-drained, full-sun south-facing slope sheltered from northwest winter windbreaks. Construct a tight wood or straw-bale box 18–24 inches high at the back (north) wall and 10–12 inches high at the front (south) wall—creating a ~30°–35° south-facing tilt matched to Jonesboro's 35.8°N latitude for maximum winter solar gain.",
+            "Hinge salvaged glass storm windows or twin-wall polycarbonate panels tightly to the top lip with weatherstripping; place black-painted 1-gallon plastic water jugs along the north interior wall to absorb daytime solar heat and radiate it back overnight.",
+            "For full 4-foot-wide garden beds, build instant low tunnels by driving 2-foot lengths of 1/2-inch rebar 12 inches into the soil every 4 feet along both bed edges, arching 10-foot lengths of 1/2-inch Schedule 40 PVC pipe over the rebar, and clamping 6-mil UV-stabilized greenhouse plastic (or heavy 1.5 oz/sq yd frost cloth) over the hoops with spring clamps and sandbags.",
+            "Enforce strict ventilation discipline: even when Jonesboro outdoor air sits at 42°F under bright December sun, a sealed cold frame or plastic low tunnel will spike past 95°F within two hours and cook spinach, lettuce, and kale. Prop lids open 4–6 inches by 9:30 AM on sunny days whenever outdoor air tops 40°F, and close tightly 90 minutes before sunset to trap daytime ground heat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backyard-hens-rabbits",
+      "heading": "6. Backyard Laying Hens & Meat Rabbits for Off-Grid Protein",
+      "lead": "Six to ten laying hens and a breeding trio of meat rabbits fit easily on a suburban or rural Craighead County lot, converting garden scraps, yard forage, and simple grains into reliable year-round eggs, lean meat, and garden fertilizer—provided you fortify against Arkansas predators and July heat.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Relying exclusively on vegetable beds leaves a household dangerously thin on complete amino acids, vitamin B12, and dense dietary fat. Pairing laying hens with meat rabbits solves both protein and soil fertility in a tight footprint. A flock of 8 to 10 hardy dual-purpose hens (such as Rhode Island Red, Australorp, Barred Rock, Buff Orpington, or ISA Brown) yields 5 to 8 eggs daily through spring and summer and 3 to 5 eggs daily through winter—roughly 1,800 to 2,400 eggs per year—while turning kitchen waste, fallen fruit, weed seeds, and garden pests into rich compost nitrogen. Meanwhile, a single breeding trio of commercial-type meat rabbits (1 buck and 2 does of New Zealand White, Californian, or TAMUK Composite—a Texas A&M line bred specifically for Southern heat tolerance) requires zero city-disturbing noise, converts feed at an exceptional 3.5 to 4.0 pounds of feed per pound of live gain, and produces 4 to 5 litters per doe per year (30 to 40 five-pound fryers yielding 80 to 110+ pounds of dressed meat annually) plus immediately usable 'cold' manure pellets."
+        },
+        {
+          "type": "table",
+          "title": "Homestead Poultry & Meat Rabbit Space, Housing & Production Specifications",
+          "headers": [
+            "Parameter",
+            "Backyard Laying Hens (8–10 Birds)",
+            "Meat Rabbits (1 Buck + 2 Does + Grow-Out)"
+          ],
+          "rows": [
+            [
+              "Minimum Indoor / Cage Space",
+              "3–4 sq ft per standard hen inside coop (5+ sq ft if winter-confined); 10–12\" roost width per bird using flat 2x4 wide-side up.",
+              "Adults: min 30\" x 36\" x 18\" tall (7.5–8 sq ft) per breeding buck/doe. Grow-out cage: 30\" x 36\" holds 6–8 weaned fryers to 10–12 weeks."
+            ],
+            [
+              "Outdoor Run / Nesting Spec",
+              "Min 10 sq ft per bird in covered predator-proof run; 1 nesting box (12\"x12\"x12\") per 3–4 hens placed lower than roost bars.",
+              "14-gauge 1/2\" x 1\" welded wire floors (lets droppings fall through cleanly) with a 12\"x12\" solid resting mat; nest box 10\"x18\"x10\" added Day 28 of 31-day gestation."
+            ],
+            [
+              "Ventilation & Thermal Thresholds",
+              "1 sq ft high eave ventilation per bird (above roost level, zero direct drafts) to exhaust humid ammonia and prevent winter comb frostbite.",
+              "Optimal 50°F–70°F. WARNING: 80°F–85°F causes temporary buck sterility (60–90 day recovery!); 90°F+ risks rapid fatal heat stroke."
+            ],
+            [
+              "Daily Feed & Water Requirement",
+              "~0.25 lb (4 oz) balanced 16% layer ration/bird/day + free-choice crushed oyster shell or baked eggshells + granite grit + 1–2 cups clean water/bird/day.",
+              "4–6 oz 16%–18% pellets/day for dry adults (free-choice for nursing does & grow-outs) + unlimited grass hay + 1–2 pints cool water/day (doubles in July)."
+            ],
+            [
+              "Annual Household Output",
+              "200–280 eggs/hen/year (Years 1–2); drops ~15–20%/year after Year 2. Older stewing hens provide rich bone broth and fat.",
+              "28–40 fryers/year from 2 does (~5 lbs live / 2.75 lbs dressed each at 10–12 weeks) = 80–110+ lbs lean meat + 200+ lbs cold garden manure."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Fortifying Coops & Hutches Against Northeast Arkansas Predators",
+          "items": [
+            "Strip out every square inch of thin hexagonal 'chicken wire' on openings—raccoons, coyotes, mink, and neighborhood dogs rip through chicken wire in seconds. Armor all coop windows, vents, and run walls with 1/2-inch 19-gauge galvanized welded hardware cloth fastened every 4 inches with wood battens and screws with fender washers (never bare staples).",
+            "Defeat digging predators (coyotes, foxes, stray dogs, skunks) by trenching or folding an 18-to-24-inch outward L-shaped apron of 1/2-inch hardware cloth or heavy 14-gauge welded wire flat onto the ground around the entire run perimeter, pinned with landscape staples and covered with 2 inches of soil or gravel.",
+            "Install two-step locking latches (spring-loaded barrel bolts clipped with steel carabiners) on every coop door, pop-door, and nest-box lid—Craighead County raccoons routinely unlatch simple hooks and slide bolts.",
+            "Cover the entire outdoor run overhead with welded wire, galvanized metal roofing, or heavy knotted aviary netting to stop red-tailed hawks, Cooper's hawks, and great horned owls, and seal any gap larger than 1/2 inch against black rat snakes and weasels.",
+            "Elevate rabbit hutches 30 to 36 inches off the ground inside a solid-roofed, hardware-cloth-skirted shelter so roaming dogs cannot jump up and terrorize rabbits to death through cage floors (fright alone can trigger fatal spinal fractures or heart failure in caged rabbits)."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Off-Grid Feeding, Foraging & Arkansas Summer Rabbit Heat Defense",
+          "items": [
+            "Stretch stored whole grains for hens by lacto-fermenting: submerge whole wheat, oats, cracked corn, or layer mash under 2 inches of non-chlorinated water in a food-grade bucket for 48 to 72 hours (stirring daily until mildly tangy and bubbly). Fermenting unlocks bioavailability and reduces daily grain consumption by 15%–25% while improving shell strength.",
+            "Build a predator-fenced deep-litter compost scratch yard inside the chicken run: dump garden weeds, lawn clippings, fallen leaves, and kitchen scraps directly into the run so hens harvest earthworms, grubs, beetles, and black soldier fly larvae while turning finished compost for your beds. Always dry, bake at 250°F for 15 minutes, and crush your own eggshells to return calcium without teaching hens to eat raw eggs.",
+            "Transition meat rabbits gradually (over 10–14 days to prevent fatal gut stasis/bloat) toward a low-bag-feed forage diet built on clean sun-cured grass/clover hay plus fresh local browse: mulberry, willow, apple, and blackberry canes/leaves, dandelion, plantain, white/crimson clover, sweet potato vines, comfrey, and sunflower heads. NEVER feed rabbits tomato/potato/pepper vines (toxic nightshades), rhubarb leaves, avocado, iceberg lettuce, or hot moldy lawnmower clippings.",
+            "Execute the Arkansas Rabbit Heat Protocol from June through September: suspend breeding from late May through early September so pregnant does do not kindle in 95°F heat; house bucks on the lowest shaded tier under mature hardwood canopy plus 50% breathable shade cloth (never solid plastic tarps that trap hot air); place frozen 2-liter water bottles (if power exists) or soaked, shaded ceramic floor tiles and earthen crocks inside every cage at noon. If a rabbit sprawls limp, pants open-mouthed, or shows wet nostrils, immediately mist or wipe its ears with cool (never ice-shock) water and move it to the coolest indoor floor.",
+            "Avoid 'rabbit starvation' (protein poisoning): rabbit meat is extremely lean (<4% fat). Whenever rabbit is a primary meat source, ALWAYS cook and serve it alongside dietary fat and carbohydrates—egg yolks, rendered chicken fat/lard, black walnuts/pecans, olive/sunflower oil, sweet potatoes, or winter squash."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Check Municipal Ordinances Before Expanding Within Jonesboro City Limits",
+          "text": "If you live inside incorporated Jonesboro city limits rather than unincorporated Craighead County, verify current municipal zoning allowances for hen counts, coop setbacks from neighboring dwellings, and rooster prohibitions before building permanent structures. Even where roosters are barred, hens lay identically without a rooster—you only need a rooster if you intend to hatch replacement chicks."
+        }
+      ]
+    },
+    {
+      "id": "off-grid-egg-storage-water-glassing",
+      "heading": "7. Unrefrigerated Egg Preservation: Water-Glassing in Hydrated Lime",
+      "lead": "Spring and summer hens lay far more eggs than a household eats while winter hens slow to a trickle—water-glassing clean, unwashed farm eggs in food-grade hydrated lime bridges that seasonal gap for 12 to 18 months with zero electricity.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "When a hen lays an egg, the last layer deposited over the porous calcium-carbonate shell is an invisible, antimicrobial glycoprotein coating called the cuticle or 'bloom.' Commercial grocery eggs are washed in hot alkaline detergent that strips this bloom away, requiring constant 40°F refrigeration to keep bacteria out. Traditional homestead 'water-glassing' (historically done with sodium silicate and modernized using food-grade calcium hydroxide—hydrated/pickling lime) submerges spotless, unwashed farm eggs in a saturated high-alkaline lime bath (pH ~12.4). The dissolved calcium hydroxide seals the shell's microscopic pores from the outside, arrests moisture evaporation from the egg white, and creates an alkaline barrier hostile to spoilage bacteria, allowing eggs laid during peak April–June production to stay edible at cool room temperature (50°F–68°F) through the following winter and beyond."
+        },
+        {
+          "type": "steps",
+          "title": "Exact Step-by-Step Water-Glassing Procedure (1 oz Lime per 1 Quart Water)",
+          "items": [
+            "Gather supplies: pure food-grade calcium hydroxide (sold in canning aisles as pickling lime, e.g., Mrs. Wages Pickling Lime—NEVER agricultural garden lime/calcium carbonate and NEVER caustic quicklime/calcium oxide), cool non-chlorinated water (filtered, spring, or tap water left uncovered 24 hours to off-gas chlorine), a digital kitchen scale, and non-reactive food-grade containers (2-gallon or 5-gallon HDPE #2 buckets with gasketed lids, or wide-mouth 1-gallon glass jars—NEVER aluminum or galvanized metal).",
+            "Weigh out EXACTLY 1 ounce (28.35 grams) of pickling lime by weight for every 1 quart (32 fl oz) of water—or 4 ounces (113 grams) of lime per 1 gallon of water. (Only if no scale is available, measure roughly 2 slightly heaping tablespoons per quart, recognizing powder density varies.)",
+            "Whisk the weighed lime thoroughly into the cool water inside your clean storage container until uniformly milky. Note: a thin layer of undissolved white lime sediment will naturally settle to the bottom—this is normal and indicates the solution is fully saturated.",
+            "Select ONLY fresh (laid within 1–3 days), completely UNWASHED, spotless eggs directly from clean straw-lined nest boxes. Reject any egg with manure, mud, yolk smears, calcium pimples, or thin shells—NEVER wash a dirty egg with water to 'make it clean,' because washing strips the bloom and draws bacteria through shell pores.",
+            "Candle every single candidate egg in a dark room with a bright LED flashlight held against the blunt end: reject any egg showing even a microscopic hairline spider-crack, as lime solution will seep inside and ruin the egg and potentially foul the batch.",
+            "Gently lower approved eggs one by one into the lime water POINTY-SIDE DOWN (keeping the internal air cell upward at the blunt end) using a slotted spoon or clean dry hand. Stack no more than 4 to 5 layers deep in a bucket so bottom shells do not crack under weight, and ensure at least 1 to 2 inches of liquid covers the topmost eggs at all times.",
+            "You may add freshly laid, spotless, candled eggs daily to the same container until full. Snap the lid tightly shut to prevent evaporation and surface crusting, mark the start and completion dates on the lid with permanent marker, and store in the coolest, darkest room available (ideal 50°F–65°F; never let the bucket freeze or exceed 75°F)."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Safe Extraction, 3-Stage Verification & Cooking Adjustments",
+          "items": [
+            "Wash hands thoroughly before reaching into the bucket (saturated lime water is strongly alkaline and dries skin—use clean tongs or a slotted spoon if preferred). Remove only the eggs needed for immediate use and reseal the lid tightly.",
+            "Rinse every removed egg thoroughly under clean running water to strip off the chalky lime residue BEFORE cracking so alkaline film never falls into your skillet or batter.",
+            "Perform Stage 1 & 2 Check (Visual + Plain-Water Float Test): verify the shell remained intact without hairline cracks, then gently place the rinsed egg in a deep bowl of plain cool water. An egg that sinks flat or tilts slightly on the bottom is dense and good; ANY egg that floats to the surface must be discarded immediately without cracking inside the house.",
+            "Perform Stage 3 Check (Individual Saucer Crack): crack EVERY water-glassed egg individually into a small clean saucer first—never straight into a mixing bowl with other ingredients. Confirm a clean neutral odor (zero sulfur/sour smell), clear colorless-to-slightly-cloudy white, and intact yolk before pouring into your pan.",
+            "Cook thoroughly: after 4–6 months in storage, water-glassed egg whites become slightly thinner and yolks flatten more easily, making them ideal for scrambled eggs, omelets, quiches, cornbread, pancakes, and baking (they will not whip into stiff meringues). If hard-boiling, gently prick a tiny pinhole through the shell at the blunt air-cell end with a clean needle before simmering—lime-sealed shells otherwise expand and crack in boiling water."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Food-Safety Standard & Failure Modes for Water-Glassed Eggs",
+          "text": "Modern USDA and National Center for Home Food Preservation (NCHFP) standards do not formally endorse room-temperature water-glassing because unwashed shells can harbor Salmonella enteritidis and long-term room storage carries higher risk than 40°F refrigeration. Treat water-glassing strictly as an off-grid resilience method governed by zero compromises: NEVER use washed store-bought eggs, NEVER submerge dirty or cracked eggs, keep storage cool and dark, discard an entire small jar if one egg breaks inside and turns the water foul, and always cook water-glassed eggs thoroughly to an internal temperature of 160°F+ (avoid raw mayonnaise, sunny-side-up runny yolks, or uncooked batters, especially for infants, pregnant women, elderly family members, or immunocompromised individuals)."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "University of Arkansas System Division of Agriculture Cooperative Extension Service — MP422: Year-Round Home Garden Planting Chart (uaex.uada.edu)",
+    "University of Arkansas Cooperative Extension — FSA6001 (Frost Zones), FSA6006 (Cabbage), FSA6008 (Sweet Corn), FSA6011 (Lettuce), FSA6013 (Okra), FSA6015 (Irish Potatoes), FSA6018 (Sweet Potatoes & Curing), FSA6020 (Southern Peas), FSA6078 (Winter Squash)",
+    "University of Arkansas Cooperative Extension — FSA6033 (Wood-and-Wire Three-Bin Turning Compost Bin) & FSA6036 (Understanding the Composting Process)",
+    "University of Arkansas Cooperative Extension — FSA7509 (Tomato Early Blight & Disease Management) & Cucurbit IPM / Blue Hubbard Trap Crop Guidance (uaex.uada.edu)",
+    "USDA Plant Hardiness Zone Map (2023) & NOAA National Centers for Environmental Information — Jonesboro / Craighead County, AR Frost Normals",
+    "USDA Natural Resources Conservation Service (NRCS) — Official Soil Series Descriptions (Jonesboro, Loring, Memphis Loess Silt Loams & Sharkey Alluvial Clay)",
+    "Seed Savers Exchange — Seed Saving Guide & Isolation Distance Charts; Harrington's Rules of Seed Storage (UC Davis / FAO Seed Storage Principles)",
+    "University of Wisconsin / Iowa State / UNH Extension — Wood Ash Application Limits & Common Potato Scab (Streptomyces scabies) Soil pH Management",
+    "Mississippi State University Extension & Regional Southern Land-Grant Extension Publications — Backyard Poultry Housing, Predator Proofing & Commercial/Homestead Meat Rabbit Production",
+    "LSU AgCenter & Cooperative Extension — Expected Home Vegetable Garden Yields per 100 Linear Feet"
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "id": "water-sanitation",
+  "number": "02",
+  "title": "Water Engineering, Sourcing, Purification & Sanitation",
+  "subtitle": "Northeast Arkansas Hydrogeology, Multi-Barrier Treatment, Off-Grid Extraction & Field Hygiene for Jonesboro & Crowley's Ridge",
+  "summary": "Equips a Jonesboro and Craighead County household with complete field-engineering doctrine for securing, storing, catching, pumping, filtering, and disinfecting potable water when municipal mains and grid power fail. Pairs Northeast Arkansas hydrogeology and agricultural chemical triage with a disciplined dry-sanitation and hygiene firewall engineered to stop waterborne contagion before it can disable the family.",
+  "scripture": [
+    {
+      "ref": "Proverbs 5:15",
+      "text": "Drink waters out of thine own cistern, and running waters out of thine own well.",
+      "application": "While set in the context of marital faithfulness, this proverb reflects the practical wisdom of maintaining clean, guarded household water reserves rather than relying blindly on uncertain outside supplies during crisis."
+    },
+    {
+      "ref": "Deuteronomy 23:12",
+      "text": "Thou shalt have a place also without the camp, whither thou shalt go forth abroad:",
+      "application": "God's sanitation law for Israel established strict physical separation between human waste zones and family living quarters millennia before modern germ theory."
+    },
+    {
+      "ref": "Deuteronomy 23:13",
+      "text": "And thou shalt have a paddle upon thy weapon; and it shall be, when thou wilt ease thyself abroad, thou shalt dig therewith, and shalt turn back and cover that which cometh from thee:",
+      "application": "Immediate earth burial of human waste breaks the fly-and-surface-runoff transmission cycle that causes dysentery and cholera outbreaks after disasters."
+    },
+    {
+      "ref": "Isaiah 58:11",
+      "text": "And the LORD shall guide thee continually, and satisfy thy soul in drought, and make fat thy bones: and thou shalt be like a watered garden, and like a spring of water, whose waters fail not.",
+      "application": "Disciplined preparation is faithful stewardship, never panic; steady trust in the Lord anchors a household through drought, storm, and extended infrastructure failure."
+    }
+  ],
+  "sections": [
+    {
+      "id": "nea-hydrogeology-sources",
+      "heading": "Northeast Arkansas Hydrogeology: Crowley's Ridge vs. Delta Flatlands",
+      "lead": "In Craighead County, elevation determines both water chemistry and seismic vulnerability: upland Crowley's Ridge springs and rainwater catchment beat agricultural Delta ditches every single time.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Jonesboro straddles one of the sharpest hydrogeologic boundaries in the Midsouth: Crowley's Ridge, an elevated upland spine rising 100 to 200 feet above the surrounding Mississippi River Alluvial Plain (the Delta). Geologically, Crowley's Ridge consists of older Tertiary sands, gravels, and clays capped by thick blankets of Quaternary wind-blown loess (fine calcareous silt). Rain percolating down through permeable loess and sand layers hits dense underlying Tertiary clay beds, forcing perched groundwater outward along wooded ravines and lower slopes as localized seeps and intermittent upland springs. Because these upland watersheds sit above row-crop drainage, their recharge passes largely through hardwood forest soils rather than sprayed agricultural fields—though every spring still requires biological treatment for wildlife pathogens and fine loess turbidity."
+        },
+        {
+          "type": "prose",
+          "text": "Flanking both the western and eastern sides of Crowley's Ridge lies the Mississippi River Valley Alluvial Aquifer (MRVA), an unconfined to semi-confined Quaternary sand-and-gravel aquifer roughly 50 to 150 feet deep across Craighead County, typically capped by 10 to 50 feet of fine-grained silt and clay confining beds. Beneath the alluvial aquifer—separated by thick regional confining clays—lies the deep confined Memphis/Sparta Aquifer at depths ranging from roughly 200 to over 600 feet. City Water and Light (CWL) of Jonesboro supplies municipal water from 37 deep and shallow wells (24 in the deep Memphis/Sparta Aquifer and 13 in the shallower Alluvial Aquifer). West of Crowley's Ridge, heavy rice and soybean irrigation has drawn the shallow MRVA down into the state-designated Cache Critical Groundwater Area, lowering static water levels and increasing pump lift depths."
+        },
+        {
+          "type": "prose",
+          "text": "During a major New Madrid Seismic Zone (NMSZ) rupture along the Reelfoot Rift, thick unconsolidated Mississippi Embayment sands and clays strongly amplify seismic waves. Saturated Delta sands liquefy, opening sand blows, fissures, and lateral spreading zones that shear buried water mains, crack sewer lines into water trenches, and knock out electric well pumps and elevated storage pressure within minutes. Even a multi-week Northeast Arkansas ice storm can de-energize CWL booster stations or freeze unheated service risers once household heat fails. When municipal taps run dry, families living on or near the Delta flatlands face an invisible trap: drainage ditches, sloughs, bayous, and irrigation tailwater ponds look abundant, yet they collect concentrated chemical runoff from tens of thousands of acres of intensively managed rice, soybean, cotton, and corn fields."
+        },
+        {
+          "type": "prose",
+          "text": "University of Arkansas Cooperative Extension and USGS water-quality monitoring across eastern Arkansas repeatedly document persistent row-crop herbicides in Delta surface ditches—including quinclorac (heavily applied in flooded rice culture for barnyardgrass, with a long aquatic half-life), S-metolachlor (pre-emergence residual herbicide in soybeans, cotton, and corn), atrazine (corn and grain sorghum), glyphosate, and synthetic insecticides—alongside dissolved nitrate/nitrite fertilizers and heavy silt loads. Boiling water kills biological organisms ONLY; boiling does NOT remove dissolved herbicides, pesticides, nitrates, or heavy metals, and prolonged boiling actually concentrates non-volatile toxins by evaporating pure water. Never treat a Delta agricultural ditch as potable merely by boiling or chlorinating. If forced to draw from lowland surface water, you must run sediment pre-filtration followed by slow-contact Granular Activated Carbon (GAC) filtration to adsorb organic herbicides before biological disinfection—and remember that even GAC cannot strip dissolved nitrates (which require distillation, reverse osmosis, or ion exchange and pose acute methemoglobinemia risk to infants under 6 months)."
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Water Source Triage Matrix (Best to Worst)",
+          "headers": ["Priority & Source", "Typical Depth / Location", "Biological Risk", "Agricultural Chemical Risk", "Minimum Required Treatment", "Grid / Seismic Reliability"],
+          "rows": [
+            ["1. Sealed Stored Reserves & Water Heater", "Indoors (55-gal HDPE drums, 40–80 gal tank, tub bladder)", "Very Low (if sanitized & rotated every 6 mo)", "None", "Use directly if rotated <6 mo; re-chlorinate or boil if stored >6 mo", "Immediate; isolate main valve before street pressure drops"],
+            ["2. Filtered Rainwater Catchment", "Roof gutters + first-flush diverter (52.02 in/yr Jonesboro avg)", "Moderate (bird/squirrel feces: Salmonella, Crypto)", "Low–Moderate (asphalt shingle PAHs/granules; drift dust)", "First-flush + sediment + GAC carbon + 0.1–0.2 µm filter or 1-min boil", "High; independent of grid, mains, and aquifer rupture"],
+            ["3. Deep Well (Memphis/Sparta or cased MRVA)", "MRVA 50–150 ft; Memphis/Sparta 200–600+ ft", "Low (if sanitary well cap intact; test after quake)", "Low in deep confined; Moderate in shallow unsealed wells", "Sediment + chlorine/boil if seismic turbidity occurs", "Requires manual deep-well pump, bailer, or backup power"],
+            ["4. Crowley's Ridge Upland Springs & Wooded Creeks", "Ravines & lower slopes along Crowley's Ridge", "High (wildlife feces, Giardia, Crypto, E. coli)", "Low (above row-crop drainage; watch septic upslope)", "Settling/cloth + 0.1–0.2 µm filter + 1-min boil or bleach", "Moderate; seasonal flow drops Aug–Oct; watch turbidity"],
+            ["5. Stock Ponds & Impoundments (Ridge / Pasture)", "Upland pastures & farm ponds away from row crops", "Very High (livestock waste, algae, cyanobacteria)", "Low–Moderate (check upslope pasture herbicide/runoff)", "Coagulate/settle + 0.1–0.2 µm filter + GAC + 1-min boil", "High volume; avoid green algal blooms (cyanotoxins survive boiling)"],
+            ["6. Delta Drainage Ditches, Bayous & Tailwater Ponds", "Flatlands east & west of Ridge (Cache / St. Francis basins)", "Extreme (sewage, wildlife, stagnant pathogens)", "EXTREME (quinclorac, S-metolachlor, atrazine, nitrates)", "LAST RESORT ONLY: settle + pre-filter + heavy GAC + distill/RO + disinfect", "High volume but chemically hazardous; use for non-potable flushing only if possible"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Delta Ditch Chemical, Plant & Wildlife Triple Hazard",
+          "text": "Never send children or inexperienced helpers to haul water from Craighead County drainage ditches, sloughs, or bayous. Aside from agricultural herbicide and nitrate runoff that boiling cannot remove, wet Delta ditch banks harbor Water Hemlock (Cicuta maculata)—North America's most violently toxic plant (cicutoxin causes fatal seizures within 15–60 minutes; call 911 or Poison Control 1-800-222-1222 immediately)—as well as Northern Cottonmouths (Water Moccasins) concealed along muddy banks and flooded brush. Wear heavy leather boots, carry a sturdy stick to probe brush, and reserve ditch water strictly for non-potable sanitation unless full GAC + distillation is operating."
+        }
+      ]
+    },
+    {
+      "id": "home-extraction-storage",
+      "heading": "Emergency Home Water Extraction & Long-Term Storage Engineering",
+      "lead": "Your first 100 to 300 gallons of emergency water are already inside your house or garage—if you shut off the main valve in time, drain your water heater safely, and maintain rotated food-grade HDPE reserves.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Federal baseline planning cites 1 gallon per person per day as the bare physiological survival floor for drinking and minimal food preparation. In Northeast Arkansas, 1 gallon per day is dangerously optimistic during a July or August grid failure when afternoon heat indices exceed 100°F–108°F, or during sustained heavy physical labor clearing ice-storm timber and hauling supplies. A realistic operational household budget requires 2.0 to 3.5 gallons per person per day: 1.0–1.5 gallons for drinking and oral rehydration, 0.5–1.0 gallon for cooking and rehydrating dry staples (rice, beans, oats), and 0.5–1.0 gallon for hands-free handwashing, wound care, and utensil sanitizing. Nursing mothers, infants on powdered formula, ill family members with fever or diarrhea, and working adults in summer heat immediately double baseline drinking demand."
+        },
+        {
+          "type": "table",
+          "title": "Household Water Demand & Reserve Planning Matrix",
+          "headers": ["Household Size", "Bare Survival Floor (1 gal/person/day)", "Realistic Operational Target (2.5 gal/person/day)", "14-Day Operational Reserve", "30-Day Operational Reserve", "55-Gal Drums Needed (14-Day / 30-Day)"],
+          "rows": [
+            ["2 Adults", "2 gal/day", "5 gal/day", "70 gallons", "150 gallons", "2 drums / 3 drums"],
+            ["Family of 4", "4 gal/day", "10 gal/day", "140 gallons", "300 gallons", "3 drums / 6 drums"],
+            ["Family of 6", "6 gal/day", "15 gal/day", "210 gallons", "450 gallons", "4 drums / 9 drums"],
+            ["Family of 8 (Extended)", "8 gal/day", "20 gal/day", "280 gallons", "600 gallons", "6 drums / 11 drums"]
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Within minutes of any strong earthquake shaking, municipal boil-water alert, or widespread grid collapse, your first plumbing action is to close the main household water shutoff valve (located where the service line enters the crawlspace, garage wall, or utility closet, or at the street meter box using a pentagon/T-handle water meter key). Closing this valve immediately locks 40 to 80 gallons of clean potable water inside your water heater plus another 3 to 8 gallons trapped in overhead copper/PEX supply pipes. Leaving the valve open when street mains rupture allows gravity back-siphonage to drain your water heater backward into the street—or draws turbid, sewage-contaminated groundwater into your household pipes if pressure briefly surges back."
+        },
+        {
+          "type": "steps",
+          "title": "Safe Step-by-Step Extraction of a 40–80 Gallon Household Water Heater",
+          "items": [
+            "Step 1 — Kill the Heat Source FIRST: For an electric water heater, switch OFF the dedicated 240-volt double-pole circuit breaker in your main breaker panel and tape a warning note across it. Never drain an energized electric tank; exposed heating elements dry-fire and burn out permanently in under 60 seconds. For a gas water heater, rotate the thermostat dial to OFF and turn the inline gas shutoff cock 90 degrees perpendicular to the pipe.",
+            "Step 2 — Isolate Cold-Water Supply: Close the cold-water shutoff valve on the pipe entering the top right of the tank (turn clockwise for gate valves, or 90 degrees across the pipe for quarter-turn ball valves). This prevents contaminated municipal line water from entering as you drain.",
+            "Step 3 — Allow Thermal Cooling (Scald Prevention): Household heaters run at 120°F to 140°F—hot enough to cause deep partial-thickness burns in seconds. Unless water is needed immediately, let the insulated tank cool for 2 to 4 hours, or handle discharge hoses with heavy leather work gloves and collect into heat-tolerant stainless pots or HDPE jugs (never thin PET soda bottles, which warp above 130°F).",
+            "Step 4 — Connect a Food-Grade Hose: Screw a short (4–6 ft) white NSF-61 drinking-water RV hose onto the bottom brass or polymer drain bibb. Avoid standard green vinyl garden hoses, which leach lead, brass stabilizers, and phthalates—especially into hot water. If the heater sits flush on the floor, place a shallow clean pan beneath the valve or run the hose downhill into a crawlspace/garage apron.",
+            "Step 5 — Break the Vacuum Lock: Open the hot-water side of the highest faucet in the house (for example, an upstairs shower or kitchen sink) to let air enter the top of the tank. If sediment clogs the hot line or air won't enter, gently lift the metal lever on the side-mounted Temperature & Pressure (T&P) relief valve slightly—being ready for an initial splash of hot water—to admit air.",
+            "Step 6 — Flush Bottom Sediment & Collect: Open the bottom drain valve slowly (a flat-head screwdriver is needed on recessed plastic valves). Discard the first 1 to 2 gallons into a utility bucket for toilet-flushing/non-potable use—this carries accumulated calcium scale and sacrificial magnesium/aluminum anode sediment. Once flow runs clear, fill sanitized food-grade jugs, filter through a clean coffee filter if light mineral flakes remain, and close the drain valve between fills so the tank continues acting as an airtight sealed cistern."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "When NOAA Weather Radio WXJ51 (162.550 MHz, NWS Memphis, Craighead County SAME code 005031) issues an Ice Storm Warning, Severe Thunderstorm Watch with derecho potential, or Winter Storm Warning, deploy a pre-staged 100-gallon food-grade LDPE bathtub bladder (such as a WaterBOB) before power blinks. Fill it straight from the tub faucet in 15 to 20 minutes; the sealed liner keeps water sterile, dust-free, and protected from bathtub soap scum and leaky drain stoppers for up to 12 to 16 weeks, and includes a manual siphon hand pump. If you lack a bladder, scrub the tub with unscented soap, rinse thoroughly, seal the drain plug with plumber's putty or a silicone flat stopper, and treat tub water strictly as raw utility water requiring filtration and disinfection before drinking. Secondary emergency household sources include the clean upper toilet reservoir tank (1.5 to 3.5 gallons—NEVER the bowl, and NEVER use if blue/bleach drop-in chemical tablets have ever been placed in the tank), melted ice cubes, and liquid packed in canned vegetables and fruits."
+        },
+        {
+          "type": "prose",
+          "text": "For sustained 14-to-30-day resilience, anchor your household reserve in dark blue or opaque black FDA food-grade High-Density Polyethylene (HDPE, recycling resin code #2) 55-gallon drums or stackable 5-gallon Aqua-Tainer/WaterBrick jugs. Never reuse drums that previously held industrial chemicals, motor oil, agricultural herbicides, cleaners, or concentrated bleach; even thorough washing cannot strip hydrocarbons absorbed into polymer walls. Before filling any new or rotated container, follow the exact CDC sanitization protocol: wash thoroughly with hot water and dish soap, rinse clean, mix a sanitizing rinse of 1 teaspoon unscented liquid household chlorine bleach (5%–9% sodium hypochlorite) per 1 quart (4 cups) of water, pour into the container, seal and slosh vigorously so every square inch of interior wall and cap threads is wetted, wait at least 30 seconds to 2 minutes, drain completely, and air-dry before filling with municipal tap water."
+        },
+        {
+          "type": "table",
+          "title": "Emergency Household Water Storage Architecture & Maintenance",
+          "headers": ["Storage Container", "Usable Capacity", "Filled Weight (8.34 lb/gal)", "Rotation / Shelf Life", "Critical Engineering Safeguards"],
+          "rows": [
+            ["55-Gal Food-Grade HDPE Drum (#2)", "55 gallons", "~458 lb (+22 lb drum = ~480 lb)", "Rotate every 6 months (CDC); label fill date", "Set on 2x4 wood dunnage off concrete; seismic-strap to wall studs; keep bung wrench + siphon pump tied to drum"],
+            ["5–7 Gal Rigid HDPE Jerry Cans (Aqua-Tainer)", "5–7 gallons", "42–58 lb (one-person liftable)", "Rotate every 6 months; store at 50°F–70°F", "Ideal for portability & bug-out/truck loading; inspect spigots for O-ring cracking before filling"],
+            ["100-Gal Bathtub Bladder (LDPE Liner)", "Up to 100 gallons", "~834 lb (distributed over tub joists)", "Single-use fill prior to storm; holds 12–16 wks", "Fill BEFORE grid drops; keep cats/sharp objects away; pump out via included siphon"],
+            ["Household Water Heater Tank", "40–80 gallons", "335–667 lb (water alone)", "Continuously refreshed via municipal use", "Isolate breaker/gas & main shutoff immediately; seismic-strap tank to studs with dual 18-gauge steel straps"],
+            ["Factory-Sealed Commercial Cases (1-gal / 16.9-oz)", "Variable", "8.34 lb/gal", "Follow best-by date (typically 1–2 yrs; thin jugs leak >18 mo)", "Thin translucent milk-jug #2 HDPE cracks at seams over time; prefer thick PET bottles or refillable heavy HDPE"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Garage Floor Vapor Permeation & Seismic Floor-Load Hazard",
+          "text": "Never set HDPE water barrels directly on bare garage concrete or anywhere near gasoline cans, lawnmower oil, paint thinners, pool chemicals, or yard herbicides. Polyethylene is semi-permeable to volatile organic vapors; fuel fumes can migrate right through closed barrel walls over 3 to 6 months, permanently ruining your drinking supply. Always elevate drums onto clean untreated wood pallets or 2x4 blocks in a dark, temperature-stable room (50°F–70°F), and anchor every 480-lb barrel and your water heater to structural wall studs with heavy nylon ratchet straps or galvanized seismic strapping so a New Madrid tremor cannot topple them and burst your reserve."
+        }
+      ]
+    },
+    {
+      "id": "rainwater-catchment",
+      "heading": "Rainwater Catchment Engineering for Northeast Arkansas",
+      "lead": "With 52.02 inches of average annual rainfall in Jonesboro, a standard 1,500-square-foot home roof intercepts over 38,000 gallons per year—provided you engineer proper first-flush diversion, mosquito screening, and asphalt-shingle treatment.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "According to NOAA 1991–2020 U.S. Climate Normals, Jonesboro averages 52.02 inches of precipitation annually—making Northeast Arkansas one of the highest-yield rainwater harvesting regions in the United States. Rainfall peaks sharply in late winter and spring (March 5.23 in, April 5.36 in, May 5.73 in), drops to its lowest seasonal trough during summer and early autumn (June 3.35 in, July 3.61 in, August 3.69 in, September 3.50 in), and rebounds in November (4.89 in) and December (4.68 in). Unlike shallow Delta ditches that carry agricultural herbicides, sky-captured rainwater contains zero dissolved row-crop nitrates or quinclorac until it strikes your roof—giving a Ridge or Jonesboro family a renewable, gravity-fed water supply independent of electric pumps and buried municipal mains."
+        },
+        {
+          "type": "prose",
+          "text": "To engineer your catchment capacity accurately, apply the universal volumetric roof yield formula: Net Yield (gallons) = Horizontal Roof Footprint (sq ft) × Rainfall Depth (inches) × 0.623 gal/sq ft/in × Collection Efficiency. The constant 0.623 derives directly from converting 1 square foot (144 sq in) × 1 inch deep = 144 cubic inches ÷ 231 cubic inches per U.S. gallon = 0.62338 gallons. Always use the horizontal footprint (length × width of the building envelope plus overhangs), NOT the sloped roof surface area, because rain falls vertically. Multiply by 0.85–0.90 for smooth standing-seam enameled metal roofs, or 0.75–0.80 for textured asphalt-fiberglass shingles (which absorb initial wetting moisture and lose splashover at gutter elbows). For example, a 1,500 sq ft Jonesboro ranch home with asphalt shingles during a single 1.0-inch storm yields 1,500 × 1.0 × 0.623 × 0.80 = 747.6 gallons net—enough to completely refill thirteen 55-gallon barrels from one typical spring rain."
+        },
+        {
+          "type": "table",
+          "title": "Jonesboro Roof Catchment Yield & Asphalt-Shingle First-Flush Diverter Sizing",
+          "headers": ["Roof Section Footprint (Horizontal)", "Net Yield per 0.5\" Rain (80% eff.)", "Net Yield per 1.0\" Rain (80% eff.)", "Net Yield per 2.0\" Storm (80% eff.)", "Asphalt First-Flush Target (2 gal / 100 sq ft)", "Standpipe Length (4\" PVC @ 18 in/gal | 6\" PVC @ 8.3 in/gal)"],
+          "rows": [
+            ["250 sq ft (Single Porch / Shed)", "62 gal", "125 gal", "249 gal", "5 gallons", "7.5 ft of 4\" PVC  |  3.5 ft of 6\" PVC"],
+            ["500 sq ft (One Downspout Zone)", "125 gal", "249 gal", "498 gal", "10 gallons", "15.0 ft of 4\" PVC  |  6.9 ft of 6\" PVC"],
+            ["1,000 sq ft (Half Typical Home)", "249 gal", "498 gal", "997 gal", "20 gallons", "Split across 2 downspouts (10 gal each) or 13.8 ft of 6\" PVC"],
+            ["1,500 sq ft (Full Standard Home)", "374 gal", "748 gal", "1,495 gal", "30 gallons", "Split across 3–4 downspouts (7.5–10 gal each)"],
+            ["2,000 sq ft (Large Home + Garage)", "498 gal", "997 gal", "1,994 gal", "40 gallons", "Split across 4 downspouts (10 gal each)"]
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Raw initial roof runoff is filthy: between storms, Jonesboro roofs accumulate bird and squirrel droppings (carrying Salmonella, Campylobacter, and Cryptosporidium), oak and pine pollen, windblown Delta field dust, dead insects, and loose roofing grit. Per Texas A&M AgriLife Extension and ARCSA rainwater harvesting engineering standards, you must install a First-Flush Diverter sized to discard 1 to 2 gallons per 100 square feet of catchment area (10 to 20 gallons per 1,000 sq ft). Smooth metal roofs can use 1 gal/100 sq ft, while rough, granule-shedding asphalt shingles under Crowley's Ridge hardwoods require the full 2 gal/100 sq ft. A simple vertical PVC standpipe diverter uses a floating polyethylene ball inside a tee fitting: the dirty initial rainwater drops straight down into the capped standpipe; once the pipe fills to capacity, the floating ball rises against a rubber seat and seals the standpipe, automatically routing the cleaner subsequent rain horizontally into your screened storage barrel. A tiny 1/16-inch to 3/32-inch slow-drip brass weep hole or screened valve at the bottom cap slowly drains the dirty standpipe over 24 hours so the system resets automatically before the next storm."
+        },
+        {
+          "type": "steps",
+          "title": "Building a Field-Grade Downspout Catchment & First-Flush Assembly",
+          "items": [
+            "Step 1 — Pre-Screen the Gutter & Downspout: Install stainless-steel 45-degree wedge-wire leaf screens (0.95 mm / 1/16-inch aperture) at the downspout entry to shed oak leaves, pine needles, and twigs before water ever reaches the vertical drop.",
+            "Step 2 — Size & Plumb the First-Flush Chamber: Cut the downspout 5 to 6 feet above ground and install a 3-inch or 4-inch Schedule 40 PVC sanitary tee (or 6-inch chamber for larger roof zones: 3\" PVC holds 1 gal per 33 in; 4\" PVC holds 1 gal per 18 in; 6\" PVC holds 1 gal per 8.3 in). Glue a vertical standpipe downward to a threaded cleanout cap near ground level, leaving a floating ball seat inside the tee.",
+            "Step 3 — Add Slow-Drain Reset & Freeze Drain: Drill a 3/32-inch weep orifice (covered with fine mesh) or install a slightly cracked brass quarter-turn petcock on the bottom cleanout cap so the chamber empties after each rain. Open the bottom cleanout cap completely whenever Craighead County temperatures forecast below 28°F to prevent split PVC.",
+            "Step 4 — Install Mosquito-Proof Inlet & Overflow Screens: Route the horizontal outlet pipe from the tee into an opaque dark food-grade cistern (55-gal barrel, 275-gal caged food-grade IBC tote painted matte black/tan to block UV algae growth, or dedicated poly cistern). Cover the inlet basket, every air vent, and the overflow pipe with non-corrosive 18×16 (<=1.0 mm) stainless-steel or fiberglass mosquito mesh. Even a 2-millimeter gap admits Culex and Aedes mosquitoes (West Nile Virus vectors in Craighead County).",
+            "Step 5 — Direct Overflow Away from Your Foundation: Pipe the cistern overflow (sized equal to or larger than the inlet pipe!) at least 8 to 10 feet downhill away from crawlspace piers and slab foundations—especially critical on expansive Crowley's Ridge loess clays that slump and shift when saturated.",
+            "Step 6 — Apply Mandatory Potable Treatment: NEVER drink raw rainwater collected from an asphalt-fiberglass shingle roof without multi-stage treatment. Asphalt shingles continuously leach trace petroleum hydrocarbons, polycyclic aromatic hydrocarbons (PAHs), copper/zinc algae-resistant granules, and bitumen residues—especially during hot summer storms. Pass asphalt-shingle rainwater through sediment pre-filtration -> Granular Activated Carbon (GAC) adsorption -> biological disinfection (0.1–0.2 µm filter + bleach, or 1-minute rolling boil). For cleanest emergency potable capture, rig a dedicated clean food-grade tarp or collect off an uncoated enameled standing-seam metal outbuilding roof."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Craighead County Freeze & Dry-Spell Engineering Note",
+          "text": "Because Jonesboro sits in USDA Zone 7b/8a (5°F–15°F winter lows), rigid above-ground IBC totes, PVC diverters, and brass ball valves will crack solid during a prolonged February freeze unless winterized. Before hard freezes, drain first-flush standpipes completely, leave tank valves slightly cracked or wrapped in insulated pump boxes, and never fill rigid plastic drums above 90% capacity outdoors so ice expansion has headspace. Conversely, size your potable cistern capacity to bridge a 3-to-4-week August–September dry spell (at least 300–500 gallons for a family of four)."
+        }
+      ]
+    },
+    {
+      "id": "multistage-filtration-disinfection",
+      "heading": "Multi-Stage Field Filtration & Chemical/Thermal Disinfection",
+      "lead": "No single filter or chemical stops every waterborne threat in Arkansas: protozoa resist chlorine, viruses slip past 0.1-micron filters, and agricultural herbicides laugh at boiling—only a layered barrier train delivers safe drinking water.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Field water purification fails most often because families treat water with a single step—such as dropping bleach into cloudy pond water or relying solely on a backpacking microfilter on a creek downstream of septic systems. Every raw surface water source in Northeast Arkansas potentially contains four distinct hazard classes: (1) suspended silt and colloidal Crowley's Ridge clay (turbidity, which physically shields microbes from UV and consumes free chlorine before pathogens die); (2) protozoan cysts like Cryptosporidium (4–6 µm) and Giardia (8–15 µm), whose armored oocyst walls are highly resistant to standard chlorine bleach doses; (3) bacteria like E. coli, Salmonella, Shigella, and Vibrio cholerae (0.5–5 µm); (4) enteric viruses like Norovirus, Rotavirus, and Hepatitis A (0.02–0.08 µm), which are tiny enough to pass straight through standard 0.1-micron hollow-fiber microfilters; and (5) dissolved agricultural chemicals, herbicides, and asphalt-shingle VOCs."
+        },
+        {
+          "type": "prose",
+          "text": "The authoritative four-stage field treatment train eliminates every layer in strict sequence. Stage 1 (Clarification & Pre-Filtration): Let turbid water stand undisturbed in a dark 5-gallon settling bucket for 12 to 24 hours so heavy silt drops out, then carefully siphon or ladle off the upper clear water without disturbing bottom mud. For stubborn fine colloidal clay that stays cloudy overnight, stir in food-grade alum (potassium aluminum sulfate, found in spice aisles for pickling) at roughly 1/8 teaspoon per gallon—stir briskly for 1 minute, stir gently for 5 minutes to bind clay particles into heavy flocs, let settle 2 hours, and decant the crystal-clear supernatant through multiple layers of clean woven cotton cloth, unbleached coffee filters, or a clean graded sand/gravel pre-filter bucket. Pre-filtering dramatically extends the service life of expensive fine filters."
+        },
+        {
+          "type": "prose",
+          "text": "Stage 2 (Mechanical Microfiltration — 0.1 to 0.2 Micron): Pass clarified water through an absolute 0.1-micron hollow-fiber membrane filter (such as a Sawyer PointONE or gravity-bag system) or a 0.2-to-0.5-micron silver-impregnated ceramic candle element (such as Doulton/British Berkefeld, NSF/ANSI 53 certified for cyst reduction). Absolute <=1.0-micron filtration physically blocks 99.99%+ of chlorine-resistant Cryptosporidium oocysts, Giardia cysts, and bacteria. Maintain hollow-fiber filters by backflushing with clean treated water via syringe whenever flow slows; scrub ceramic candles lightly under clean water with a dedicated clean abrasive pad when clay builds up. CRITICAL FREEZE WARNING: Never allow a wet hollow-fiber membrane or saturated ceramic candle to freeze. Water expanding inside microscopic pores fractures internal fibers silently with zero visible cracks on the housing—rendering the filter useless against pathogens. During an Arkansas winter outage, shake wet filters dry, seal them in a zip bag, and keep them inside your coat or sleeping bag."
+        },
+        {
+          "type": "prose",
+          "text": "Stage 3 (Chemical Adsorption — Granular Activated Carbon / GAC): Whenever treating rainwater from asphalt shingles, pond water, or any surface water near Craighead County farmland, pass pre-filtered water slowly through high-grade coconut-shell Granular Activated Carbon (NSF/ANSI 42 & 53 carbon block or gravity GAC bed). Activated carbon's massive microscopic pore network chemically adsorbs dissolved herbicides (atrazine, S-metolachlor, quinclorac), organic solvents, petroleum PAHs, and foul tastes/odors. Slow gravity contact time is vital—high-pressure rushing lowers chemical removal. Track total gallons processed and replace carbon elements strictly on schedule (typically 200 to 1,000 gallons depending on cartridge size and contaminant load) because saturated carbon stops adsorbing and suffers chemical breakthrough. Because GAC strips free chlorine out of water, ALWAYS run carbon filtration BEFORE final chlorination—never after—unless you intend to consume the water immediately."
+        },
+        {
+          "type": "prose",
+          "text": "Stage 4 (Final Biological Disinfection — Thermal, Chemical, or Solar): Because 0.1-micron microfilters do not capture 0.02–0.08 µm enteric viruses, finish every batch of non-municipal surface or rainwater with one of four CDC/EPA/WHO-verified disinfection methods. Method 4A — Rolling Boil (Gold Standard): At Jonesboro's low elevation (~260–400 ft above sea level), bring clarified water to a full, vigorous rolling boil for exactly 1 full minute (3 minutes is only required above 6,500 ft elevation). Boiling destroys 100% of bacteria, viruses, and chlorine-resistant Cryptosporidium/Giardia. Cool naturally and re-oxygenate flat-tasting boiled water by pouring it back and forth between two sanitized pitchers several times. Method 4B — Unscented Liquid Sodium Hypochlorite Bleach: Use ONLY plain, regular, unscented liquid bleach (< 1 year old; store cool and dark—liquid bleach loses roughly 20%+ potency per year, faster in hot Arkansas summers). NEVER use scented, splashless, gel, or color-safe/oxygen bleach. Per exact CDC/EPA dosing: for 6% bleach, add 8 drops per gallon of clear water (16 drops or ~1/4 tsp for cloudy/cold water); for 8.25% concentrated bleach, add 6 drops per gallon of clear water (12 drops for cloudy/cold water). Stir thoroughly and wait 30 minutes. Treated water MUST have a faint chlorine odor; if none is detected, repeat the dose once and wait another 15 minutes. If still odorless, the bleach is degraded or organic load is excessive—discard or boil instead."
+        },
+        {
+          "type": "prose",
+          "text": "Method 4C — Dry Granular Calcium Hypochlorite (65%–73% Pool Shock, Long-Term Multi-Year Reserve): Unlike liquid bleach that expires within 6 to 12 months, factory-sealed dry granular calcium hypochlorite (MUST list ONLY calcium hypochlorite 65%–73% and inert ingredients—strictly ZERO algaecides, copper, fungicides, stabilizers/cyanuric acid, or clarifiers!) remains potent for 5 to 10+ years when stored dry. Follow the exact EPA two-step stock-solution formula: First, dissolve 1 heaping teaspoon (~1/4 oz / ~7 grams) of 68%–73% granular calcium hypochlorite into 2 gallons of clean water and stir until fully dissolved—this creates a ~500 mg/L (500 ppm) chlorine stock solution (DO NOT DRINK THE STOCK SOLUTION). Second, mix 1 part stock solution into 100 parts water to disinfect (~5 ppm free chlorine dose): that equals 1 pint (16 fl oz) of stock per 12.5 gallons of water, 1.28 fl oz (~2.5 tablespoons) per 1 gallon of water, 6.4 fl oz (~4/5 cup) per 5 gallons, or 4.4 pints (~2.2 quarts / 70.4 fl oz) per 55-gallon drum. Stir and wait 30 minutes; verify faint chlorine smell. Method 4D — SODIS (Solar Water Disinfection, WHO / Eawag Protocol): When fuel and chemicals are exhausted, fill clean, clear, colorless PET (#1) plastic bottles (<= 2 liters, labels peeled off) with clarified water below 30 NTU turbidity—verified by the Newspaper Headline Test (place the filled bottle upright over bold newspaper print and look straight down through the open mouth; if letters are legible, turbidity is < 30 NTU). Shake 20 seconds to oxygenate, cap tightly, and lay horizontally on dark corrugated roofing metal in full sun for 6 continuous hours (<50% cloud cover) or 48 hours (2 consecutive days) if 50%–100% cloudy. SODIS does NOT work during continuous heavy rain or dark winter storms."
+        },
+        {
+          "type": "table",
+          "title": "Pathogen & Chemical Removal Matrix by Treatment Stage",
+          "headers": ["Contaminant / Threat", "Typical Size / Type", "Cloth / Sand Pre-Filter", "0.1–0.2 µm Hollow-Fiber / Ceramic", "Granular Activated Carbon (GAC)", "Rolling Boil (1 Min)", "Chlorine Bleach / Cal-Hypo", "SODIS (UV-A + Heat)"],
+          "rows": [
+            ["Silt, Loess Clay & Rust", ">1–50 µm solids", "GOOD (removes bulk)", "EXCELLENT (clogs if un-prefiltered)", "Fair (clogs pores)", "None", "None (turbidity neutralizes chlorine)", "None (fails >30 NTU)"],
+            ["Protozoa (Cryptosporidium, Giardia)", "4–15 µm cysts", "Poor", "EXCELLENT (absolute <=1 µm)", "Poor (unless <=1 µm carbon block)", "EXCELLENT (100% kill)", "POOR vs. Crypto (resistant oocysts!)", "Moderate–Good (needs 6h full sun + heat)"],
+            ["Bacteria (E. coli, Shigella, Cholera)", "0.5–5 µm cells", "None", "EXCELLENT (99.9999%)", "None", "EXCELLENT (100% kill)", "EXCELLENT (in clear water)", "EXCELLENT (6h sun / 48h cloudy)"],
+            ["Enteric Viruses (Norovirus, Hep A)", "0.02–0.08 µm", "None", "FAIL (passes 0.1 µm; needs 0.02 µm UF)", "None", "EXCELLENT (100% kill)", "GOOD–EXCELLENT (30 min clear)", "GOOD (6h direct sun)"],
+            ["Delta Herbicides & Shingle PAHs", "Dissolved organics", "None", "None", "EXCELLENT (high adsorption)", "FAIL (concentrates non-volatiles!)", "None", "None"],
+            ["Nitrates & Heavy Metals", "Dissolved ions", "None", "None", "FAIL (requires RO / distillation)", "FAIL (concentrates ions!)", "None", "None"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Exact CDC / EPA Emergency Chlorination Dosage Chart",
+          "headers": ["Water Volume", "6% Unscented Bleach (Clear)", "6% Unscented Bleach (Cloudy / Cold)", "8.25% Unscented Bleach (Clear)", "8.25% Unscented Bleach (Cloudy / Cold)", "EPA 500 ppm Cal-Hypo Stock (1:100 Ratio)"],
+          "rows": [
+            ["1 Quart (0.95 L)", "2 drops", "4 drops", "2 drops (EPA rounds up)", "3–4 drops", "2 teaspoons (~0.32 fl oz)"],
+            ["1 Gallon (3.8 L)", "8 drops (~1/8 tsp)", "16 drops (~1/4 tsp)", "6 drops", "12 drops (~1/6 tsp)", "2.5 tablespoons (1.28 fl oz)"],
+            ["5 Gallons (19 L)", "40 drops (~1/2 tsp)", "80 drops (~1 tsp)", "30 drops (~3/8 tsp)", "60 drops (~3/4 tsp)", "6.4 fl oz (~4/5 cup)"],
+            ["12.5 Gallons (47 L)", "100 drops (~1.25 tsp)", "200 drops (~2.5 tsp)", "75 drops (~1 tsp)", "150 drops (~2 tsp)", "1 pint (16 fl oz — exact EPA benchmark)"],
+            ["55-Gallon Drum (208 L)", "440 drops (~4.5 tsp / 1.5 tbsp)", "880 drops (~3 tbsp)", "330 drops (~3.5 tsp / ~1.1 tbsp)", "660 drops (~2.25 tbsp)", "4.4 pints (~2.2 quarts / 70.4 fl oz)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Calcium Hypochlorite Oxidizer & Fire Hazard — Strict Storage Rules",
+          "text": "Granular calcium hypochlorite (65%–73% pool shock) is a Class 3 strong oxidizer that violently accelerates fire and releases toxic chlorine gas if contaminated with water, brake fluid, motor oil, gasoline, sawdust, organic rags, or household acids. Store original unopened bags inside an airtight HDPE bucket or thick glass jar with a plastic lid in a dry, cool, ventilated outdoor shed—NEVER inside the house, NEVER in metal containers (it corrodes steel rapidly), and NEVER near fuel cans or pesticides. Always mix stock solution outdoors wearing safety glasses, adding granules INTO water (never water onto a dry pile), and verify the label contains ZERO algaecides, copper, or clarifiers."
+        }
+      ]
+    },
+    {
+      "id": "offgrid-water-extraction",
+      "heading": "Pulling Water Without Electricity: Wells, Bailers, Siphons & Solar 12V Backup",
+      "lead": "Atmospheric pressure strictly caps surface suction pumps at 22 to 25 feet of vertical lift; know your static water depth today so you stage the right pitcher pump, deep-well cylinder, PVC bailer, or 12V transfer rig before the grid fails.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Millions of rural homeowners discover too late that owning a private water well means nothing when the 240-volt submersible pump loses grid power. Extracting groundwater manually obeys unforgiving fluid physics: surface-mounted suction pumps (such as classic cast-iron pitcher pumps or shallow-well jet pumps) do not truly pull water—they create a partial vacuum inside the pump barrel so outside atmospheric pressure (14.7 PSI at sea level) pushes water up the drop pipe. Even in a theoretical perfect vacuum, atmospheric pressure can support a water column no higher than 33.9 feet. Once you subtract pipe friction, foot-valve resistance, leather-seal leakage, and warm summer vapor pressure (which causes water to flash into vapor bubbles under vacuum), the absolute practical vertical suction limit is 22 to 25 feet from pump cylinder to pumping water surface."
+        },
+        {
+          "type": "prose",
+          "text": "Across Craighead County, that 25-foot boundary splits manual pumping into two distinct worlds. On eastern Delta low ground or shallow sand-point driven wells where the alluvial water table sits 12 to 22 feet below grade, a simple cast-iron pitcher pump bolted to a 1-1/4-inch galvanized or Schedule 40 PVC drop pipe with a brass bottom foot valve delivers 4 to 6 gallons per minute reliably with zero electricity. Keep two spare vegetable-tanned leather cup seals and lower check valves oiled in vegetable or neatsfoot oil (dry leather shrinks and loses prime), and on freezing winter nights lift the handle all the way up to trip the check valve so water drains back below Craighead County's 12-to-18-inch frost line. By contrast, on Crowley's Ridge uplands (where static water often rests 60 to 150+ feet down) and in the heavily pumped western Cache Critical Groundwater Area (40 to 80+ feet static depth), a surface pitcher pump will pull only air—you must deploy a submerged deep-well positive-displacement hand pump (such as a Simple Pump, Bison, or Flojak) whose brass/stainless cylinder sits below the water surface and physically pushes water upward via internal fiberglass or stainless lift rods. Most modern deep-well hand pumps can be mounted directly beside an existing electric submersible drop pipe inside a standard 4-inch or 6-inch well casing."
+        },
+        {
+          "type": "prose",
+          "text": "If a catastrophe hits before a deep-well hand pump is installed, a narrow PVC Well Bailer lets you draw water manually straight through a 4-inch or 6-inch drilled well casing—provided you first remove the sanitary well cap cleanly and verify clearance past the submersible drop pipe and power cable. For older wide hand-dug masonry or concrete-tile wells (still found on legacy Crowley's Ridge farmsteads, typically 24 to 36 inches across), use a dedicated sanitized stainless-steel or food-grade weighted bucket tied to a clean synthetic rope; attach a 1-to-2-pound stainless weight to one rim edge so the bucket tilts and fills instantly upon hitting the water rather than floating upright. Never drop cotton, hemp, or sisal rope down a well (natural fibers rot rapidly when damp and break, fouling the well), never lay the wet bailer rope on bare dirt where feces or herbicide residue cling to it, and always re-bolt the sanitary well cap tightly after every draw so frogs, rodents, and surface rain runoff cannot contaminate your aquifer."
+        },
+        {
+          "type": "steps",
+          "title": "Constructing & Operating a 2-Inch PVC Emergency Well Bailer (4-Inch Cased Well)",
+          "items": [
+            "Step 1 — Measure Static Depth & Clearance First: Shut off the well breaker so the electric pump cannot energize unexpectedly. Unbolt the sanitary well cap and slowly lower a sanitized, weighted fishing line or nylon string (avoid snagging on the submersible torque arrestor or electrical splice) to confirm static water depth and total unobstructed vertical clearance.",
+            "Step 2 — Cut & Assemble the Bailer Body: Cut a 4-foot to 5-foot section of NSF-61 Schedule 40 2-inch white PVC pipe (outer diameter 2.375 inches—clears a 4-inch casing cleanly; holds ~0.65 to 0.80 gallons per pull, ~6–8 lb full so an adult can haul smoothly from 100+ feet without exhaustion).",
+            "Step 3 — Build the Bottom Check Valve: Solvent-weld a 2-inch to 1-1/2-inch PVC reducer bushing or brass spring-loaded foot valve (with screen removed or cleaned) onto the bottom end. If using a field-expedient PVC reducer, drop a smooth 1-3/4-inch rubber ball or glass marble inside the pipe above the reducer seat and pin a stainless cross-bolt 3 inches above the ball so it opens upward when submerged and seals watertight as you pull up.",
+            "Step 4 — Rig the Top Lifting Bail: Drill two opposing 5/16-inch holes 1.5 inches below the top rim of the pipe, bolt a stainless-steel 1/4-inch eye bolt or threaded rod cross-bar across the top (leaving the top open so water discharges easily when inverted or bumped), and tie on 1/4-inch braided low-stretch polyester or marine nylon rope using a bowline knot backed up with a double overhand stopper.",
+            "Step 5 — Sanitize, Draw & Empty Cleanly: Wipe the exterior pipe and lower rope section with a clean 200-ppm bleach cloth before lowering. Drop smoothly until you hear a splash, allow 5 seconds to sink and fill, then haul hand-over-hand onto a clean tarp or dedicated rope spool—never onto bare ground. To empty, either tip into a clean bucket or press the bottom check-valve poppet against a clean funnel pin resting inside your collection bucket. Re-seal the well cap immediately when done."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "When sourcing water from an upland Crowley's Ridge spring box, hillside pond, or elevated cistern down to a house or gravity filter bank, a zero-energy Gravity Siphon moves hundreds of gallons silently without a single moving part. Two rigid physical rules govern every siphon: (1) the discharge outlet MUST sit physically lower in elevation than the source water surface, and (2) the highest crest of the hose cannot exceed ~25 feet vertically above the source surface (the same atmospheric vacuum limit). Use non-collapsing 3/4-inch or 1-inch black polyethylene (PE) tubing or reinforced hose (thin vinyl collapses flat under suction). Prime the siphon by submerging the entire hose underwater until all air bubbles escape, thumbing or valving both ends shut, carrying the discharge end downhill below source level, and opening the outlet—or by installing a brass foot valve at the intake and a valved priming tee at the crest so you can fill the entire line from a 1-gallon jug. Keep the intake suspended 6 to 12 inches off the pond/creek bottom inside a mesh bucket screen to avoid sucking silt."
+        },
+        {
+          "type": "prose",
+          "text": "For effortless household distribution from rain cisterns, barrels, or shallow streams, a 12-volt DC on-demand diaphragm pump (3.0 to 5.0 GPM, 45–60 PSI, drawing 8 to 12 amps / ~100–145 watts) paired with a 100Ah 12V LiFePO4 battery (~1,280 Wh usable) and a 200-watt foldable solar panel can transfer thousands of gallons per week and push raw cistern water cleanly through multi-stage 10-inch canister sediment and carbon-block housings. By contrast, NEVER attempt to plug a standard 240-volt, 1/2 HP to 1.5 HP submersible deep-well pump into a small 2,000-watt portable inverter generator: inductive well motors draw 3× to 5× locked-rotor starting surge (a 1 HP submersible running at ~1,200 watts demands 4,000 to 5,500 watts of split-phase 240V surge for 1–2 seconds). Running a deep electric well off-grid requires either a dedicated 6,500–8,000W+ 240V generator wired through a code-compliant manual transfer switch, a high-surge 240V split-phase solar inverter with an electronic soft-starter installed on the pump controller, or a purpose-built brushless DC solar submersible pump (e.g., Grundfos SQFlex / RPS Solar)."
+        },
+        {
+          "type": "table",
+          "title": "Off-Grid Water Extraction Systems & Engineering Specifications",
+          "headers": ["Extraction Method", "Max Practical Lift", "Typical Flow Rate", "Power / Casing Requirement", "Primary Field Failure Mode"],
+          "rows": [
+            ["Cast-Iron Pitcher Pump (Suction)", "22–25 ft vertical max", "4–6 GPM", "Manual; 1-1/4\" drop pipe (shallow Delta well)", "Dry/cracked leather seal; frozen pump body cracking cast iron"],
+            ["Deep-Well Hand Pump (Cylinder + Rod)", "100–325 ft vertical", "2–5 GPM", "Manual; fits 4\"–6\" well casing alongside submersible", "Worn rod coupler or submerged cylinder seal (needs pipe-pull tool)"],
+            ["2\" PVC Emergency Well Bailer", "250+ ft (limited by rope weight)", "0.5–1.5 GPM", "Manual; 4\"–6\" cased well with clear annular path", "Snagging on submersible wire/torque arrestor; rope contamination"],
+            ["Gravity Siphon (3/4\"–1\" PE Tubing)", "Crest <=25 ft; outlet < source", "3–15 GPM (head dependent)", "Zero power; requires downhill gradient", "Air bubbles collecting at high crest breaking siphon lock"],
+            ["12V DC Diaphragm Pump + Solar", "6–10 ft suction; 60–100 ft head", "3–5 GPM @ 45–60 PSI", "12V 100Ah LiFePO4 + 200W solar (~120W draw)", "Running dry/debris jamming valves (install 40-mesh inline strainer)"],
+            ["240V Submersible Well via Generator", "100–600+ ft", "8–20 GPM", "240V split-phase 6,500–8,000W+ surge capacity", "Under-sized 120V generator stalling rotor & burning out pump windings"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Submersible Pump Entanglement & Sanitary Wellhead Rule",
+          "text": "Never force a homemade PVC bailer down a tight 4-inch drilled well if you feel resistance—wedging a bailer against the electric submersible drop pipe or waterproof splice can trap the bailer permanently and sever your primary electric pump cable. Test clearances slowly, keep the wellhead apron dry and scrubbed, and never leave an open well casing uncovered overnight."
+        }
+      ]
+    },
+    {
+      "id": "grid-down-sanitation",
+      "heading": "Grid-Down Sanitation: Dry Toilets, Field Latrines & Graywater Disposal",
+      "lead": "Separating urine from solid waste inside a twin-bucket dry toilet eliminates 90% of odor and fly hazards indoors, while outdoor slit trenches must stay at least 200 feet downhill from every water source—and out of high Delta water tables.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "The moment municipal water pressure drops—or lift stations along low-lying Jonesboro sewer trunks lose electricity—household flush toilets become an immediate public-health hazard. Flushing a standard toilet burns 1.6 to 3.5 gallons of precious water per flush; worse, attempting to force waste down unpressurized or backed-up sewer mains can flood downstairs tubs and floor drains with raw neighborhood sewage. Immediately upon confirmed municipal water failure, tape indoor toilet lids closed with bold painter's tape so children and sleepy adults do not reflexively flush, inspect basement/utility floor drains (install rubber expansion test plugs if low-lying sewer backup threatens), and pour 1 cup of water topped with 1 tablespoon of vegetable or mineral oil down every unused sink, tub, and toilet trap every 2 weeks. The oil film slows evaporation and keeps the water P-trap seal intact, blocking explosive methane and toxic hydrogen sulfide (H₂S) sewer gas from drifting into your living quarters."
+        },
+        {
+          "type": "prose",
+          "text": "For indoor household sanitation during an ice storm, seismic aftermath, or multi-week outage, the gold standard is the Twin-Bucket Urine-Diverting Dry Toilet. Never mix urine and feces in the same emergency bucket: human urine is relatively high-volume (1.0 to 1.5 liters per adult per day) and nearly sterile when fresh, whereas solid feces are low-volume (~150 to 250 grams per adult per day) yet packed with billions of enteric pathogens. When mixed together inside a closed bucket, bacterial urease rapidly converts urine into pungent ammonia gas while creating a heavy, splashing, anaerobic sludge that attracts flies, leaks through trash bags, and overflows in 24 hours. Keeping liquids and solids strictly separated reduces odor by over 90%, stretches one solids liner across 3 to 5 days for a family of four, and makes safe disposal vastly cleaner and lighter."
+        },
+        {
+          "type": "steps",
+          "title": "Setting Up & Operating a Zero-Odor Twin-Bucket Household Sanitation System",
+          "items": [
+            "Step 1 — Stage Bucket A (Solids Commode): Place a heavy-duty 5-gallon HDPE bucket (90-mil wall thickness) inside a sturdy wooden box frame or fit it with a dedicated snap-on luggable toilet seat (keep a tight-sealing Gamma Seal screw lid nearby for between-use sealing). Double-line the bucket with two 3-mil black contractor trash bags (minimum 33-gallon or 42-gallon size, folded securely over the rim; NEVER use thin kitchen drawstring bags that split).",
+            "Step 2 — Add Dry Carbon Cover Material: Pour a 3-inch absorbent base layer of dry carbon material into the bottom of the inner bag—kiln-dried pine sawdust, fine pet-bedding wood shavings (Tractor Supply flake pine), dry shredded oak leaves, peat moss, or sifted dry wood ash. Keep a dedicated 5-gallon supply bucket of cover material plus a 2-cup scoop beside the toilet. After EVERY single bowel movement, sprinkle 1 to 2 full cups of cover material completely over the waste until nothing is visible—this forms an aerobic biological odor seal and excludes flies. Optional: lightly dust with agricultural lime (calcium carbonate) to suppress odor, or very cautiously use hydrated lime outdoors ONLY (never let caustic hydrated lime contact skin, eyes, or children's lungs).",
+            "Step 3 — Stage Bucket B (Urine Collection): Place a dedicated clearly labeled 5-gallon jug or wide-mouth funnel-topped jerrycan (or second seated bucket) beside Bucket A for urination—every adult and child urinates into Bucket B BEFORE using Bucket A. Seal Bucket B with a threaded lid between uses.",
+            "Step 4 — Safe Disposal of Solids Bags: Tie off and double-knot the inner contractor bag when it reaches HALF-FULL (~15 to 25 lb; never overfill or bags tear). Place tied bags inside a locked, rodent-proof outdoor 55-gallon steel or heavy HDPE staging drum lined with a drum liner, clearly stenciled BIOHAZARD / HUMAN WASTE, kept in shade away from children and pets until municipal collection resumes—or transfer to a properly sited deep burial trench (at least 18–24 inches of compacted soil cover).",
+            "Step 5 — Safe Disposal of Urine: Because urine is high in nitrogen and salts, dilute fresh urine 1 part urine to 8–10 parts graywater or rainwater before pouring along non-edible perimeter brush/trees, OR pour directly into a dedicated gravel-filled urine soak pit located at least 100 feet downhill from any well, spring, or vegetable garden. Rotating dump sites prevents salt buildup and ammonia smell on clay soils."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "When contractor bags run out or a rural Crowley's Ridge homestead faces a multi-month collapse, construct a properly engineered outdoor Sanitary Slit (Straddle) Trench Latrine. While US Army FM 21-10 / ATP 4-25.12 sets a minimum tactical setback of 100 feet from groundwater sources, long-term family stewardship demands a strict conservative setback of at least 200 feet (60 meters) DOWNHILL and down-gradient from ANY well, spring, creek, pond, rainwater cistern, or drainage ditch, and at least 100 yards (300 feet) downwind from food preparation areas wherever property boundaries allow. Dig the trench 1 foot (12 inches) wide, 2.5 to 3 feet deep, and 4 feet long, piling the excavated loam and clay neatly along one side with a dedicated shovel stuck into the mound. Keep a rigid weatherproof lid or weighted plywood board over the trench between uses to keep rain and flies out. Every user immediately throws 4 to 6 inches of excavated soil (plus optional wood ash) over their deposit—directly fulfilling the timeless public-health principle of immediate earth cover. When waste accumulates to within 12 inches of ground level, backfill the trench completely, mound loose earth 6 to 12 inches above grade to shed stormwater and compensate for settling, and drive a dated marker stake so nobody excavates or plants root crops on that footprint for at least 18 to 24 months. Space adjacent new trenches at least 2 feet apart."
+        },
+        {
+          "type": "prose",
+          "text": "Graywater—wastewater from cooking pots, dishwashing, laundry, and sponge bathing—must never be dumped repeatedly onto bare yard soil next to the back porch. Food fats, starches, and soap film quickly plug tight Arkansas clay pores, turning the yard into a sour, fly-swarming grease slick that attracts rats, raccoons, fire ants, and breeding mosquitoes within 48 hours. Build a field Grease Trap and Gravel Soak Pit at least 100 feet downhill from any potable water source: dig a pit 2 to 3 feet deep and 2 feet wide, fill the lower 18 inches with coarse 1-to-2-inch crushed limestone gravel, and seat a perforated 5-gallon bucket packed with clean straw, dry pine needles, or burlap on top as your grease baffle. Pour cooled graywater through the straw baffle; grease and food scraps congeal on the straw while clarified soapy water percolates cleanly down into the gravel bed. Pull and bury or burn the grease-soaked straw every 3 to 5 days so soil pores never blind. Keep all blackwater—diaper rinse water, raw meat juices, and vomit/diarrhea cleanup water—strictly OUT of graywater soak pits; dispose of blackwater exclusively in the latrine trench or sealed solids waste drum."
+        },
+        {
+          "type": "table",
+          "title": "Grid-Down Sanitation System Selection & Setback Reference",
+          "headers": ["Sanitation System", "Best Use / Duration", "Min. Setback from Water Source", "Capacity / Cover Material", "Closure & Final Disposal"],
+          "rows": [
+            ["Twin-Bucket Urine-Diverting Dry Toilet", "Indoors; urban/suburban lots; ice storms; Delta high water table", "Indoor containment; urine pit >=100 ft downhill", "Half-full 3-mil bag every 3–5 days (family of 4); 1–2 cups sawdust/ash per use", "Seal bags in lidded outdoor 55-gal drum or bury under >=18–24\" soil"],
+            ["Sanitary Slit / Straddle Trench Latrine", "Rural Crowley's Ridge lots; multi-week/month outage", ">=200 ft (60 m) strictly downhill & down-gradient", "1 ft W × 2.5–3 ft D × 4 ft L (~3–5 days/family); 4–6\" dirt per use", "Close at 12\" below grade; mound 6–12\" soil; stake & date (18–24 mo rest)"],
+            ["Cat-Hole (Temporary Travel / Work Party)", "Day patrols, timber clearing, 24-hr temporary use", ">=200 ft from trails, creeks, ditches & springs", "6–8\" deep in organic topsoil; stir dirt in & pack tight", "Pack out or burn TP if fire-safe; mark with crossed sticks"],
+            ["Graywater Grease-Trap Soak Pit", "Dishwater, laundry, bathing (NO feces/diapers/raw meat)", ">=100 ft downhill from wells, springs & gardens", "2–3 ft deep gravel pit + replaceable straw/burlap grease trap", "Replace straw every 3–5 days; backfill & relocate if drainage slows"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Delta High Water Table Warning: Never Dig Deep Pit Latrines Into Groundwater",
+          "text": "On flat Craighead County Delta parcels east and west of Crowley's Ridge, heavy spring rains routinely push the perched water table to within 3 to 5 feet of the surface. Never dig a deep 5-to-6-foot pit latrine on flat Delta soil—if trench walls seep groundwater, raw fecal pathogens migrate directly into shallow sand lenses and drainage ditches. On high-water-table lots, use the sealed Twin-Bucket Dry Toilet system with double-bagged drum containment or shallow above-grade thermophilic composting bays lined with thick wood-chip carbon beds."
+        }
+      ]
+    },
+    {
+      "id": "hygiene-firewall-pathogens",
+      "heading": "The Hygiene Firewall: Stopping Dysentery, Cholera & Fecal-Oral Contagion",
+      "lead": "Diarrheal disease kills far faster than starvation—an unmanaged Norovirus, Shigella dysentery, or cholera outbreak can push a child or elder into fatal shock within 24 hours unless your household enforces a strict handwashing, dish-sanitizing, and oral-rehydration firewall.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "History's sharpest disaster lesson is brutal and simple: a healthy adult can survive three weeks or longer without food, yet severe bacterial dysentery (Shigella), cholera (Vibrio cholerae), enterotoxigenic E. coli, or violent viral gastroenteritis (Norovirus) can trigger lethal hypovolemic shock in 24 to 72 hours—and in under 12 to 24 hours for infants, young children, and older adults during a humid Northeast Arkansas summer. Whenever water becomes scarce, families instinctively cut back on handwashing and dish sanitizing to conserve gallons. That false economy is deadly: contaminated fingers transfer microscopic pathogens straight onto food, water dippers, and doorknobs, creating a self-reinforcing household outbreak that multiplies water demand tenfold for rehydration and soiled-laundry cleanup."
+        },
+        {
+          "type": "prose",
+          "text": "Public-health engineers break enteric contagion by erecting hard barriers across the Five F's of Fecal-Oral Transmission: Fluids (treat all drinking water), Fingers (hands-free soap washing), Flies (covered latrines, sealed dry buckets, screened kitchens, covered food), Fields/Floors (designated outdoor boots off at the door, immediate bleach cleanup of vomit/stool), and Food (cooked hot, sanitized utensils, zero cross-contamination). Never allow family members to wash hands by dipping fingers into a shared stagnant basin of soapy water—a communal washbowl becomes a bacterial soup within two users. Instead, build a zero-contact Tippy-Tap Handwashing Station right outside your sanitation zone and kitchen doorway. A properly tuned Tippy-Tap dispenses a thin flowing stream using only 40 to 60 milliliters of water per wash—stretching a single 1-gallon jug across 60 to 90 thorough handwashes while ensuring dirty hands never touch a faucet handle or jug."
+        },
+        {
+          "type": "steps",
+          "title": "Building a Hands-Free Tippy-Tap Handwashing Station (40–60 mL per Wash)",
+          "items": [
+            "Step 1 — Prepare the Jug: Take a clean 1-gallon or 2.5-gallon rigid HDPE water/milk jug with a screw cap. Heat a 2 mm nail (roughly 1/16-inch to 3/32-inch) with pliers over a candle or lighter and melt one smooth pour-hole 2 inches below the cap on the front shoulder, plus a tiny pinhole vent on the opposite upper shoulder so water flows without glugging.",
+            "Step 2 — Erect the Pivot Frame: Drive two sturdy Y-shaped hardwood poles (or build a 4-foot-tall 1-inch PVC A-frame) 24 inches apart into the ground beside the latrine/kitchen exit. Slide a smooth horizontal crossbar dowel through the jug handle (or through two melted side-pivot holes near the jug neck) and rest it across the Y-forks so the jug tips forward effortlessly and rocks upright when released.",
+            "Step 3 — Rig the Foot Pedal: Tie a 4-foot length of paracord from the jug's cap neck straight down to one end of a sturdy 2-foot wooden foot-lever stick resting on the ground. Step lightly on the stick to tilt the jug forward and pour a steady trickle; lift your foot and gravity returns the jug upright immediately.",
+            "Step 4 — Suspend Protected Bar Soap: Drill or punch a hole through a bar of plain unscented soap, thread twine through it, and tie it to the frame (add an inverted cut soda bottle or tin-can rain hood above the soap so Arkansas thunderstorms do not dissolve your bar overnight). Place a second small string-tied nail/scrub brush if working in garden soil or animal pens.",
+            "Step 5 — Dig a Gravel Splash Pit Underneath: Excavate a 12-inch-deep, 18-inch-wide hole directly beneath the pour stream and fill it with clean 1-inch crushed gravel. Never let gray handwash water puddle on clay soil where flies and mosquitoes breed.",
+            "Step 6 — Enforce the 5 Non-Negotiable Wash Triggers: Every family member washes hands with soap and running Tippy-Tap water for a full 20 seconds (palms, backs, between fingers, under nails) at five mandatory triggers: (1) immediately after using the dry toilet or latrine, (2) after changing diapers or cleaning a sickroom, (3) before touching food, water filters, or clean storage jugs, (4) after handling raw meat, animals, or garbage, and (5) before treating any wound. If commercial soap runs out, clean sifted wood ash plus Tippy-Tap water provides alkaline friction that strips lipids and reduces pathogen load substantially—and remember that 60%+ alcohol hand sanitizer fails on visibly greasy/muddy hands and does NOT reliably kill Norovirus or Cryptosporidium."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Enforce the CDC three-basin dishwashing protocol after every meal to prevent utensil-borne cross-contamination: Basin 1 holds hot water with dish soap for scrubbing food residue; Basin 2 holds clean potable rinse water; Basin 3 holds a cool sanitizing dip mixed at exactly 1 tablespoon of unscented 5%–8.25% household bleach per 1 gallon of room-temperature water (~200 ppm; or 1 teaspoon per quart). Submerge rinsed dishes and utensils in Basin 3 for at least 1 full minute, then set them on a clean slatted rack to AIR-DRY completely—never wipe sanitized dishes with damp communal cloth towels that re-seed bacteria. When cleaning up vomit or watery diarrhea from a sick family member (suspected Norovirus or dysentery), routine 200-ppm dish sanitizer is NOT strong enough: wear disposable gloves and a mask, scoop up bulk organic matter with paper towels into a sealed trash bag first (organic debris neutralizes bleach), then saturate hard non-porous surfaces with CDC high-level disinfectant mixed at 1/3 cup (5 tablespoons) unscented bleach per 1 gallon of water (~1,000 ppm) for routine cleanup, up to 1 to 1-1/3 cups (~25 tablespoons) per gallon (~5,000 ppm) for heavily soiled porous-adjacent incident zones. Leave wet for at least 5 minutes with open-window ventilation, then rinse food-contact surfaces with potable water. Mix fresh sanitizing bleach batches every 24 hours because diluted chlorine degrades rapidly."
+        },
+        {
+          "type": "prose",
+          "text": "If any family member develops acute watery diarrhea or repeated vomiting during a grid-down emergency, isolate their sleeping area, assign a dedicated labeled waste bucket and drinking cup, and begin Oral Rehydration Solution (ORS) immediately—before severe lethargy or sunken eyes appear. Stock commercial WHO-formula ORS packets (e.g., Trioral) in your medical kit; if packets are unavailable, mix the exact WHO emergency homemade ORS formula with surgical precision: 1 liter (1 quart plus 2 tablespoons) of verified safe boiled/treated drinking water + 6 level teaspoons of plain white table sugar + 1/2 level teaspoon of standard table salt. Stir until completely dissolved. NEVER guess measurements and NEVER add extra salt—excess sodium triggers dangerous hypernatremic salt poisoning in children (the finished drink must taste no saltier than human tears). Administer small, frequent sips (1 teaspoon every 1–2 minutes for nauseated children; half a cup after every loose stool for adults) and discard any unused homemade batch after 24 hours to prevent bacterial overgrowth."
+        },
+        {
+          "type": "table",
+          "title": "CDC Household Hygiene & Disinfection Chlorine Dilution Chart (5%–8.25% Unscented Bleach)",
+          "headers": ["Sanitation Application", "Target Strength", "Exact Bleach Dose per 1 Gallon Water", "Exact Bleach Dose per 1 Quart Water", "Required Contact Time & Notes"],
+          "rows": [
+            ["Emergency Drinking Water (Clear)", "~2–4 ppm", "8 drops (6%)  |  6 drops (8.25%)", "2 drops", "Wait 30 min; faint chlorine odor required (double if cloudy)"],
+            ["Water Storage Container Sanitization", "~200–400 ppm", "4 teaspoons (1 tbsp + 1 tsp)", "1 teaspoon (exact CDC ratio)", "Coat all interior surfaces >=30 sec to 2 min; drain & air-dry"],
+            ["Dish, Utensil & Food-Contact Sanitizing Rinse", "~200 ppm", "1 tablespoon", "3/4 to 1 teaspoon", "Wash & rinse first; soak 1 min in cool water; AIR-DRY only"],
+            ["Norovirus / Vomit / Diarrhea Hard Surfaces", "~1,000 ppm", "1/3 cup (5 tablespoons)", "4 teaspoons", "Scoop solid mess first; wear gloves; keep wet >=5 min; ventilate"],
+            ["Heavy Vomit / Fecal Contamination (High-Risk)", "~5,000 ppm", "1 to 1-1/3 cups (up to 25 tbsp)", "1/4 to 1/3 cup", "Use ONLY on bleach-safe surfaces with strong ventilation; >=5 min wet"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Lethal Chemical Gas Warning: Never Mix Bleach with Ammonia, Vinegar or Urine",
+          "text": "NEVER mix liquid chlorine bleach or calcium hypochlorite stock solution with ammonia cleaners, vinegar, citric acid, toilet bowl acids, or pour concentrated bleach directly into an undiluted urine bucket. Bleach reacting with ammonia or urea-derived ammonia generates toxic chloramine gas; bleach reacting with acids releases lethal chlorine gas. In a small unventilated bathroom or shelter room, inhaling these fumes causes acute chemical pneumonitis and pulmonary edema. Always dilute bleach exclusively in plain cool water with cross-ventilation, and call Poison Control (1-800-222-1222) immediately for any toxic fume exposure."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "CDC — Making Water Safe in an Emergency & Emergency Water Storage Guidelines (https://www.cdc.gov/water-emergency/)",
+    "U.S. EPA — Emergency Disinfection of Drinking Water, EPA 816-F-15-003 (Liquid Bleach & Granular Calcium Hypochlorite Protocols, https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water)",
+    "USGS Scientific Investigations Report 2010–5210 — Groundwater-Flow Assessment of the Mississippi River Valley Alluvial Aquifer of Northeastern Arkansas (Crowley's Ridge & Cache Critical Groundwater Area, https://pubs.usgs.gov/sir/2010/5210/)",
+    "City Water and Light (CWL) Jonesboro & Arkansas Department of Health — Municipal Groundwater Source Reports (Alluvial & Memphis/Sparta Aquifer Wells)",
+    "NOAA National Centers for Environmental Information (NCEI) — 1991–2020 U.S. Climate Normals for Jonesboro, AR (52.02 in. Annual Precipitation)",
+    "Texas A&M AgriLife Extension & Texas Water Development Board — The Texas Manual on Rainwater Harvesting (0.623 gal/sq ft/in Formula & First-Flush Sizing)",
+    "University of Arkansas System Division of Agriculture Cooperative Extension Service — MP44 Recommended Chemicals for Weed and Brush Control & Midsouth Row-Crop Herbicide Runoff Studies",
+    "WHO / Eawag (Sandec) — Solar Water Disinfection (SODIS) Field Application Guidelines (<30 NTU Turbidity, 6 hr Sunny / 48 hr Cloudy Protocol, https://www.sodis.ch/)",
+    "U.S. Army FM 21-10 / ATP 4-25.12 — Unit Field Sanitation Team & Field Hygiene and Sanitation (Straddle Trench Dimensions & Setback Doctrine)",
+    "CDC — Norovirus Cleanup & Disinfection Guidance & Food-Contact Surface Sanitizing Dilution Standards (https://www.cdc.gov/norovirus/)",
+    "World Health Organization (WHO) — Treatment of Diarrhoea & Emergency Homemade Oral Rehydration Solution (ORS) Guidelines"
+  ]
+}

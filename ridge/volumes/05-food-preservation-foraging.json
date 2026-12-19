@@ -1,0 +1,743 @@
+{
+  "id": "food-preservation-foraging",
+  "number": "05",
+  "title": "Food Preservation & Crowley's Ridge Foraging",
+  "subtitle": "Long-Term Pantry Architecture, Safe Home Canning, Zero-Power Grain Cookery & Northeast Arkansas Wild Edibles",
+  "summary": "Equips a Jonesboro and Craighead County household to engineer a rodent-proof, multi-month calorie reserve, master USDA-verified water-bath and pressure canning without botulism risk, preserve garden harvests through zero-power lacto-fermentation, dehydration, and root curing, and cook dry staples off-grid while preventing scurvy and pellagra. Pairs deep pantry readiness with a seasonal Crowley's Ridge wild edibles field guide and strict botanical and Delta agricultural spray-drift safeguards.",
+  "scripture": [
+    {
+      "ref": "Proverbs 21:20",
+      "text": "[There is] treasure to be desired and oil in the dwelling of the wise; but a foolish man spendeth it up.",
+      "application": "Wise household stewardship stores durable calories and vital cooking fats during seasons of plenty rather than consuming every surplus immediately."
+    },
+    {
+      "ref": "Genesis 41:36",
+      "text": "And that food shall be for store to the land against the seven years of famine, which shall be in the land of Egypt; that the land perish not through the famine.",
+      "application": "Deliberate grain storage, moisture discipline, and pest protection turn temporary abundance into sustained household survival during multi-month supply-chain disruptions."
+    },
+    {
+      "ref": "Proverbs 12:27",
+      "text": "The slothful [man] roasteth not that which he took in hunting: but the substance of a diligent man [is] precious.",
+      "application": "Harvesting a garden or gathering Ridge mast means nothing unless the family promptly cures, cans, ferments, or dries the food so none of it spoils."
+    }
+  ],
+  "sections": [
+    {
+      "id": "deep-family-calorie-pantry",
+      "heading": "Building a Deep Family Calorie Pantry",
+      "lead": "Calculate real labor-adjusted household calorie demand first, then lock in 25-to-30-year dry staples at under 10% moisture inside 5-to-7 mil Mylar, oxygen absorbers, and sealed HDPE buckets.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "When a major New Madrid Seismic Zone earthquake drops highway bridges across the Cache and St. Francis rivers or a multi-week Northeast Arkansas ice storm collapses regional power and trucking, grocery store shelves in Jonesboro empty inside 24 to 48 hours. Emergency food planning fails when families count cans instead of kilocalories (kcal) and dietary fats. A sedentary adult needs roughly 2,000 to 2,200 kcal per day, but a homeowner splitting firewood, hauling water, clearing downed oak limbs, or working a survival garden burns 2,800 to 3,400 kcal daily. Children require roughly 1,200 to 1,600 kcal/day for ages 4–8, 1,800 to 2,200 kcal/day for ages 9–13, and 2,400 to 3,000 kcal/day for active teenagers; pregnant or nursing mothers require an additional 350 to 500 kcal/day plus extra iron, folate, and hydration. For a benchmark family of four (two working adults and two school-age children averaging 2,250 kcal/person/day), the household consumes 9,000 kcal every day—meaning 810,000 kcal for a 90-day grid-down crisis and 3,285,000 kcal for a full year."
+        },
+        {
+          "type": "prose",
+          "text": "The economic and caloric backbone of a deep pantry consists of low-moisture, low-fat dry staples that Utah State University (USU) Extension testing confirms will keep 25 to 30+ years when properly packaged and stored at or below 70°F: long-grain white rice, hard red and hard white wheat berries, rolled oats, and dried legumes (pinto, black, navy, or Great Northern beans). Pairing grains with beans forms a complete amino-acid protein profile. Complement these caloric anchors with indefinite-life preservatives and energy boosters—pure raw honey, white granulated sugar, and non-iodized canning/pickling salt—plus a strictly rotated fat reserve. Because white rice, wheat, and beans contain almost no dietary fat, living on them without fats triggers severe caloric deficit, fat-soluble vitamin failure (Vitamins A, D, E, K), and protein malabsorption. Rotate cooking fats on a strict first-in, first-out schedule: refined coconut oil (2–3 years cool), canned clarified butter/ghee (1–2 years sealed cool), rendered lard or tallow (12–18 months cool), and olive or high-oleic vegetable oil (12–18 months dark and cool)."
+        },
+        {
+          "type": "table",
+          "title": "5-Gallon Food-Grade Bucket Packing & Calorie Yield Reference (USU Extension Baseline)",
+          "headers": [
+            "Staple Food",
+            "Net Weight / 5-Gal Bucket",
+            "Calorie Density (kcal/lb)",
+            "Total Yield / Bucket",
+            "O2 Absorber (5-Gal / 1-Gal)",
+            "Max Moisture & Shelf Life (≤70°F)"
+          ],
+          "rows": [
+            [
+              "Hard Red or White Wheat Berries",
+              "35–37 lbs",
+              "~1,500 kcal/lb",
+              "~52,500–55,500 kcal",
+              "2,000 cc / 300 cc",
+              "<10% moisture; 30+ years"
+            ],
+            [
+              "White Rice (Long Grain, Parboiled or Regular)",
+              "33–36 lbs",
+              "~1,650 kcal/lb",
+              "~54,450–59,400 kcal",
+              "2,000 cc / 300 cc",
+              "<10% moisture; 25–30+ years"
+            ],
+            [
+              "Dried Beans (Pinto, Black, Navy, Red)",
+              "32–35 lbs",
+              "~1,550 kcal/lb",
+              "~49,600–54,250 kcal",
+              "2,000 cc / 300 cc",
+              "<10% moisture; 25–30 years (longer cook time after 10 yrs)"
+            ],
+            [
+              "Rolled Oats (Old-Fashioned)",
+              "20–22 lbs",
+              "~1,720 kcal/lb",
+              "~34,400–37,800 kcal",
+              "2,000 cc / 300 cc",
+              "<10% moisture; 20–30 years"
+            ],
+            [
+              "Dry Field / Dent Corn (Whole Kernel)",
+              "34–36 lbs",
+              "~1,650 kcal/lb",
+              "~56,100–59,400 kcal",
+              "2,000 cc / 300 cc",
+              "<10% moisture; 25–30 years (nixtamalize before heavy use)"
+            ],
+            [
+              "White Granulated Sugar",
+              "35–38 lbs",
+              "~1,750 kcal/lb",
+              "~61,250–66,500 kcal",
+              "NONE (hardens into brick!)",
+              "Sealed dry Mylar/bucket only; indefinite"
+            ],
+            [
+              "Non-Iodized Canning / Pickling Salt",
+              "40–45 lbs",
+              "0 kcal (essential mineral & preservative)",
+              "Preserves ~500+ lbs ferments/meats",
+              "NONE (corrodes/clumps!)",
+              "Moisture-proof bucket only; indefinite"
+            ],
+            [
+              "Pure Raw Honey (Glass or HDPE Jugs)",
+              "60 lbs (per 5 gal)",
+              "~1,380 kcal/lb",
+              "~82,800 kcal",
+              "NONE",
+              "Airtight lid only; indefinite (warm gently if crystallized)"
+            ]
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Packaging integrity determines whether your grains last 30 years or spoil inside 18 months. Standard 5-gallon food-grade HDPE (#2) plastic buckets are slowly permeable to oxygen over several years; their true job is structural armor against light, crushing, and rodents. The actual gas and moisture barrier is a heat-sealed metallized foil (Mylar) bag rated at a minimum of 5 mil thickness for general grains and 7 mil thickness for sharp-edged pasta, hard beans, or bags moved frequently. Inside the sealed Mylar, iron-powder oxygen absorbers strip residual oxygen down below 0.01%, halting lipid oxidation and suffocating adult insects and larvae. Use one 300 cc absorber for a 1-gallon Mylar bag (500 cc for fluffy items like rolled oats or elbow pasta) and one 2,000 cc absorber—or four 500 cc packets spaced top-to-bottom—for a 5-gallon bucket liner. Never seal foods exceeding 10% moisture (such as soft dried fruit, brown sugar, semi-moist jerky, or inadequately dried garden beans) with oxygen absorbers: an oxygen-free, high-moisture pocket creates an ideal anaerobic environment for Clostridium botulinum. Likewise, never pack high-oil grains—brown rice, whole-wheat flour, cornmeal, nuts, or sunflower seeds—for 25-year Mylar storage, as their natural germ oils turn rancid inside 6 to 24 months regardless of oxygen removal."
+        },
+        {
+          "type": "steps",
+          "title": "Pest-Proof Bulk Mylar Packing Protocol (Freezing, Sealing & Rodent Armor)",
+          "items": [
+            "Step 1 — Pre-Freeze for 72 Hours at 0°F (-18°C): Place commercially bagged dry wheat, rice, oats, corn, or beans directly into a chest freezer at or below 0°F for a full 72 to 96 hours to kill hidden grain weevil and Indian meal moth eggs.",
+            "Step 2 — Thaw Sealed to Prevent Condensation: Remove frozen bags and leave them completely sealed on a dry counter for 24 to 48 hours until the center of the grain returns fully to room temperature. Never open cold grain into humid Arkansas air, or invisible condensation will wet the kernels and cause mold inside the Mylar.",
+            "Step 3 — Line Bucket & Fill: Place a clean 5-mil or 7-mil Mylar liner inside a food-grade HDPE (#2) 5-gallon bucket (or use individual 1-gallon Mylar bags inside the bucket so you can open one week's supply at a time without breaking the seal on the remaining 25 lbs). Fill to within 3 inches of the bucket rim and settle the grain by tapping the bucket on the floor.",
+            "Step 4 — Insert Oxygen Absorbers Rapidly: Open your vacuum-sealed oxygen absorber pack only when every bag is filled and ready to seal; absorbers begin reacting with air immediately and lose capacity within 15 to 20 minutes of exposure. Drop 2,000 cc total into each 5-gallon bag (or 300–500 cc per 1-gallon bag) and immediately vacuum-seal unused absorbers in a tight glass Mason jar.",
+            "Step 5 — Expel Air & Heat-Seal: Press out excess air around the grain, lay the top lip of the Mylar flat over a clean wooden 2x4 board, and press firmly with a dry clothes iron on its highest wool/cotton setting (no steam) or a flat-iron hair straightener for 5 to 8 seconds across the entire width, leaving a continuous 1-inch-wide melt seal with zero wrinkles or grain dust trapped in the seam.",
+            "Step 6 — Verify Vacuum Pull & Armor Against Rodents: Within 12 to 24 hours, properly sealed Mylar bags pull noticeably tighter around the contents as the 21% oxygen fraction disappears (the bag does not have to look hard-vacuumed like a brick, because 78% of air is inert nitrogen). Snap on a rubber-gasketed lid or Gamma Seal lid, write the food name, net weight, pack date, and absorber cc in bold black Sharpie on both lid and side wall, and elevate buckets 4 inches off concrete floors on wooden pallets or shelving with 1/4-inch steel hardware cloth sealing any wall penetrations against mice and Norway rats."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Craighead County Summer Heat & Humidity Warning",
+          "text": "USU Extension thermal testing demonstrates that storage temperature governs chemical degradation: every 18°F (10°C) increase above 70°F cuts food shelf life roughly in half. In Jonesboro summers, uninsulated attics reach 135°F–150°F and detached tin sheds exceed 115°F—destroying canned goods and bulk grains in under two years. Store deep-pantry buckets strictly inside climate-controlled interior closets, under raised beds, or along cool north-facing interior walls—never in garages, attics, or uninsulated outbuildings."
+        }
+      ]
+    },
+    {
+      "id": "canning-mastery-botulism-safety",
+      "heading": "Canning Mastery: Water-Bath vs. Pressure Canning & Botulism Safety",
+      "lead": "The pH 4.6 dividing line is absolute: high-acid foods process in a 212°F boiling water bath, whereas every low-acid vegetable, bean, broth, and meat mandates 240°F pressure canning to destroy Clostridium botulinum spores.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Home canning is the only preservation method that delivers ready-to-eat, shelf-stable meals requiring zero water and minimal fuel to serve during a blackout—but it is also the only method where a single shortcut can kill your entire family. The biological dividing line set by the USDA and National Center for Home Food Preservation (NCHFP) is pH 4.6. In high-acid foods (pH ≤ 4.6)—such as apples, peaches, blackberries, muscadine jelly, vinegar-brined pickles, and properly fermented sauerkraut—Clostridium botulinum spores cannot germinate, so submerging jars in boiling water at 212°F destroys yeasts, molds, and vegetative bacteria safely. In all low-acid foods (pH > 4.6)—including green beans, field peas, corn, potatoes, carrots, dry beans, squash, soups, broths, poultry, pork, beef, and venison—botulism spores survive 212°F boiling indefinitely. Once the jar cools and forms an oxygen-free (anaerobic) vacuum at room temperature, surviving spores awaken and secrete botulinum neurotoxin, one of the deadliest biological poisons on earth, often with zero off-odor, zero cloudiness, and zero visual warning. Destroying those spores requires superheated steam inside a true pressure canner at 240°F (115°C)—achievable only at 10 PSI on a weighted-gauge canner or 11 PSI on a dial-gauge canner at sea level."
+        },
+        {
+          "type": "prose",
+          "text": "Tomatoes are the #1 trap for well-meaning home canners. Modern garden and heirloom tomato varieties routinely test between pH 4.5 and 4.8—right across the deadly borderline—especially when harvested from vines stressed by Arkansas August drought, blight, or late-season cool weather. Under current USDA/NCHFP rules, EVERY jar of whole, crushed, stewed, or juiced tomatoes MUST be acidified directly in the jar before filling using standardized bottled lemon juice (5% acidity: 1 tablespoon per pint, 2 tablespoons per quart) or food-grade crystalline citric acid (1/4 teaspoon per pint, 1/2 teaspoon per quart). Never substitute fresh-squeezed lemons, whose natural citric acid fluctuates unpredictably. Crucially, acidification is mandatory EVEN IF you process tomatoes in a pressure canner, because USDA pressure-canning times for tomatoes were thermally validated assuming the food is already acidified to pH ≤ 4.6. Likewise, never thicken soups or stews with flour, cornstarch, rice, pasta, or dairy before canning—dense starches slow heat penetration to the jar center and prevent lethal spore destruction."
+        },
+        {
+          "type": "table",
+          "title": "USDA / NCHFP Verified Processing Parameters (0–1,000 ft Elevation Baseline)",
+          "headers": [
+            "Food Item",
+            "Mandatory Acid / Prep Rule",
+            "Headspace",
+            "Method & Pressure",
+            "Pint Time",
+            "Quart Time"
+          ],
+          "rows": [
+            [
+              "Crushed Tomatoes (Hot Pack)",
+              "Add 1 Tbsp bottled lemon juice (pt) / 2 Tbsp (qt) OR 1/4 tsp / 1/2 tsp citric acid",
+              "1/2 inch",
+              "Boiling Water Bath (212°F) OR Pressure (10 wt / 11 dial PSI)",
+              "35 min (BWB) / 15 min (PC)",
+              "45 min (BWB) / 15 min (PC)"
+            ],
+            [
+              "Dill / Bread-and-Butter Pickles",
+              "Use tested ≥5% acidity vinegar-to-water ratio (minimum 1:1 for fresh-pack)",
+              "1/2 inch",
+              "Boiling Water Bath (212°F)",
+              "10–15 min (per tested recipe)",
+              "15 min (per tested recipe)"
+            ],
+            [
+              "Fruit Jams & Jellies (Blackberry, Muscadine)",
+              "High-acid fruit + pectin/sugar; sterilize jars 10 min if process time <10 min",
+              "1/4 inch",
+              "Boiling Water Bath (212°F)",
+              "5–10 min (half-pints/pints)",
+              "Not recommended (poor set)"
+            ],
+            [
+              "Green Beans / Snap Beans (Hot or Raw Pack)",
+              "No acid added; cover with boiling water leaving exact headspace",
+              "1 inch",
+              "Pressure Canner ONLY (240°F: 10 PSI wt / 11 PSI dial)",
+              "20 min",
+              "25 min"
+            ],
+            [
+              "Dried Beans / Cowpeas (Hot Pack ONLY)",
+              "Hydrate 12–18 hrs (or 2-min quick boil + 1-hr soak), drain, then boil 30 min in fresh water before jarring",
+              "1 inch",
+              "Pressure Canner ONLY (240°F: 10 PSI wt / 11 PSI dial)",
+              "75 min",
+              "90 min"
+            ],
+            [
+              "Chicken or Beef Broth / Stock (Hot Pack)",
+              "Simmer bones, chill & skim ALL surface fat (fat creeps under lids & breaks seals), re-boil before jarring",
+              "1 inch",
+              "Pressure Canner ONLY (240°F: 10 PSI wt / 11 PSI dial)",
+              "20 min",
+              "25 min"
+            ],
+            [
+              "Cubed Beef, Pork, Venison, or Boneless Poultry",
+              "Trim visible fat; hot pack browned in broth or raw pack tightly with 1/2 tsp salt (pt) / 1 tsp (qt)",
+              "1 inch",
+              "Pressure Canner ONLY (240°F: 10 PSI wt / 11 PSI dial)",
+              "75 min",
+              "90 min"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "USDA Elevation Adjustment Table (Water-Bath Time & Pressure-Canner PSI)",
+          "headers": [
+            "Elevation Above Sea Level",
+            "Water-Bath Extra Minutes",
+            "Dial-Gauge Pressure Canner (PSI)",
+            "Weighted-Gauge Pressure Canner (PSI)"
+          ],
+          "rows": [
+            [
+              "0 – 1,000 ft (Jonesboro / Crowley's Ridge: 250–550 ft)",
+              "+0 min (use base recipe time)",
+              "11 PSI",
+              "10 PSI"
+            ],
+            [
+              "1,001 – 2,000 ft",
+              "+5 min",
+              "11 PSI",
+              "15 PSI"
+            ],
+            [
+              "2,001 – 3,000 ft",
+              "+5 min",
+              "12 PSI",
+              "15 PSI"
+            ],
+            [
+              "3,001 – 4,000 ft",
+              "+10 min",
+              "12 PSI",
+              "15 PSI"
+            ],
+            [
+              "4,001 – 6,000 ft",
+              "+10 min",
+              "13 PSI",
+              "15 PSI"
+            ],
+            [
+              "6,001 – 8,000 ft",
+              "+15 min",
+              "14 PSI",
+              "15 PSI"
+            ],
+            [
+              "8,001 – 10,000 ft",
+              "+20 min",
+              "15 PSI",
+              "15 PSI"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Failure-Proof Pressure Canning Execution & Post-Process Seal Check",
+          "items": [
+            "Step 1 — Inspect Jars & Prepare Canner: Check every Mason jar rim with a fingertip for microscopic nicks or hairline cracks; wash jars in hot soapy water and keep hot until filling to prevent thermal shock breakage. Place the metal rack on the bottom of your pressure canner and add 2 to 3 inches of hot water (follow your canner manual—never run dry).",
+            "Step 2 — Fill, Debubble & Wipe Rims: Fill jars to the exact USDA headspace (1 inch for all low-acid foods) using a stainless or plastic bubble freer/spatula run down the inside walls to release trapped air pockets, then re-adjust headspace. Wipe every glass rim thoroughly with a clean cloth dampened with white vinegar (vinegar cuts invisible meat fat or oil droplets that cause seal failure).",
+            "Step 3 — Fingertip-Tight Bands: Center new flat metal two-piece lids on rims and screw metal bands on only fingertip-tight—tight enough to hold the lid flat, loose enough to let expanding air vent out during heating. Over-tightening buckles lids and ruins seals.",
+            "Step 4 — Mandatory 10-Minute Steam Venting: Lock the canner lid with the weight off (or petcock open), heat on high until a steady funnel of visible steam pours continuously from the vent pipe, and time a full 10 minutes of venting. Skipping venting leaves cooler air pockets inside the canner so internal temperature never reaches 240°F even when the gauge reads 11 PSI.",
+            "Step 5 — Pressurize & Hold Uninterrupted Time: Place the counterweight on the vent pipe (or close petcock). Start your processing timer ONLY when the dial gauge reaches 11 PSI or the 10-lb weighted gauge begins rocking steadily. If pressure drops even 1 PSI below target at any moment, bring it back to target and restart the ENTIRE processing timer from minute zero.",
+            "Step 6 — Natural Depressurization & 24-Hour Undisturbed Cool: Turn off heat and let the canner depressurize naturally until the dial reads zero and the vent lock drops (30–60+ minutes—NEVER run cold water over the canner or pull the weight early, which causes violent liquid siphoning and lid failure). Wait 10 more minutes with weight off, open lid tilted away from your face, lift jars upright onto a towel-lined counter with 1–2 inches spacing, and do NOT touch or tilt them for 12 to 24 hours.",
+            "Step 7 — 3-Way Seal Test & Ring-Free Storage: After 12–24 hours, remove ALL screw bands completely. Check each lid three ways: (1) center dimple visibly curved downward, (2) pressing the center produces zero flex or clicking pop, and (3) gently lifting the jar 1 inch off the counter by the flat lid edge alone holds firm. Refrigerate and eat any unsealed jar within 48 hours (or reprocess with a fresh lid within 24 hours). Wash outside of sealed jars, label with contents and month/year, and store WITHOUT rings—leaving rings on traps moisture, rusts lids, and masks a blown seal that later re-sticks."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "ZERO-TOLERANCE Botulism Rule & Suspect Jar Detoxification (NCHFP Protocol)",
+          "text": "NEVER taste, sniff closely, or feed to animals any home-canned jar showing a bulging or unsealed lid, spurting liquid upon opening, rising gas bubbles, foaming, unnatural cloudiness, foul odor, or mold. Even a microscopic droplet of botulinum toxin on a tasting spoon can be fatal. If the suspect jar is still sealed, double-bag it inside heavy plastic and discard in locked trash. If the jar is unsealed, leaking, or opened, put on rubber gloves (avoid all splashing), carefully place the jar and lid on their sides inside a deep stockpot, cover completely with at least 1 inch of water above the jar, cover the pot, and boil vigorously for a full 30 minutes to thermally destroy any toxin before cooling and discarding jar and contents permanently. Decontaminate any counter, utensil, or sink touched by suspect liquid using a fresh 1:5 mixture of unscented 5%–6% household chlorine bleach to clean water, letting it stand wet for 30 minutes before wiping up with disposable towels."
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Craighead County Elevation & Annual Dial-Gauge Calibration",
+          "text": "Jonesboro and Craighead County lie between ~250 ft (eastern Delta flats) and ~550 ft (Crowley's Ridge crests), placing the entire county squarely in the 0–1,000 ft sea-level canning bracket (10 PSI weighted / 11 PSI dial). Weighted-gauge canners (such as All American or Presto weighted models) never drift out of calibration and are strongly preferred for grid-down longevity. If you rely on a dial-gauge canner, have the gauge tested annually at the University of Arkansas Cooperative Extension Craighead County office in Jonesboro—replace any dial gauge reading off by more than 2 PSI."
+        }
+      ]
+    },
+    {
+      "id": "fermentation-dehydrating-root-storage",
+      "heading": "Lacto-Fermentation, Dehydrating & Cool Root Storage",
+      "lead": "Preserve massive garden harvests with zero electricity and minimal fuel by mastering 2%–3% salt-by-weight lacto-fermentation, 140°F solar/wood-stove dehydration, and high-heat sweet potato and winter squash curing.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Pressure canning consumes significant propane or firewood and requires disposable flat lids that cannot be replaced during a prolonged supply collapse. Traditional lacto-fermentation requires only vegetables, non-iodized salt, chlorine-free water, and clean glass jars or stoneware crocks. Beneficial Lactobacillus bacteria naturally present on fresh garden skins thrive in a 2% to 3% salinity environment while spoilage bacteria and Clostridium botulinum are suppressed; as the lactobacilli ferment plant sugars into lactic acid over 1 to 4 weeks, the brine pH plummets safely below 4.6 (often 3.4–3.8), preserving Vitamin C, enzymes, and crunch for months without refrigeration. Always weigh salt on a digital or balance kitchen scale rather than guessing with volume spoons, because flake sizes vary dramatically across brands. Use strictly pure non-iodized canning/pickling salt, kosher salt, or pure sea salt with zero iodine and zero yellow prussiate of soda anti-caking agents, which inhibit fermentation and turn brine cloudy."
+        },
+        {
+          "type": "steps",
+          "title": "Zero-Power Lacto-Fermentation: Dry-Salted Sauerkraut & Submerged Brine Vegetables",
+          "items": [
+            "Step 1 — Cabbage / Sauerkraut (2.0%–2.5% Salt by Weight): Core and finely shred crisp fresh cabbage into a clean non-reactive glass, stainless, or ceramic bowl. Weigh the shredded cabbage in grams and multiply by 0.0225 (2.25%—matching the NCHFP volumetric benchmark of 3 tablespoons canning salt per 5 pounds of cabbage). Massage and squeeze the salted cabbage vigorously for 10 minutes until it softens and releases a generous pool of its own brine.",
+            "Step 2 — Pack Tightly & Submerge: Pack the cabbage into wide-mouth Mason jars or a stoneware crock a fistful at a time, tamping down hard with a wooden kraut pounder to eliminate air pockets until brine rises 1 to 2 inches above the solids. Place a clean outer cabbage leaf as a follower and weigh it down completely beneath the brine using a glass fermentation weight or a clean food-grade zip bag partially filled with 2.25% salt brine.",
+            "Step 3 — Green Beans, Peppers & Carrots (2.5%–3.0% Wet Brine): Trim snap beans, slice carrots into sticks, or halve/pack jalapeños and sweet peppers tightly into clean jars (optional: tuck 1 clean white oak or grape leaf per jar—natural leaf tannins keep fermented beans and cucumbers crisp!). Dissolve 25 to 30 grams of non-iodized salt per 1,000 mL (1 liter) of non-chlorinated water (boil tap water 15 min and cool, or use rainwater/filtered water so chlorine does not kill lactobacilli). Pour brine over vegetables to completely submerge them with 1 inch headspace and add a submersion weight.",
+            "Step 4 — Ferment at 65°F–72°F & Vent CO2: Cover with an airlock lid or a loosely set Mason lid placed on a saucer to catch overflow. Active bubbling peaks between days 3 and 7; if using tight lids without airlocks, crack the lid once daily ('burp') to release carbon dioxide pressure. Taste after 7 days (carrots/beans) or 14–28 days (sauerkraut). Once pleasantly tangy, move to the coolest dark interior spot available (50°F–60°F slows further souring dramatically).",
+            "Step 5 — Kahm Yeast vs. Mold Safety Rule: A thin, flat, chalky white or cream-colored film floating on top of the brine is usually harmless Kahm yeast caused by oxygen exposure—skim it off, wipe the inner jar neck, and verify vegetables remain fully submerged. If you see fuzzy, hairy, raised, black, blue-green, orange, or pink mold growing on the brine or vegetables, or smell putrid rotting odors instead of clean sour pickles, discard the entire jar immediately."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Dehydration slashes food weight by 70% to 90% and removes the water microbes need to grow, turning bumper crops of Ridge blackberries, peaches, okra, squash, greens, and tomatoes into featherweight pantry rations. NCHFP guidelines set 140°F (60°C) as the ideal target drying temperature for fruits and vegetables: hot enough to evaporate moisture rapidly before souring begins, yet cool enough to prevent 'case-hardening'—a common mistake above 160°F where the outer skin cooks shut and traps moisture inside the center, causing hidden mold weeks later. Delicate culinary and medicinal herbs require lower heat (95°F–115°F) to preserve volatile aromatic oils. Always steam-blanch or water-blanch dense vegetables (green beans, carrots, corn, winter squash cubes) for 3 to 5 minutes and chill promptly before drying to halt natural ripening enzymes that otherwise turn dried vegetables tough, grey, and tasteless within months. Test readiness after pieces cool completely: fruits must be leathery and pliable (~20% moisture) with zero beads of juice when torn; vegetables and leafy greens must snap crisply or shatter (≤10% moisture). Condition dried fruits in loosely filled glass jars for 7 days, shaking twice daily; if ANY moisture beads fog the inside glass, return the batch to the dehydrator immediately."
+        },
+        {
+          "type": "prose",
+          "text": "Off-grid drying in humid Northeast Arkansas demands airflow just as much as heat. Because July–September relative humidity in Craighead County frequently exceeds 75%, passive open-air sun drying breeds flies and mold unless enclosed inside a solar box dehydrator: build a slanted plywood collector box painted matte black inside, topped with clear polycarbonate or salvaged window glass angled toward the south sun, with 1/4-inch mesh-screened air intakes at the bottom edge and screened exhaust vents at the top back so heated dry air convects continuously upward through stacked window-screen drying trays. During cold seasons or cloudy weeks, suspend stainless or food-safe wooden-frame mesh racks 24 to 36 inches above a wood stove (checking tray air temperature with an oven thermometer to hold 120°F–140°F) and rotate trays every 2 hours."
+        },
+        {
+          "type": "prose",
+          "text": "For sheer calories per hour of labor with zero jars, zero lids, and zero fuel, nothing in Arkansas outperforms properly cured sweet potatoes and thick-skinned winter squash (butternut, Georgia candy roaster, cushaw, Seminole pumpkin). University of Arkansas Cooperative Extension guidance stresses that freshly dug sweet potatoes have paper-thin skins that rot rapidly unless cured IMMEDIATELY after harvest before washing: brush loose dry soil off gently without scraping skins, arrange in slatted crates, and hold at 85°F with 85%–90% relative humidity and light ventilation for 5 to 10 days (in early October in Jonesboro, an enclosed greenhouse, sunlit shed with damp burlap/water pans, or a small closet warmed with a low-wattage heater and wet towel hits this exact microclimate). Curing heals harvest abrasions via suberization and activates enzymes converting starch into sweet, dense flesh. Cure harvested winter squash (clipped with a 1-to-2-inch woody stem intact—never carry by the stem!) for 7 to 14 days at 80°F–85°F until a thumbnail can no longer dent the rind. Once cured, store both sweet potatoes (55°F–60°F) and winter squash (50°F–55°F, 50%–75% RH) in single layers with air circulation inside a cool interior hallway closet, under-bed slatted crates, or a dry insulated crawlspace. Never refrigerate sweet potatoes or expose them or winter squash to temperatures below 50°F, which causes internal chilling injury, hard woody cores when cooked, and rapid fungal rot. Inspect stored roots every 14 days and immediately cook any specimen showing soft spots so decay never spreads."
+        },
+        {
+          "type": "table",
+          "title": "Low-Energy Preservation & Arkansas Root-Storage Matrix",
+          "headers": [
+            "Crop / Food",
+            "Method",
+            "Exact Target Parameters",
+            "Process Timeline",
+            "Expected Shelf Life",
+            "Primary Failure Mode"
+          ],
+          "rows": [
+            [
+              "Cabbage (Sauerkraut)",
+              "Dry-Salt Lacto-Ferment",
+              "2.0%–2.5% non-iodized salt by weight (3 Tbsp/5 lb); 65°F–72°F",
+              "14–28 days ferment",
+              "4–9 months (cool 50°F–60°F)",
+              "Floating shreds above brine -> surface mold"
+            ],
+            [
+              "Green Beans, Peppers, Carrots",
+              "Submerged Brine Ferment",
+              "2.5%–3.0% salt brine (25–30 g/L chlorine-free water) + oak leaf",
+              "7–14 days ferment",
+              "3–6 months (cool 50°F–60°F)",
+              "Chlorinated tap water kills bacteria; soft mushy beans if >78°F"
+            ],
+            [
+              "Peaches, Berries, Apples, Squash",
+              "Solar / Wood-Stove Dehydration",
+              "140°F steady airflow; blanch veg 3–5 min; condition 7 days",
+              "8–24 hours (varies by thickness/RH)",
+              "6–12 months jars (2–5 yrs dry veg in Mylar + O2)",
+              "Case-hardening (>160°F) traps moisture -> hidden jar mold"
+            ],
+            [
+              "Culinary & Medicinal Herbs",
+              "Shade / Low-Heat Dry",
+              "95°F–115°F dark ventilated room (no direct sun)",
+              "2–5 days hanging or 4–8 hrs low heat",
+              "1–2 years airtight dark glass",
+              "High heat destroys essential oils; light bleaches potency"
+            ],
+            [
+              "Sweet Potatoes (Beauregard / Vardaman)",
+              "High-Heat Humid Cure -> Cool Store",
+              "Cure: 85°F, 85%–90% RH; Store: 55°F–60°F, 75%–85% RH",
+              "Cure 5–10 days immediately post-dig",
+              "6–9 months",
+              "Washing before cure, bruised skins, or storage <50°F (chilling rot)"
+            ],
+            [
+              "Winter Squash (Butternut, Cushaw, Hubbard)",
+              "Warm Dry Cure -> Cool Dry Store",
+              "Cure: 80°F–85°F, 80% RH; Store: 50°F–55°F, 50%–75% RH",
+              "Cure 7–14 days with 1–2 in stem intact",
+              "6–9 months (Butternut/Cushaw up to 10 mo)",
+              "Broken stem lets rot enter crown; damp floors cause mold"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Why Buried Root Cellars Fail on the Delta Flats",
+          "text": "Eastern Craighead County Delta ground sits over a shallow, high water table that floods traditional dug root cellars every winter and spring—and saturates rapidly during New Madrid seismic liquefaction. Unless your homestead sits on well-drained upland Crowley's Ridge loess slopes with positive downhill drainage, do not excavate a below-grade cellar. Instead, convert an unheated north-facing interior closet, an insulated garage alcove (buffered against freezes), or ventilated raised shelving inside a dry crawlspace into your 50°F–60°F root vault."
+        }
+      ]
+    },
+    {
+      "id": "offgrid-grain-cooking-deficiency-prevention",
+      "heading": "Cooking Stored Grains Without Power & Preventing Deficiency Diseases",
+      "lead": "Dry pantry staples keep you alive only if you can cook them on minimal firewood, sprout dormant seeds for winter Vitamin C against scurvy, and nixtamalize dent corn with hardwood ash to unlock niacin and prevent pellagra.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Stockpiling 400 pounds of wheat, rice, beans, and corn creates two silent hazards during an extended winter blackout: crippling fuel exhaustion and lethal micronutrient deficiency diseases. First, raw whole wheat berries, dried beans, and field corn are indigestible until soaked and simmered for 1 to 3 hours—which burns massive stacks of firewood if cooked over an inefficient open fire pit. Second, dry stored grains and legumes contain virtually zero Vitamin C, and untreated field corn locks its Vitamin B3 (niacin) inside indigestible niacytin and niacinogen molecules. Within 6 to 12 weeks of eating strictly unfortified dry grains without fresh produce or supplements, adults and children develop scurvy (bleeding gums, joint pain, slow wound healing, fatal hemorrhage) and—if relying heavily on untreated cornmeal—pellagra, the historic scourge of the rural American South marked by the '4 Ds': diarrhea, rough sun-burned dermatitis on hands/neck, dementia, and death. Mastering jar sprouting, wild sourdough fermentation, retained-heat cooking, and wood-ash nixtamalization neutralizes both threats with zero grid power."
+        },
+        {
+          "type": "steps",
+          "title": "Mason-Jar Winter Sprouting Protocol (Fresh Vitamin C in 2–5 Days)",
+          "items": [
+            "Step 1 — Select Food-Grade Untreated Seeds: Use stored whole hard wheat berries, whole green/brown lentils, mung beans, alfalfa, broccoli, or radish seeds labeled for food/sprouting. NEVER sprout commercial garden-packet seeds (frequently coated with toxic fungicides) and NEVER sprout raw kidney beans (toxic phytohemagglutinin requires full boiling).",
+            "Step 2 — Measure & Soak (8–12 Hours): Place 2 to 3 tablespoons of lentils/mung beans or 1/3 cup of whole wheat berries into a sanitized 1-quart wide-mouth Mason jar (seeds triple to quadruple in volume). Secure a stainless sprouting mesh lid or double-layer cheesecloth with a Mason ring, fill with cool disinfected water, and soak overnight (8–12 hours) away from direct sunlight.",
+            "Step 3 — Drain Thoroughly & Prop at 45° Angle: Pour off all soaking water, rinse with fresh cool water, swirl gently, and drain completely. Prop the jar upside-down at a 45-degree angle inside a shallow bowl so every drop of standing water drains out while air circulates freely—stagnant water is the #1 cause of slimy mold.",
+            "Step 4 — Rinse 2–3 Times Daily Until Harvest: Rinse and drain every 8 to 12 hours using clean potable water (if water is scarce, collect rinse water for cooking broth or garden watering). Within 2 to 3 days wheat berries develop sweet 1/4-inch white tails packed with bioavailable Vitamin C and B vitamins; within 3 to 5 days lentils and mung beans yield crisp 1-inch sprouts ready to eat.",
+            "Step 5 — Mandatory Pathogen Safeguard: Warm, moist sprouting jars can rapidly amplify Salmonella or E. coli if seeds were field-contaminated. Inspect by nose and sight before every meal—discard immediately if slimy, fuzzy, or sour-smelling. For young children, pregnant mothers, elderly family members, or anyone ill during a crisis, NEVER serve sprouts raw: steam or stir-fry sprouts in a hot skillet for 2 to 3 minutes, which eliminates bacterial pathogens while preserving substantial Vitamin C."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "When store-bought yeast packets expire or run out, a living wild sourdough starter keeps your household baking leavened bread indefinitely from nothing more than flour and water. Capture ambient wild yeasts and lactic acid bacteria by whisking 50 grams of whole wheat flour (whose bran carries abundant wild microbes) with 50 grams of non-chlorinated water in a clean glass jar, covering loosely with a cloth at 70°F–75°F. Every 24 hours for 5 to 7 days, discard half (use discard for skillet flatbreads once bubbling starts on day 3) and feed another 50 g flour + 50 g water until the culture reliably doubles in volume within 4 to 6 hours and smells pleasantly fruity-tangy. Beyond replacing commercial yeast, 8-to-18-hour sourdough fermentation degrades phytic acid in whole-grain wheat—unlocking trapped iron, zinc, and calcium—and lowers loaf pH so baked bread resists mold twice as long without refrigeration. To back up your starter against disaster, smear active bubbly starter paper-thin across parchment paper, let it air-dry completely into brittle flakes, crush, and seal inside a dry glass jar; it revives cleanly in 48 hours with warm water and flour months or years later."
+        },
+        {
+          "type": "prose",
+          "text": "Cooking grains off-grid requires moving away from open bonfires toward three high-efficiency tools: a rocket stove, a cast-iron Dutch oven, and a retained-heat haybox cooker. A brick or steel rocket stove uses an insulated vertical chimney above an L-shaped fuel shelf to draft intense oxygen through thumb-sized fallen twigs, boiling a pot of water on 60% to 75% less wood than an open fire with almost no visible smoke. A flanged cast-iron camp Dutch oven bakes bread, biscuits, and casseroles using hardwood embers or charcoal briquettes with a simple field math rule for 350°F baking: take the oven diameter in inches, place (diameter + 3) coals evenly around the rim of the flanged lid, and place (diameter − 3) coals in a ring underneath (for a standard 12-inch Dutch oven, 15 coals on top and 9 underneath = ~350°F; rotate lid 90° every 15 minutes to prevent hot spots). For simmering presoaked beans, cracked wheat porridge, or hominy, the retained-heat haybox saves up to 80% of your daily cooking fuel: soak dry beans or wheat berries overnight (add 1/8 tsp baking soda to soak water for old beans to soften skins, then drain), bring the pot to a full rolling boil for 10 to 15 minutes with a tight-fitting lid, then immediately transfer the scorching pot into an insulated picnic cooler or cardboard box lined on ALL six sides with 4 inches of tightly packed wool blankets, towels, or dry straw. Leave sealed undisturbed for 3 to 5 hours; the food finishes cooking gently to tender perfection inside its own trapped thermal mass without burning a single extra stick of wood."
+        },
+        {
+          "type": "steps",
+          "title": "Wood-Ash Nixtamalization: Turning Dry Dent Corn into Hominy & Masa (Pellagra Prevention)",
+          "items": [
+            "Step 1 — Gather & Sift Clean Hardwood Ash ONLY: Collect cold, powdery grey-white ash strictly from untreated native hardwoods abundant on Crowley's Ridge (oak, hickory, maple, ash, beech). NEVER use ash from pine/softwoods, painted wood, pressure-treated lumber (arsenic/copper toxins), trash, or commercial charcoal briquettes (petroleum binders/accelerants). Sift the ash through a fine mesh kitchen strainer to remove all charcoal chunks and grit.",
+            "Step 2 — Use Strictly Non-Reactive Cookware: Combine dry field/dent corn, water, and sifted ash inside a stainless-steel or enameled cast-iron stockpot ONLY. NEVER use bare aluminum pots, which corrode rapidly in alkaline lye water and leach metallic aluminum into your food.",
+            "Step 3 — Mix Alkaline Ratios (pH ~11.3): Use 1 part dry dent corn (e.g., 4 cups) to 3 parts clean water (12 cups) to roughly 1 part sifted hardwood ash (3 to 4 cups, since wood ash potassium/sodium carbonates are milder than pure culinary lime/cal). Stir well—the solution should feel distinctly slippery and soapy between your fingertips. (Alternative if storing commercial pickling lime / calcium hydroxide: use 1 tablespoon food-grade cal per 2 lbs dry corn in 3 quarts water.)",
+            "Step 4 — Simmer 45–60 Minutes Until Hulls Slip: Bring to a boil, then reduce to a gentle simmer for 45 to 60 minutes, stirring occasionally and adding boiling water if needed to keep kernels submerged by 1 inch. Test a kernel every 10 minutes after minute 35: the process is ready when the tough translucent outer skin (pericarp) rubs off effortlessly between thumb and forefinger while the center of the kernel remains slightly firm.",
+            "Step 5 — Insulate & Steep Overnight (8–12 Hours): Remove the pot from heat, clamp on the lid, wrap in an old towel or place inside your haybox, and steep undisturbed for 8 to 12 hours. During this long alkaline rest, ester bonds hydrolyze to liberate bioavailable Vitamin B3 (niacin), balance tryptophan and lysine amino acids, and degrade grain mycotoxins.",
+            "Step 6 — Drain Nejayote, Scrub Hulls & Rinse Clear: Drain off the dark yellow-brown alkaline steeping liquid (nejayote—discard away from delicate garden seedlings). Transfer kernels into a large basin of cold clean water and rub vigorously between your palms for 3 to 5 minutes so the loosened skins and dark root tips float free. Pour off floating hulls and repeat cold rinses 3 to 5 times until the water runs clear and the slippery ash taste disappears.",
+            "Step 7 — Use as Hominy or Wet-Grind into Masa: Simmer rinsed kernels in fresh salted water (1–2 hours, or haybox 4 hours) for hearty hominy stews, OR grind the damp kernels immediately through a hand-cranked cast-iron corn mill tightened finely to produce fresh, cohesive masa dough for skillet tortillas and tamales."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Off-Grid Micronutrient Deficiency Prevention Reference",
+          "headers": [
+            "Deficiency Disease",
+            "Missing Nutrient",
+            "Early Clinical Red Flags",
+            "Off-Grid Pantry & Ridge Countermeasures",
+            "Practical Daily Dose"
+          ],
+          "rows": [
+            [
+              "Scurvy",
+              "Vitamin C (Ascorbic Acid)",
+              "Fatigue, bleeding/swollen gums, easy bruising, corkscrew body hairs, slow-healing cuts (4–12 wks)",
+              "Jar-sprouted wheat/lentils/mung beans, fermented sauerkraut, eastern white/loblolly pine needle tea (steep chopped needles in hot, NOT boiling, water; avoid if pregnant), rose hips, chickweed, dandelion greens",
+              "1/2 cup fresh/lightly steamed sprouts OR 1/2 cup raw sauerkraut OR 1 cup pine-needle tea daily (adult min ~75–90 mg)"
+            ],
+            [
+              "Pellagra",
+              "Vitamin B3 (Niacin) & Tryptophan",
+              "Symmetrical dark rough rash on sun-exposed skin, chronic watery diarrhea, sore red tongue, confusion",
+              "Wood-ash or pickling-lime nixtamalized hominy/masa, dried beans, peanuts, wild hickory/black walnut mast, fish/game meat",
+              "Never base >50% of calories on untreated cornmeal; nixtamalize ALL stored dent corn and pair with legumes"
+            ],
+            [
+              "Beriberi",
+              "Vitamin B1 (Thiamine)",
+              "Foot/leg tingling or numbness, severe leg weakness, rapid heart rate, ankle edema",
+              "Whole hard wheat berries (freshly cracked/milled—not just polished white rice), dry pinto/black beans, rolled oats, wild nuts",
+              "Rotate whole wheat, oats, and beans daily alongside white rice rather than eating white rice alone"
+            ],
+            [
+              "Rabbit Starvation & Fat-Soluble Deficit",
+              "Dietary Fats & Vitamins A, D, E, K",
+              "Severe relentless hunger despite full stomach, diarrhea, nausea, night blindness (Vit A), brittle mood",
+              "Rotated cooking oils/ghee/lard, cured sweet potatoes & winter squash (beta-carotene/Vit A), black walnuts/hickories/pecans, canned oily fish",
+              "Target minimum 20%–30% of daily calories from fats (~45–65 g/adult/day) plus orange roots 3–4x/week"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crowleys-ridge-wild-edibles",
+      "heading": "Crowley's Ridge Seasonal Wild Edibles Field Guide",
+      "lead": "Crowley's Ridge's wind-blown loess slopes and cool beech-maple ravines hold high-calorie hardwood mast, native fruits, and winter greens absent from the surrounding Delta—provided every species is positively identified and properly processed.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Rising 150 to 250 feet above the flat Mississippi Alluvial Plain right through the heart of Craighead County, Crowley's Ridge is an ecological island. Its deep, well-drained loess soils harbor upland oak-hickory ridges and shaded moist hollows reminiscent of the Appalachian foothills—creating one of the richest wild food corridors in the Mid-South. Wild foraging will NOT replace a deep household pantry (gathering calories from the woods burns energy fast), but it provides irreplaceable fats, proteins, Vitamin C, and dietary variety that stretch stored grains by months. Prioritize calorie-dense autumn tree mast (acorns, hickory nuts, pecans, black walnuts) and high-yield native fruits (persimmons, pawpaws, muscadines, blackberries) over low-calorie salad weeds, and always secure landowner permission or verify legal foraging regulations on public properties."
+        },
+        {
+          "type": "prose",
+          "text": "Acorns (Quercus spp.) represent the single largest untapped carbohydrate and fat reserve on Crowley's Ridge—a single mature oak drops 50 to 100+ pounds of nuts in a mast year—yet raw acorns are packed with bitter, astringent tannins that cause violent stomach upset and kidney strain if eaten unprocessed. Learn the two oak families immediately: White Oak group trees (White Oak Q. alba, Post Oak, Bur Oak) have leaves with SMOOTH ROUNDED lobes and lower tannin loads; Red Oak group trees (Northern Red Oak, Southern Red Oak, Pin Oak, Black Oak) have leaves with SHARP BRISTLE-TIPPED lobes, much higher bitter tannins, and substantially higher calorie-rich fat content (up to 18%–25% fat). Gather freshly fallen nuts early in October, drop them into a bucket of water to float-test (discard every floating nut—hollow or weevil-bored—keeping only heavy sinkers), dry thoroughly in shells until kernels rattle, crack and peel away both outer shell and papery inner skin, and leach every trace of bitterness before eating."
+        },
+        {
+          "type": "steps",
+          "title": "Acorn Tannin Leaching: Cold-Water Flour Method vs. Hot-Water Grits Method",
+          "items": [
+            "Cold-Water Leaching (Best for Baking Flour & Flatbreads): Grind or coarsely chop clean, peeled raw acorn nutmeats into coarse meal (the finer the grind, the faster tannins escape). Place meal in a large glass jar or food-grade bucket with 4 parts cold clean water to 1 part acorn meal, stir well, let settle, and pour off the tea-brown tannin water 1 to 2 times daily (or hang meal inside a clean pillowcase in a fast-moving, clean upland Ridge creek). Cold leaching takes 4 to 7 days for Red Oak (2–4 days for White Oak) until the rinse water runs clear and a pinched taste feels completely sweet/nutty with zero tongue-puckering astringency. Cold leaching preserves raw starch binding power so the dried meal holds together in tortillas, pancakes, and biscuits.",
+            "Hot-Water Leaching (Fastest Emergency Method — Coarse Grits & Mush): Bring TWO pots of water to a rolling boil simultaneously. Drop shelled, halved acorns into Pot 1 and boil 15 minutes until the water turns dark coffee-brown. Strain acorns immediately and transfer straight into ALREADY-BOILING Pot 2 (never plunge hot boiled acorns into cold water, which chemically 'sets' tannins inside the nutmeat permanently!). Repeat 4 to 6 changes of boiling water until the water stays pale and the nuts taste mild and sweet. Hot leaching takes 2 to 3 hours; because heat gelatinizes the starch, use hot-leached acorns as roasted snacks, stew thickeners, or coarse grits rather than fine baking flour.",
+            "Drying & Storing Leached Acorn Meal: Squeeze excess water through clean cheesecloth and dry leached meal immediately in thin layers at 120°F–140°F (dehydrator, low oven, or wood-stove rack) until bone-dry (<10% moisture) so it does not mold. Because acorn meal is oil-rich, store cold in airtight jars and consume within weeks to months (or dry whole unshelled cured acorns for 1–2 years and leach only what you need each week)."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "High-fat tree nuts anchor autumn gathering across Crowley's Ridge. Black Walnuts (Juglans nigra, late Sep–Oct) thrive along moist lower Ridge slopes and creek terraces; wear heavy rubber or nitrile gloves when handling the bright green tennis-ball husks because juglone dye permanently stains skin dark brown for weeks and acts as a potent herbicide that kills garden tomatoes and potatoes if composted nearby. Hull nuts immediately upon dropping before rotting husks stain and bitter the kernel (drive over them gently on gravel or run through a wooden huller), scrub corrugated shells clean with water, and cure in a single layer on wire hardware cloth in a breezy shaded shed for 2 to 6 weeks until nutmeats snap crisply. Shagbark Hickory (Carya ovata, distinctive long peeling grey bark plates) and Mockernut Hickory drop 4-ribbed husked nuts in Sep–Oct alongside native Pecans (C. illinoinensis, Oct–Nov). When hand-picking stubborn hickory meat out of labyrinthine shells takes too long, use the traditional Cherokee kanuchi trick: crush clean, cured, unshelled hickory nuts coarsely with a heavy hammer on a clean stone, drop shells and nutmeats together into a pot of water, and simmer gently for 30 to 45 minutes—heavy shells sink completely to the bottom while rich, calorie-dense, creamy nut milk and golden oil rise to the top to be ladled off for soups, porridge, or hot drinks."
+        },
+        {
+          "type": "prose",
+          "text": "Native Ridge fruits provide quick sugars, Vitamin C, and canning/drying harvests from May through November. Wild Blackberries and Dewberries (Rubus spp., May–Jul) blanket sunny Ridge edges and clearings; their segmented aggregate drupelet clusters have zero deadly North American look-alikes. American Elderberry (Sambucus canadensis, Jul–Sep) produces wide flat-topped clusters of tiny deep purple-black berries along moist woodland edges and swales—STRICT RULE: harvest and cook ONLY fully ripe dark purple-black berries after stripping every trace of green stem; raw berries, unripe green berries, leaves, stems, and bark contain cyanogenic glycosides that cause severe nausea and vomiting, so simmer de-stemmed ripe berries at least 20 to 30 minutes into immune-supporting syrup, jelly, or fruit leather. Pawpaw (Asimina triloba, Aug–Sep), North America's largest native fruit, grows in clonal shaded patches along cool, moist Crowley's Ridge ravines with drooping 8-to-12-inch tropical leaves and green-yellow custard fruit tasting like banana and mango—eat ONLY the soft ripe inner pulp and strictly discard the skins and large dark bean-like seeds (which contain neurotoxic/emetic acetogenins). Muscadine Grapes (Vitis rotundifolia, Aug–Oct) climb Ridge woodlines with thick-skinned dark purple or bronze grapes; verify unbranched tendrils, toothed leaves, and MULTIPLE pear-shaped seeds inside every grape to rule out deadly Canada Moonseed. American Persimmon (Diospyros virginiana, Sep–Nov) lines sunny pastures and Ridge slopes—NEVER eat firm or even slightly unripe persimmons: their soluble tannins not only clamp the mouth painfully shut but can coagulate in stomach acid into solid phytobezoars requiring emergency surgery; gather ONLY soft, wrinkled, deeply orange-amber fallen ('frost-kissed') fruit off the ground or shake gently onto a tarp."
+        },
+        {
+          "type": "table",
+          "title": "Crowley's Ridge Master Seasonal Wild Edibles Field Guide",
+          "headers": [
+            "Species (Common / Latin)",
+            "Ridge Habitat & Harvest Window",
+            "Positive ID Markers",
+            "Primary Look-Alike Danger",
+            "Mandatory Prep & Safety Rule"
+          ],
+          "rows": [
+            [
+              "White & Red Oak Acorns (Quercus spp.)",
+              "Upland Ridge hardwood forests; Sep–Nov",
+              "Capped nuts; White Oak = rounded leaf lobes; Red Oak = bristle-tipped lobes",
+              "Buckeye (Aesculus spp.) — smooth glossy chestnut-like nut with pale eye, NO scaly cap, DEADLY TOXIC",
+              "Float-test discard weevils; shell & cold- or hot-water leach until zero bitterness remains"
+            ],
+            [
+              "Black Walnut (Juglans nigra)",
+              "Moist lower Ridge slopes & creek terraces; Late Sep–Oct",
+              "Compound pinnate leaves (15–23 leaflets); dark furrowed bark; round green citrus-scented hull",
+              "None (distinctive scent & corrugated inner shell)",
+              "Wear heavy rubber gloves (juglone stain); hull promptly, wash, cure 2–6 wks dry before cracking"
+            ],
+            [
+              "Shagbark/Mockernut Hickory & Pecan (Carya spp.)",
+              "Upland hardwoods (hickory) & bottom edges (pecan); Sep–Nov",
+              "Compound leaves (5–9 leaflets); 4-seam splitting husk; Shagbark has long shaggy peeling bark strips",
+              "Bitternut Hickory (edible but intensely bitter—bright sulfur-yellow winter buds)",
+              "Cure 2–3 wks in shells; boil crushed clean hickory nuts for high-calorie kanuchi nut milk"
+            ],
+            [
+              "American Persimmon (Diospyros virginiana)",
+              "Sunny field edges, fencerows, dry Ridge slopes; Sep–Nov",
+              "Dark blocky 'alligator-hide' bark; oval smooth-edged alternate leaves; round orange berry with 4-lobed woody calyx",
+              "None close in fruit",
+              "Eat ONLY completely soft, wrinkled, translucent fallen fruit (unripe = severe tannins / stomach bezoars)"
+            ],
+            [
+              "Pawpaw (Asimina triloba)",
+              "Shaded moist Ridge ravines & creek bottoms; Aug–Sep",
+              "Clonal understory trees; huge drooping teardrop leaves (8–12 in); kidney-shaped yellowish-green fruit smelling tropical",
+              "None once fruiting",
+              "Eat ONLY ripe yellow custard pulp; discard ALL skins and large flat brown seeds (emetic/toxic compounds)"
+            ],
+            [
+              "Muscadine Grape (Vitis rotundifolia)",
+              "Wooded Ridge slopes, edges & thickets; Aug–Oct",
+              "Unbranched curling tendrils; rounded toothed leaves; tight small clusters of thick-skinned dark/bronze grapes",
+              "Canada Moonseed (Menispermum canadense) — DEADLY TOXIC",
+              "Verify tendrils + toothed leaves + MULTIPLE teardrop seeds inside mashed grape (never single crescent seed!)"
+            ],
+            [
+              "American Elderberry (Sambucus canadensis)",
+              "Moist edges, upland swales, creek banks; Jul–Sep",
+              "Opposite pinnate leaves (5–11 toothed leaflets); pithy grey-brown twigs; flat-topped umbels of tiny dark purple-black berries",
+              "Water Hemlock (flowers similar—herbaceous vs woody shrub!) & Pokeberry (drooping spikes, larger berries)",
+              "Cooked fully ripe purple-black berries ONLY; strip ALL stems/leaves/unripe berries; simmer ≥20–30 min"
+            ],
+            [
+              "Wild Blackberries & Dewberries (Rubus spp.)",
+              "Sunny clearings, Ridge edges, trails; May–Jul",
+              "Thorny arching canes; compound 3–5 toothed leaflets; glossy black aggregate drupelet berries",
+              "None lethal in North America (ensure true compound bumpy cluster)",
+              "Eat raw, dehydrate into leather, or water-bath can jam; stay away from sprayed roadsides"
+            ],
+            [
+              "Dandelion (Taraxacum officinale)",
+              "Clean yards, pastures, clearings; Mar–Nov (best spring)",
+              "Hairless deeply toothed basal rosette ('lion's teeth'); SINGLE hollow leafless stem with milky white sap; bright yellow bloom",
+              "Cat's ear / Wild lettuce (bristly/branching stems—mostly bitter/edible, verify single hollow smooth flower stalk)",
+              "Young spring leaves raw or blanched to cut bitterness; dig, scrub & roast roots for caffeine-free coffee"
+            ],
+            [
+              "Wild Onion & Wild Garlic (Allium canadense / A. vineale)",
+              "Clean meadows, yards, open woods; Feb–May",
+              "Grass-like hollow or flat green leaves rising from small white papery bulb; unmistakable onion/garlic smell",
+              "Star-of-Bethlehem & Death Camas — DEADLY TOXIC",
+              "MANDATORY SMELL TEST: crush EVERY stem & bulb—if it does NOT smell strongly of onion/garlic, discard instantly"
+            ],
+            [
+              "Common Chickweed (Stellaria media)",
+              "Cool damp shade, garden borders, woods; Nov–Apr",
+              "Low sprawling tender mat; opposite oval pointed leaves; SINGLE line of fine white hairs alternating sides along stem; tiny white star flowers (5 cleft petals look like 10)",
+              "Scarlet Pimpernel (square hairless stem, orange/blue flowers) & Spotted Spurge (milky white sap—chickweed has CLEAR sap)",
+              "Verify clear sap + single line of stem hairs; eat raw or lightly wilted for crisp winter Vitamin C"
+            ],
+            [
+              "Broadleaf Plantain (Plantago major)",
+              "Compacted trails, clean yards, field margins; Apr–Oct",
+              "Basal rosette of wide ribbed oval leaves; 5–7 prominent parallel stringy veins running stem-to-tip; tall rat-tail seed spikes",
+              "Young Foxglove (fuzzy/woolly leaves, netted veins—plantain is smooth with parallel celery-like strings)",
+              "Harvest tender young inner leaves; blanch/sauté or pull out tough strings; chew/crush fresh leaf as sting poultice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lethal-lookalikes-ag-spray-safety",
+      "heading": "Lethal Northeast Arkansas Plant Look-Alikes & Ag-Spray Safety",
+      "lead": "Never gamble your family's life on an uncertain wild plant or mushroom, never harvest ANY white-umbel carrot-family plant, and treat every Delta drainage ditch and sprayed crop margin as chemically contaminated.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "The wet ditches, bayou margins, and humid woodlands surrounding Jonesboro and Craighead County grow two of the deadliest plants in North America: Spotted Water Hemlock (Cicuta maculata) and Poison Hemlock (Conium maculata). Both belong to the Carrot/Parsley family (Apiaceae) and bear lacy compound leaves and flat-topped white umbrella-shaped flower clusters that look dangerously similar to edible wild carrot (Queen Anne's lace), wild parsnip, or even elderberry flowers from a distance. Spotted Water Hemlock—the single most violently toxic native plant on the continent—grows 3 to 6+ feet tall in wet roadside ditches, sloughs, and creek banks. It packs concentrated cicutoxin inside its hollow purple-streaked stems and horizontally chambered tuberous root base (which smells deceptively like sweet parsnip); its diagnostic botanical signature is leaf veins terminating in the NOTCHES between leaf teeth rather than at the tips. Even a single bite can trigger catastrophic grand mal seizures, respiratory collapse, and death inside 15 to 60 minutes. Poison Hemlock thrives on drier disturbed roadsides and fencerows, displaying completely hairless hollow green stems heavily blotched with purple spots ('Socrates' blood') and a foul mousy smell when crushed; its coniine alkaloid causes ascending muscular paralysis that suffocates the victim while fully conscious. Absolute Field Rule: unless you are a trained field botanist, NEVER harvest ANY wild Apiaceae (white-umbel / carrot-family) root or green during an emergency."
+        },
+        {
+          "type": "prose",
+          "text": "Three additional local toxic plants catch unprepared foragers every year across Arkansas. First, Canada Moonseed (Menispermum canadense) drapes wooded creek edges with clusters of dark blue-black berries resembling wild grapes or muscadines; unlike true grapes, Moonseed lacks tendrils (it twines its smooth stem tightly around branches), has smooth-edged lobed leaves without serrated teeth, and hides a single flat crescent-shaped ('moon') seed inside every berry containing lethal dauricine alkaloids—always squeeze and inspect seeds before eating any wild grape. Second, Star-of-Bethlehem (Ornithogalum umbellatum—abundant in Northeast Arkansas lawns and woodlines) and Death Camas (Toxicoscordion spp.) mimic wild onions and garlic with grass-like shoots and underground bulbs, yet carry cardiac glycosides or steroidal alkaloids that cause fatal arrhythmias and respiratory failure; Star-of-Bethlehem shows a crisp white midrib stripe down each dark green leaf, and neither plant smells of onion or garlic. Third, Pokeweed (Phytolacca americana) towers 6 to 10 feet tall across virtually every Craighead County fencerow with neon magenta stems and drooping spikes of glossy ink-purple berries. Despite Southern folklore about 'poke sallet' made by triple-boiling tiny <6-inch spring shoots with full water discards, mature leaves, pink-tinged stems, seeds, and roots contain violent saponins and pokeweed mitogens causing hemorrhagic vomiting, bloody diarrhea, and dangerous drops in blood pressure. In a grid-down catastrophe without hospital IV fluid resuscitation, beginner mistakes with pokeweed can turn fatal—leave pokeweed strictly alone."
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "THE WILD MUSHROOM GOLDEN RULE: ZERO CALORIES, FATAL RISK",
+          "text": "NEVER eat any wild mushroom unless verified 100% positively in person by a credentialed mycologist or seasoned regional expert—and during a disaster without hospital access, enforce a household ban on ALL wild mushrooms. Mushrooms supply negligible survival nutrition (~15–20 kcal per cup, mostly water and chitin), while Crowley's Ridge hardwoods host lethal species including Destroying Angel (Amanita bisporigera), Deadly Galerina (Galerina marginata), and toxic Jack-o'-Lantern (Omphalotus illudens, often mistaken for chanterelles). Amatoxin poisoning causes a terrifying 6-to-24-hour delayed onset of violent vomiting followed by a deceptive 24-hour 'false recovery' window while irreversible liver and kidney necrosis progresses to fatal organ failure. Cooking, drying, or boiling does NOT destroy amatoxins. If accidental ingestion of ANY toxic plant or mushroom occurs, call 911 and Poison Control (1-800-222-1222) immediately; save a sample of the plant for emergency identification and never induce vomiting unless explicitly ordered by medical personnel."
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Lethal Look-Alike Rapid Abort Chart",
+          "headers": [
+            "Toxic Species",
+            "Edible Mimicked",
+            "Dead-Giveaway Danger Marker",
+            "Toxin & Clinical Effect",
+            "Absolute Household Rule"
+          ],
+          "rows": [
+            [
+              "Spotted Water Hemlock (Cicuta maculata)",
+              "Wild carrot / parsnip; elderberry blooms",
+              "Wet ditch/stream habitat; chambered tuber root; leaf veins end in NOTCHES between teeth; white umbels",
+              "Cicutoxin — violent grand mal seizures & death in 15–60 min",
+              "Ban ALL wild white-umbel / carrot-family foraging completely"
+            ],
+            [
+              "Poison Hemlock (Conium maculata)",
+              "Wild carrot / parsley / ferny greens",
+              "Smooth HAIRLESS hollow stem splotched with purple spots; foul mousy odor when crushed",
+              "Coniine — ascending respiratory muscle paralysis (conscious suffocation)",
+              "Never touch or cut with bare hands; zero harvest of wild umbels"
+            ],
+            [
+              "Canada Moonseed (Menispermum canadense)",
+              "Muscadine & wild grapes (Vitis spp.)",
+              "NO tendrils (twining vine); smooth-edged leaves; SINGLE flat crescent-shaped seed inside berry",
+              "Dauricine alkaloids — convulsions, paralysis, fatal toxicity",
+              "Mash & inspect seeds of EVERY wild grape cluster; require tendrils + multiple pear seeds"
+            ],
+            [
+              "Star-of-Bethlehem (Ornithogalum umbellatum) & Death Camas",
+              "Wild onion & wild garlic (Allium spp.)",
+              "NO onion/garlic smell when crushed; Star-of-Bethlehem has bright white center stripe on leaf",
+              "Cardiac glycosides / steroidal alkaloids — fatal arrhythmia & collapse",
+              "Enforce strict olfactory test on EVERY single bulb and blade harvested"
+            ],
+            [
+              "Pokeweed (Phytolacca americana)",
+              "Traditional spring greens / elderberry clusters",
+              "Bright magenta-purple stems; large drooping spikes of ink-black berries with crimson juice",
+              "Pokeweed mitogens & saponins — bloody diarrhea, violent vomiting, shock",
+              "Skip completely; dehydration risk during disaster outweighs minimal greens value"
+            ],
+            [
+              "Destroying Angel (Amanita bisporigera) & Deadly Galerina",
+              "Edible button/meadow mushrooms & honey mushrooms",
+              "Pure white gills, skirt ring, and buried basal cup (volva) on Amanita; rusty-brown spores on Galerina",
+              "Amatoxins — delayed-onset irreversible liver & kidney failure (heat-stable)",
+              "Absolute household ban on wild mushrooms unless 100% expert-verified"
+            ]
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Even a 100% positively identified edible blackberry bramble or wild persimmon tree becomes hazardous if harvested inside a Northeast Arkansas agricultural chemical zone. Craighead County straddles Crowley's Ridge and some of the most intensively farmed row-crop acreage in the United States—hundreds of thousands of acres of rice, soybeans, cotton, and corn treated repeatedly from March through September with burndown and in-crop herbicides (glyphosate, dicamba, 2,4-D, paraquat, propanil), fungicides, and insecticides. Synthetic auxin herbicides like dicamba and 2,4-D are notorious across the Arkansas Delta not only for physical spray-droplet drift during windy applications, but also for secondary vapor drift—volatilizing off warm soil hours or days later during temperature inversions and settling silently across downwind fencerows, field margins, and roadside drainage ditches. Furthermore, county road crews and utility contractors routinely spray highway shoulders, bridge embankments, and powerline right-of-ways with broadleaf herbicides. Crucially, washing wild berries in water or boiling wild greens does NOT neutralize absorbed systemic herbicides, agricultural runoff, or roadside heavy metals."
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Craighead County & Arkansas Delta Ag-Spray Buffer Protocol",
+          "text": "Follow strict spatial buffers whenever foraging in Northeast Arkansas: (1) NEVER harvest greens, berries, or aquatic plants from Delta roadside drainage ditches, irrigation canals, or row-crop field borders; (2) maintain at least 100 yards (and preferably 1/4 mile+ upwind) from active commercial soybean, cotton, or rice fields during spring/summer spray windows; (3) stay at least 50 to 100 feet away from paved highways, gravel farm-truck roads, creosote utility poles, and railroad tracks; and (4) focus foraging on interior upland Crowley's Ridge hardwood hollows, verified untreated private woodlots, and clean interior parcels well above Delta runoff channels."
+        }
+      ]
+    },
+    {
+      "id": "disaster-kitchen-triage-sanitation",
+      "heading": "Disaster Kitchen Logistics, Freezer Triage & Field Sanitation",
+      "lead": "When power fails after an earthquake or ice storm, preserve your refrigerator and freezer inventory in a strict 4-to-48-hour sequence before opening sealed buckets, rotate stored goods FIFO, and enforce 3-basin dish sanitation to stop diarrheal illness.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "A household with a full pantry can still suffer catastrophic food loss or debilitating gastrointestinal illness during the first 72 hours of a grid collapse if it mishandles cold-chain triage or kitchen hygiene. Under USDA Food Safety and Inspection Service (FSIS) benchmarks, an unopened refrigerator maintains safe temperatures (≤40°F) for only 4 hours after power loss; a half-full chest freezer holds safe freezing temperatures for 24 hours, and a tightly packed full chest freezer holds 48 hours if the lid remains strictly shut. Opening the freezer door repeatedly to 'check on the meat' cuts those windows in half. Treat perishable recovery as a disciplined mission: cook and eat refrigerator perishables first, move thawing chest-freezer meats immediately into pressure-canning jars or thin-sliced jerky strips BEFORE internal meat temperature crosses 40°F (keep an instant-read thermometer in the kitchen), and leave your sealed 25-year Mylar buckets completely untouched until fresh and frozen reserves have been fully consumed or stabilized."
+        },
+        {
+          "type": "steps",
+          "title": "72-Hour Post-Outage Freezer Triage & Off-Grid 3-Basin Sanitation",
+          "items": [
+            "Step 1 — Hours 0–4 (Refrigerator Raid & Thermal Lock): Keep freezer lids latched shut and drape thick wool blankets or sleeping bags over chest freezers (never block compressor vents if switching onto a generator later). Cook and consume milk, eggs, leftovers, and raw refrigerated meats within 4 hours unless outdoor winter temperatures are steadily below 38°F (in a Jonesboro ice storm, use a shaded, predator-proof locked cooler outside as a natural icebox—monitor with a thermometer so food stays between 33°F and 40°F).",
+            "Step 2 — Hours 12–36 (Emergency Canning & Jerking): If power restoration is days away and you have no generator fuel to spare, open the freezer ONCE, pull out dense cuts of beef, pork, poultry, or venison while ice crystals still remain inside the packages (≤40°F), and immediately pressure-can cubed meats (75 min pints / 90 min quarts at 10 wt / 11 dial PSI) on a propane camp stove outdoors or slice lean strips 1/4-inch thick, marinate in salt/soy/vinegar, and dehydrate at 160°F (heat meat to 160°F internal first per USDA jerky safety) to lock in months of shelf-stable protein.",
+            "Step 3 — Tiered FIFO Pantry Rotation: Organize household storage into three rotating rings so nothing ever expires unnoticed: Tier 1 (0–30 days) everyday kitchen shelves; Tier 2 (1–12 months) canned meats/veg, rotating cooking oils/ghee, pasta, sauces, and cured root crops; Tier 3 (1–30 years) sealed Mylar buckets of wheat, rice, oats, beans, corn, sugar, honey, and salt. Audit Tier 2 every spring and autumn—inspecting jar seals, sniffing open oil bottles for paint-like rancidity, and checking bucket bases for rodent gnaw marks.",
+            "Step 4 — Mandatory 3-Basin Off-Grid Dishwashing: Diarrheal outbreaks incapacitate families faster than hunger during emergencies. Set up three dedicated dishpans: Basin 1 (hot potable water + dish soap for scrubbing all grease and food soil), Basin 2 (clean warm potable water for thorough soap rinse—soap residue neutralizes bleach!), and Basin 3 (cool potable sanitizing dip: 1 tablespoon of fresh unscented 5%–6% liquid chlorine bleach per 1 gallon of water; immerse clean rinsed dishes for at least 60 seconds). Air-dry completely on a clean rack—NEVER wipe sanitized dishes with a damp shared kitchen towel.",
+            "Step 5 — Rodent-Proof Waste & Greywater Disposal: Never dump food scraps, cooking grease, or dishwater right outside your back porch, which draws Norway rats, mice, raccoons, and flies straight into your pantry. Strain solid food scraps out of greywater into a covered compost trench or buried waste pit at least 200 feet downwind and downhill from any well, rainwater cistern, or dwelling."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "The 2-Hour / 40°F Discard Rule for Thawed Perishables",
+          "text": "Any raw meat, poultry, fish, cooked grain/bean pot, dairy, or cut melon that sits above 40°F for more than 2 hours (or 1 hour when ambient summer heat exceeds 90°F) must be discarded—re-boiling spoiled food does NOT destroy heat-stable Staphylococcus aureus or Bacillus cereus enterotoxins. During an extended crisis when hospital rehydration is unavailable, severe food poisoning is a life-threatening emergency."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "USDA Complete Guide to Home Canning (2015 rev.) & National Center for Home Food Preservation (NCHFP), University of Georgia — https://nchfp.uga.edu/",
+    "Utah State University (USU) Extension — Food Storage & Mylar/Oxygen Absorber Packaging Guidelines — https://extension.usu.edu/",
+    "University of Arkansas System Division of Agriculture Cooperative Extension Service — Sweet Potato Curing, Home Vegetable Gardening (MP422), Nut Trees & Craighead County Extension — https://www.uaex.uada.edu/",
+    "Arkansas Department of Agriculture (State Plant Board) — Pesticide & Dicamba Application Regulations and Buffer Zones — https://www.agriculture.arkansas.gov/",
+    "USDA Food Safety and Inspection Service (FSIS) — Keep Food Safe During an Emergency & Safe Dehydration/Jerky Guidelines — https://www.fsis.usda.gov/",
+    "Centers for Disease Control and Prevention (CDC) — Home Canning and Botulism Prevention & Emergency Sanitation — https://www.cdc.gov/botulism/",
+    "America's Poison Centers — Emergency Toxicology Hotline (1-800-222-1222) — https://poisoncenters.org/"
+  ]
+}

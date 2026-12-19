@@ -1,0 +1,346 @@
+{
+  "id": "hunting-fishing-meat",
+  "number": "04",
+  "title": "Ethical Hunting, Fishing & Field-to-Pantry Meat Processing",
+  "subtitle": "Crowley's Ridge & Delta Wildlife, Passive Waters, Clean Field Butchery, Off-Grid Curing, and Pressure Canning",
+  "summary": "Equips a Northeast Arkansas household to lawfully harvest wild protein across Crowley's Ridge and the Cache and St. Francis River basins, run high-yield passive fishing gear, dress and cool carcasses safely in warm Delta autumns, inspect for CWD, tularemia, and swine brucellosis, and preserve every edible ounce without electricity through dry-curing, smoking, jerky-making, USDA pressure canning, and fat rendering.",
+  "scripture": [
+    {
+      "ref": "Genesis 9:3",
+      "text": "Every moving thing that liveth shall be meat for you; even as the green herb have I given you all things.",
+      "application": "God has graciously provided wild game and fish as lawful sustenance for the household, calling stewards to take life cleanly, gratefully, and without waste."
+    },
+    {
+      "ref": "Proverbs 12:27",
+      "text": "The slothful [man] roasteth not that which he took in hunting: but the substance of a diligent man [is] precious.",
+      "application": "Harvesting game is only half the labor; diligence demands immediate field cooling, sanitary butchery, and faithful preservation so hard-won meat is never lost to spoilage."
+    }
+  ],
+  "sections": [
+    {
+      "id": "ne-arkansas-game-species",
+      "heading": "Northeast Arkansas Game Species & Seasonal Habits",
+      "lead": "Craighead County sits directly on the ecological hinge between Crowley's Ridge hardwood timber and the flat Mississippi Alluvial Plain, giving a prepared household access to upland mast-fed game and bottomland wetland protein within a 25-mile radius.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Understanding local topography eliminates wasted miles and burned calories. Crowley's Ridge rises 100 to 250 feet above the surrounding Delta flatlands, carrying upland white oak, red oak, beech, and shagbark hickory ridges separated by narrow loess gullies. To the west lies the Cache River and Bayou DeView drainage; to the east lies the St. Francis River and the St. Francis Sunken Lands Wildlife Management Area (formed when the 1811–1812 New Madrid earthquakes dropped basin land 6 to 8 feet). Wildlife moves predictably along these elevation and water boundaries: deer bed on high windward ridge benches and brushy ditch-bank islands during daylight, then funnel down into agricultural edges, soybeans, winter wheat, and oak flats at dusk. During high water in late fall and winter, bottomland game is pushed onto dry levee crowns and ridge toes, concentrating movement along narrow travel corridors."
+        },
+        {
+          "type": "prose",
+          "text": "Every harvest in normal times and during regional emergencies must respect Arkansas Game and Fish Commission (AGFC) seasons, bag limits, WMA permit rules, and hunter-safety fundamentals—specifically positive target identification, knowing what lies beyond the target in flat Delta terrain, and taking only high-percentage lethal shots. Small game (gray and fox squirrels, cottontail and swamp rabbits) delivers far more reliable daily calories per hour of effort than trophy deer hunting, requires lighter ammunition (.22 LR or 20-gauge #6 shot), and can be processed completely by one person in under 15 minutes. Feral hogs represent an invasive, destructive, high-calorie protein source that may be hunted or trapped year-round with no bag limit on private Arkansas land with landowner permission (and on WMAs only during open big-game seasons per specific WMA regulations), though strict biosecurity is non-negotiable due to swine brucellosis."
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Primary Game Species: Habitat, Seasonal Patterns & Harvest Specs",
+          "headers": ["Species", "Prime Local Habitat (Craighead & Adjoining Counties)", "Key Seasonal Movement & Food Sources", "Caliber / Shot & Ethical Shot Zone", "Typical Boneless Yield"],
+          "rows": [
+            ["White-tailed Deer", "Crowley's Ridge oak hollows; Cache & St. Francis bottomland timber edges; brushy drainage ditches", "Oct–Nov: white oak acorns, persimmons, rut travel funnels (Nov peak). Dec–Jan: agricultural winter browse, honeysuckle, south-facing cedar/brier bedding", ".243 Win to .30-06, .350 Legend, 12/20-ga slug, or 40+ lb bow; double-lung/heart broadside within 150 yds (30 yds bow)", "35–55 lbs boneless meat (40–45% of dressed weight)"],
+            ["Gray & Fox Squirrels", "Gray: dense ridge hollows & bottomland oaks/hickories. Fox: open ridge timber, woodlot edges, pecan bottoms", "Aug–Oct: cutting hickory nuts & early acorns at dawn/dusk. Nov–Feb: digging buried mast on sunny mid-morning slopes", ".22 LR solid (headshot) or 20/12-ga #6 shot; limit shots to 30–35 yds cleanly", "0.5–0.9 lb dressed carcass per squirrel"],
+            ["Cottontail & Swamp Rabbits", "Cottontail: fence rows, brier thickets, overgrown pastures. Swamp (cane-cutter): St. Francis & Cache sloughs, cypress knees, thick cane", "Dawn, dusk, and overcast afternoons; hold tight in brush piles during cold snaps and sleet", ".22 LR (still shots) or 20/12-ga #6/#7.5 shot on flushed targets", "1.2–2.5 lbs dressed carcass (swamp rabbits run larger)"],
+            ["Eastern Wild Turkey", "Crowley's Ridge hardwood benches bordering hayfields, creek bottoms, and timber openings", "Spring (Apr–May): gobblers roost over creek bottoms, pitch into open fields/pastures at daybreak to strut and feed on clover/insects", "12/20-ga #4–#6 turkey load or TSS #7/#9, full/extra-full choke; head/neck at 40 yds max", "8–12 lbs dressed meat (breast & dark thighs)"],
+            ["Mississippi Flyway Waterfowl (Mallard, Wood Duck, Teal, Geese)", "St. Francis Sunken Lands WMA, Bayou DeView, Cache River flooded greentree timber, flooded rice/soybean fields", "Nov–Jan: cold fronts push mallards & snow/specklebelly geese south; wood ducks hug timbered sloughs at legal shooting light", "12/20-ga non-toxic steel/bismuth (#2–#4 ducks, BB geese) — lead shot is strictly illegal for waterfowl", "1.0–1.8 lbs dressed per mallard; 3–5 lbs per goose"],
+            ["Feral Hogs (Invasive)", "Dense river bottom thickets along Cache, St. Francis, and L'Anguille drainages; muddy wallows near crop fields", "Nocturnal in warm months, shifting to dawn/dusk in winter; follow fresh rooting sign, mud rubs on pine/cypress trunks, and acorns", ".243 Win/.308/.30-30/12-ga slug; aim low-forward behind ear or through front shoulder (heart sits lower/further forward than deer)", "40–90 lbs usable meat (choose 60–120 lb shoats for best table quality)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "AGFC Laws, Public Lands & Ethics Reminder",
+          "text": "Verify current AGFC Hunting Guidebook dates, deer zone limits, WMA permit rules (St. Francis Sunken Lands, Frierson WMA, Shirey Bay Rainey Brake, Cache River NWR), and mandatory game checking before going afield. Under Arkansas law, transporting live feral hogs is strictly illegal without state/USDA permits; trapped hogs on private land must be euthanized on site rather than relocated. Never take sound shots, sky-bust waterfowl beyond 40 yards, or shoot over roads or levees without a solid earthen backstop."
+        }
+      ]
+    },
+    {
+      "id": "freshwater-fishing-passive-gear",
+      "heading": "Freshwater Fishing & High-Yield Passive Gear in NE Arkansas",
+      "lead": "When household labor must be split between water, firewood, gardening, and security, passive fishing gear—bank poles, limb lines, jug lines, and trotlines—harvests protein continuously overnight while you sleep.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Northeast Arkansas holds exceptionally productive warm-water fisheries across four water types: Crowley's Ridge impoundments (Lake Frierson, Lake Poinsett, Craighead Forest Park), slow cypress-lined rivers (St. Francis and Cache), agricultural drainage bayous and oxbows, and private farm ponds. Catfish (channel, blue, and flathead) anchor sustainable calorie production because they feed aggressively by scent after dark, reach high weights, and thrive in turbid Delta water where sight-feeding fish slow down. Bluegill, redear sunfish (shellcrackers), and black/white crappie offer dense, easily cleaned panfish harvests around flooded cypress knees, brush piles, and shallow spring spawning beds (water temperatures 62°F–72°F in April and May). Largemouth bass patrol weed edges, timber laydowns, and farm pond drop-offs."
+        },
+        {
+          "type": "prose",
+          "text": "Zero-cost natural baits collected locally consistently outperform commercial tackle. Turn damp rotting logs and creek-bank leaf litter for nightcrawlers and red wigglers; sweep grassy field edges in summer with a fine net for crickets and grasshoppers; flip flat rocks or run a baited wire minnow trap (bread crusts or dry dog food inside) in feeder creeks for crawfish, golden shiners, and shad. For trophy flathead catfish, nothing beats live bluegill or green sunfish (3 to 5 inches, legally caught by hook and line) hooked lightly through the upper back just behind the dorsal fin so the bait stays active all night. Cut fresh shad, skipjack, or chicken liver wrapped in nylon mesh works best for channel and blue catfish."
+        },
+        {
+          "type": "steps",
+          "title": "Rigging & Running High-Yield Passive Gear (Lawful AGFC Setup)",
+          "items": [
+            "1. Waterproof Identification Tag (Mandatory): Before deploying any trotline, limb line, bank pole, or jug line in Arkansas, attach a permanent waterproof tag (stamped aluminum can strip or permanent-marked plastic tag) listing at least one AGFC-required identifier: owner's full name and address, driver's license number, current vehicle license plate number, or AGFC Customer ID number.",
+            "2. Bank Poles & Limb Lines: Cut green willow, river cane, or bamboo poles 7 to 9 feet long (on AGFC-owned lakes, mounting stakes MUST be wood or cane and removed when done). Tie 5 to 6 feet of #18–#36 braided tarred nylon staging line to a flexible green overhanging tree limb or staked bank pole so the spring absorbs hard strikes. Add a 1/2-oz egg sinker 12 inches above a 3/0 to 5/0 circle hook (circle hooks self-set in the corner of the jaw without gut-hooking). Maximum 2 hooks per limb line, spaced at least 24 inches apart. Position the bait 12 to 24 inches below the surface in 3 to 6 feet of slow eddy water near submerged timber.",
+            "3. Jug Lines (Free-Floating Noodles/Bottles): Use bright 18-inch pool noodles over 1/2-inch PVC pipe or sealed 2-liter jugs with reflective tape for night visibility. Wrap 8 to 15 feet of #18 braided nylon line around the body, pinch a 1-oz weight 12 inches above a 3/0–5/0 circle hook, and set hook depth 2 feet off the bottom. AGFC limits anglers to a maximum of 25 jugs per person; jugs must be attended continuously during daylight but may be left unattended from sunset to sunrise.",
+            "4. Trotlines: Stretch a #36–#48 braided nylon main line across a quiet slough, cove bend, or river eddy below boat-prop depth (at least 3 feet below the surface in navigable water, anchored with bricks or window weights at both ends and a 5-lb middle weight). Tie 18-inch droppers using #18 staging and heavy barrel swivels (swivels stop twisting catfish from breaking lines) spaced AT LEAST 24 inches apart statewide (36 inches is better to prevent tangles). Use 3/0–6/0 circle hooks; never exceed 100 hooks total between the Mississippi River main levees.",
+            "5. Checking & Maintenance: Run all passive lines at dawn and dusk—at minimum once every 24 hours as required by AGFC law—to prevent fish stress, turtle predation, and spoilage in warm summer water. Remove all gear completely from the water if left unbaited for 24 hours or more."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Target Fish: Water, Bait, Hook Size & Preservation Fit",
+          "headers": ["Fish Species", "Best NE Arkansas Waters & Cover", "Top Local Natural Baits", "Hook Size & Depth", "Best Preservation Method"],
+          "rows": [
+            ["Channel Catfish (1–8 lbs)", "Lake Frierson, Lake Poinsett, farm ponds, bayou bends, river ledges", "Nightcrawlers, cut shad, crawfish tails, dough bait, chicken liver", "2/0–4/0 circle hook; bottom to 2 ft off bottom", "Fillet & pressure can (pints, 100 min) or hot-smoke"],
+            ["Blue & Flathead Catfish (5–40+ lbs)", "St. Francis & Cache deep holes, logjams, outside river bends", "Blue: fresh cut shad/skipjack. Flathead: live 3–5 in. sunfish or bullheads", "5/0–8/0 circle hook; tight to root wads & channel drops", "Cube firm fillets for pressure canning; belly meat for frying"],
+            ["Black & White Crappie", "St. Francis Sunken Lands cypress trees, Lake Poinsett brush piles, 4–12 ft", "Live fathead/shiners (1.5–2 in.), small 1/16-oz jigs", "#2–#4 light wire Aberdeen hook; suspended under cork", "Fresh pan-fry or freeze; delicate flesh softens if canned"],
+            ["Bluegill & Redear Sunfish", "Farm ponds, shallow sandy gravel beds (Apr–Jun), weed edges", "Red wigglers, crickets, grasshoppers, grubs", "#6–#8 long-shank hook; 1–4 ft under small float", "Scale, gut, pan-fry whole, or pressure can small whole fish"],
+            ["Largemouth Bass", "Pond shorelines, lily pads, submerged timber in lakes & sloughs", "Live shiners, crawfish, frogs, plastic worms", "2/0–4/0 wide-gap or circle hook; edges & drop-offs", "Fillet fresh or pressure can firm chunks"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Water Safety & Arkansas Fish Consumption Advisories",
+          "text": "When running trotlines or jug lines by jon boat in cold winter water or flooded St. Francis timber, wear a PFD at all times and keep a sharp knife clipped to your chest to cut tangled staging line instantly—getting hooked to a heavy weighted trotline in current is fatal. Check current Arkansas Department of Health (ADH) fish consumption advisories for mercury in large predatory fish (largemouth bass and big flatheads) from specific Delta bayous and rivers; panfish and smaller channel catfish under 16 inches consistently carry the lowest bioaccumulation."
+        }
+      ]
+    },
+    {
+      "id": "field-dressing-cooling-quartering",
+      "heading": "Step-by-Step Field Dressing, Skinning, Cooling & Quartering",
+      "lead": "Meat quality is won or lost in the first 90 minutes after the shot: preventing gut contamination and dropping deep-muscle temperature below 40°F fast is the difference between sweet venison and spoiled, sour meat.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Three enemies ruin wild game in the field: heat, moisture/dirt, and digestive bacteria. Early Arkansas archery and muzzleloader seasons (late September through October) routinely hit afternoon highs of 75°F to 85°F with high humidity. Inside the 40°F to 140°F bacterial danger zone, spoilage microbes double roughly every 20 minutes, and a deer's thick insulating hide traps 101°F body heat around the heavy hindquarter hip joints, causing bone-souring within 4 to 6 hours if left unskinned. Carry a dedicated field kit at all times: a razor-sharp 3.5- to 4.5-inch drop-point knife (never a giant bowie blade), a small folding bone saw or heavy shears, 6 pairs of heavy-duty nitrile gloves (plus shoulder-length gutting gloves), 4 breathable cotton or cheesecloth game bags (never seal warm meat inside plastic trash bags), 10 feet of paracord, and clean paper towels."
+        },
+        {
+          "type": "steps",
+          "title": "Method A: Traditional Field Dressing (Deer & Hogs)",
+          "items": [
+            "1. Confirm Death & Position: Approach from behind the spine, touch the open eye with a stick or muzzle—no blink reflex confirms death. Position the carcass with the head uphill so blood drains downward. Put on nitrile gloves immediately (mandatory for feral hogs and strongly advised for all game).",
+            "2. Open the Abdominal Cavity Safely: Pinch the hide just forward of the pelvis/udders/penis to lift it away from the paunch. Make a small 2-inch shallow incision, insert your non-knife index and middle fingers in a 'V' underneath the abdominal wall with the knife blade turned edge-UP between your fingers, and zip smoothly forward to the sternum (breastbone). Never let the knife point dive downward into the stomach or bladder.",
+            "3. Free the Anus & Bladder (Avoid Pelvis-Splitting Contamination): Rather than sawing the pelvic bone in the field (which creates sharp bone shards and risks nicking the lower colon), cut a tight 2-inch circle deeply around the anus and reproductive tract from the rear, pull the freed bung outward 2 inches, tie it shut tightly with twine or a zip tie, and push it forward into the pelvic canal. Pinch the bladder neck shut with fingers and ease it back without squeezing urine into the cavity.",
+            "4. Cut the Diaphragm & Windpipe: Slice the thin red diaphragm muscle completely around the inner ribcage. Reach far forward up the chest cavity, feel the corrugated windpipe (trachea) and esophagus, sever both as high toward the throat as safely possible (keep your free hand clear of the blade), and pull the heart, lungs, liver, stomach, and tied intestines smoothly out downhill as one intact unit.",
+            "5. Drain, Inspect & Cool Immediately: Prop the carcass cavity-down over a log or hang it by the gambrel tendons to drain residual blood. Inspect the liver, lungs, and lymph nodes before setting the heart and liver aside in a clean bag. Wipe out hair or clots with dry towels—avoid washing with unpotable creek water unless intestinal rupture occurred (if ruptured, flush immediately with clean potable water and pat bone-dry). In warm weather above 50°F, immediately skin the hide off to shed body heat and pack sealed bags of ice inside the ribcage and against the inner hindquarters."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Method B: The Gutless Quartering Method (Ideal for Warm Weather, Long Pack-Outs & CWD Zones)",
+          "items": [
+            "1. Position & Dorsal Split: Lay the deer on its side on clean leaves or a tarp. Slice the hide shallowly down the center of the spine from the base of the skull to the tail, then ring each leg just above the hock/knee joint and cut up the inside of each leg to meet the belly.",
+            "2. Skin Half the Carcass as a Clean Ground Sheet: Peel the hide completely down the top side of the deer and leave it attached along the belly to act as a dirt-free mat for resting clean meat.",
+            "3. Remove Front Shoulder & Backstrap: Lift the upper front leg and slice through the soft muscle layer under the scapula (there is no ball-and-socket joint—only muscle attaching the front shoulder to the ribcage). Next, trace tightly along the top of the spine and ribs to lift the entire intact backstrap (loin) from pelvis to neck.",
+            "4. Remove the Hindquarter: Slice deeply through the top hip muscle until you feel the ball-and-socket hip joint. Rotate the leg to pop the joint open, sever the round ligament inside the socket, and free the entire hindquarter cleanly without cutting through the pelvic bone or approaching the spinal canal.",
+            "5. Extract Tenderloins, Neck & Rib Trim, Then Flip: Make a careful shallow horizontal slit just behind the last rib (avoiding the stomach) to reach inside the spine and peel out the inner tenderloin by hand. Trim neck roast and rib meat, roll the deer onto the skinned side using the folded hide as a barrier, and repeat on the opposite side. Place quarters immediately into breathable cotton game bags, hang in deep shade, or pack into an ice-slurry cooler with the drain plug OPEN (never let meat soak in bloody meltwater)."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Rapid Small Game Dressing (Squirrels & Rabbits)",
+          "items": [
+            "1. Wear Nitrile Gloves: Always wear disposable gloves when cleaning Arkansas rabbits and squirrels due to tularemia risk. Allow the carcass to cool slightly in the shade if possible, or dress immediately in warm weather.",
+            "2. The 'Tail-Split' Squirrel Method: Cut straight through the tailbone from the underside right at the base of the tail—leaving the top strip of tail skin intact. Extend the cut 1 inch forward along both hind legs. Step firmly on the tail with your boot, grip both hind legs, and pull smoothly upward; the entire hide peels off like a jacket down to the neck. Pull the remaining 'britches' off the hind legs, cut off paws and head, slit the belly carefully from pelvis to ribs, remove viscera (inspecting liver), and rinse thoroughly in cold potable water.",
+            "3. Rapid Rabbit Dressing: Pinch the loose hide across the middle of the back, snip a 2-inch transverse cut, insert fingers from both hands, and pull smoothly in opposite directions (one toward the head, one toward the tail)—rabbit hide tears cleanly like wet paper. Remove head, feet, and tail, slit belly cleanly without nicking the bladder, inspect liver and spleen carefully for white spots, remove viscera, and chill immediately in ice water for 2 to 4 hours (changing water once) to draw out blood."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "tip",
+          "title": "The Open-Drain Cooler Method for Warm Arkansas Octobers",
+          "text": "When daytime temperatures exceed 50°F and you lack a walk-in cooler, quarter the deer within 2 hours and layer it in a 100- to 150-quart ice chest: place a plastic rack or wooden slats at the bottom, leave the drain plug OPEN with the cooler tilted slightly downhill, place meat in clean cotton bags (or directly on ice separated by butcher paper), and bury completely in block and cubed ice. Replenish ice daily for 3 to 5 days. Keeping meat at 34°F–38°F drained dry tenderizes tough venison fibers safely without waterlogging the meat."
+        }
+      ]
+    },
+    {
+      "id": "disease-inspection-cwd-cooking",
+      "heading": "Wildlife Disease Inspection, Craighead CWD Protocol & Safe Cooking Temperatures",
+      "lead": "Craighead County lies inside the Arkansas CWD Management Zone, feral hogs routinely carry swine brucellosis and trichinosis, and Arkansas leads the nation in tularemia—visual organ checks and thermometer discipline protect your household from debilitating illness.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Following confirmation of Chronic Wasting Disease (CWD) in a hunter-harvested doe near Jonesboro, AGFC integrated Craighead County into Arkansas's active CWD Management Zone. CWD is caused by misfolded proteins (prions) concentrated in the brain, spinal cord, eyes, spleen, tonsils, and lymph nodes of infected deer. Prions are NOT destroyed by normal cooking, freezing, pressure canning, or household bleach. While no human transmission has been documented to date, the CDC, WHO, and AGFC strictly advise against consuming meat from any CWD-positive deer or any deer appearing visibly emaciated, stumbling, drooling, or fearless. During normal operations, submit every Craighead County deer head for free AGFC CWD testing (drop-off freezers, check stations, or participating processors) and hold the meat clearly labeled and segregated until test results return negative. Under AGFC carcass transport rules, debone meat completely rather than moving whole intact carcasses across CWD tier boundaries."
+        },
+        {
+          "type": "prose",
+          "text": "Feral hogs pose an immediate, proven threat to human health through two major pathogens: Brucella suis (swine brucellosis) and Trichinella spiralis (trichinosis). Swine brucellosis causes severe undulating fevers, drenching sweats, debilitating joint pain, and chronic organ inflammation lasting months without prescription multi-drug antibiotics—a catastrophic illness during a grid-down emergency. Hunters contract brucellosis not by eating well-cooked pork, but through blood, reproductive fluids, or tissue splashes entering microscopic skin cuts, eyes, or nasal membranes during field dressing. Always wear heavy non-porous gloves (ideally cut-resistant liners underneath nitrile), safety glasses, and waterproof bandages over any scratches. Never feed raw feral hog scraps, bones, or organs to family dogs, as canines readily contract and spread brucellosis. Disinfect knives, saws, and cutting tables with a fresh 10% household bleach solution (1 part 5.25%–8.25% bleach to 9 parts water) for at least 10 minutes after hog processing."
+        },
+        {
+          "type": "table",
+          "title": "Field Organ Inspection Red Flags & Required Action",
+          "headers": ["Organ / Sign Observed", "Normal Healthy Appearance", "Warning Sign / Potential Disease", "Mandatory Household Action"],
+          "rows": [
+            ["Deer Behavior & Body Condition", "Alert, smooth coat, healthy fat along rump and kidneys in fall", "Extreme ribs/spine wasting, drooping ears, excessive salivation, circling, lack of fear (CWD or severe EHD)", "Do NOT harvest for food; report location to AGFC. If already harvested, discard carcass safely and sanitize tools"],
+            ["Deer & Hog Lymph Nodes / Carcass", "Small, firm, tan-gray bean-sized nodes; clean pink/red muscle", "Enlarged, swollen, pus-filled abscesses, cheesy yellow-green nodules (bovine TB, caseous lymphadenitis, bacterial sepsis)", "Discard affected quarters or entire carcass if systemic/multiple nodes are abscessed; never cut into abscesses"],
+            ["Rabbit & Squirrel Liver / Spleen", "Smooth, uniform deep mahogany-red liver with sharp edges", "Pinpoint white, gray, or yellow specks scattered across liver/spleen ('spotted liver' = Tularemia)", "STOP immediately; bag and deeply bury or burn entire carcass; bleach knife and wash thoroughly with soap"],
+            ["Lungs & Chest Wall", "Smooth, spongy light pink-red lungs floating freely in chest", "Firm dark patches adhered tightly to ribs, foul-smelling fluid, pearl-like nodules on pleura (pneumonia, TB)", "Do not consume lungs; inspect entire carcass closely and discard if feverish, foul-smelling, or widespread"],
+            ["Waterfowl Breast Muscle", "Uniform dark reddish-brown striated muscle fibers", "White 'rice-grain' streaks embedded in breast meat (Sarcocystis / 'rice breast' parasite)", "Harmless to humans if cooked thoroughly to 165°F+, though heavily infected birds are normally discarded for palatability"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "USDA & Public Health Safe Internal Cooking Temperatures (Verified by Probe Thermometer)",
+          "headers": ["Meat Category", "Minimum Safe Internal Temp", "Rest / Holding Rule", "Key Pathogen Target & Field Notes"],
+          "rows": [
+            ["Wild Venison (Whole Cuts & Ground)", "160°F (71.1°C)", "Verify thickest center away from bone", "E. coli, Salmonella, surface field-dressing pathogens (USDA/CDC recommends 160°F for all wild game)"],
+            ["Feral Hog / Wild Pork (All Cuts & Sausage)", "165°F+ (73.9°C) [USDA min 160°F]", "Zero pink juices; never medium-rare", "Brucella suis & Trichinella spiralis cysts (smoking, curing, or freezing does NOT reliably kill Brucella)"],
+            ["Wild Turkey, Duck, Goose & Upland Birds", "165°F (73.9°C)", "Check thickest breast & innermost thigh", "Salmonella, Campylobacter, avian pathogens"],
+            ["Rabbit & Squirrel", "160°F–165°F (71.1°C–73.9°C)", "Braise or stew until fork-tender", "Francisella tularensis (tularemia) & surface bacteria"],
+            ["Freshwater Fish (Catfish, Crappie, Bass)", "145°F (62.8°C)", "Flesh turns opaque and flakes easily with fork", "Freshwater parasites (grubs/tapeworm larvae killed cleanly at 145°F)"],
+            ["Venison / Beef Jerky Heat Kill-Step", "160°F (165°F poultry)", "Reach 160°F BEFORE or immediately AFTER drying", "Prevents heat-hardened E. coli O157:H7 surviving low-temp dehydration"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "CWD Safe Butchery Rule for Craighead County Deer",
+          "text": "When processing deer from Craighead County or any CWD zone, NEVER saw through the skull, backbone, or spinal cord. Bone out all meat cleanly away from the skeleton using a dedicated knife, trim away all visible fat and lymph nodes, avoid puncturing the eyes or brain, and dispose of the spine, head, and offal in a lined municipal trash bag (or deep on-site burial where harvested—never dump carcasses in creeks, ditches, or new wooded areas where prions bind to soil for decades)."
+        }
+      ]
+    },
+    {
+      "id": "smoking-curing-jerky",
+      "heading": "Long-Term Meat Preservation Without Electricity: Smoking, Curing & Jerky",
+      "lead": "Before refrigeration, Northeast Arkansas families kept pork and game edible all winter by pairing cold-weather dry-salting, hardwood smoke, and thin-strip dehydration—methods that remain completely safe today when temperature and salt ratios are obeyed to the letter.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Preservation without electricity depends on controlling water activity (Aw), temperature, and microbial growth. Salt draws free water out of muscle cells by osmosis while directly inhibiting spoilage bacteria; smoke deposits antimicrobial phenols, organic acids, and mild formaldehyde compounds onto the meat surface while forming a dry pellicle that repels blowflies; drying strips moisture below the threshold where bacteria or mold can multiply. Crucially, smoke alone does NOT preserve raw uncured meat at warm temperatures. Putting unsalted venison or pork into a 90°F–120°F smokehouse creates an ideal incubator for deadly Clostridium botulinum and Staphylococcus aureus. Always distinguish strictly between cold smoking (below 85°F, used ONLY on fully salt-cured meat for flavor and surface drying) and hot smoking (200°F–225°F chamber temperature until the meat reaches 160°F–165°F internal temperature)."
+        },
+        {
+          "type": "prose",
+          "text": "Crowley's Ridge and the Delta bottomlands supply some of the finest smoking hardwoods in North America. Use well-seasoned (split and air-dried 6 to 12 months, bark removed if mossy) shagbark or mockernut hickory (classic strong bacon/ham smoke), white oak or red oak (steady coals, medium clean smoke), pecan (rich, slightly sweet—abundant across NE Arkansas yards and bottoms), or fruitwoods like apple, peach, and wild cherry (mild, sweet finish ideal for poultry and fish). NEVER burn pine, Eastern red cedar, cypress, green resinous sweetgum, osage orange (spits sparks and turns meat bitter), or any painted, stained, plywood, or pressure-treated lumber, which releases toxic creosote, heavy metals, or chemical fumes directly onto your food."
+        },
+        {
+          "type": "steps",
+          "title": "Building a Simple Off-Grid Backyard Cold/Hot Smokehouse",
+          "items": [
+            "1. Select Site & Untreated Materials: Build on level, well-drained ground at least 20 feet from structures and overhanging brush. Frame a simple 3x3x6-foot vertical chamber from rough-sawn untreated oak, poplar, or salvaged metal (a clean food-grade 55-gallon steel drum burned out completely beforehand works well for hot smoking). Never use galvanized steel directly over hot fireboxes (zinc fumes above 392°F cause metal fume fever) or treated wood anywhere.",
+            "2. Separate Firebox for Cold Smoking (Offset Trench): For cold smoking cured hams, bacon, or jerky below 85°F, dig a 6- to 8-foot shallow trench sloping slightly upward into the floor of the smokehouse, lay a 6-inch black stovepipe or brick-lined flue inside, and cover with 6 inches of soil. Build a small smoldering hardwood coal fire in a cinder-block pit at the lower end; the earth cools the smoke before it reaches the hanging meat.",
+            "3. Airflow, Racks & Fly Screening: Cut an adjustable intake damper on the firebox door and a 4- to 6-inch controllable exhaust vent near the peak of the smokehouse roof. Staple fine stainless-steel window screen over all vents to block blowflies and skipper flies. Install removable hardwood dowels (1-inch hickory or oak rods) 12 inches apart across the top half, plus a removable sheet-metal baffle plate 18 inches above the floor to diffuse smoke evenly and catch dripping grease.",
+            "4. Run Thin Blue Smoke, Never Thick White Billows: Establish a clean bed of glowing hardwood coals first, then add fist-sized chunks of seasoned hickory, oak, or pecan with the top vent open at least halfway. Thick, acrid white smoke indicates oxygen-starved smoldering that coats meat in bitter, black creosote; clear, wisps of thin blue smoke preserve cleanly."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Safe Equilibrium Dry-Salting & Cold-Weather Country Curing (Pork & Venison)",
+          "items": [
+            "1. Obey the 36°F–40°F Cure Temperature Window: Without refrigeration, dry-curing whole bone-in pork hams and shoulders in Northeast Arkansas is STRICTLY a cold-weather winter job (late November through February, when daytime highs stay near 40°F and nights dip near freezing). Below 34°F meat freezes and blocks salt penetration; above 42°F deep-bone spoilage begins before salt reaches the center.",
+            "2. Mix the Cure Ratio Precisely: Never use iodized table salt (iodine causes off-flavors and darkening). For traditional Southern dry-cured bone-in pork hams/shoulders, mix 8 lbs pure canning/kosher salt + 2 lbs brown or white sugar + 2 oz coarse black pepper per 100 lbs of trimmed meat (household scale per 10 lbs meat: 12.8 oz salt, 3.2 oz sugar, 2 tsp black pepper). For boneless pork bellies (bacon) or lean venison slabs, use exact equilibrium curing: weigh meat in grams and apply 2.5% to 3.0% pure salt + 1.0% sugar + 0.25% Prague Powder #1 (for hot-smoked/cooked items) or #2 (for long air-dried charcuterie, strictly obeying max 156 ppm nitrite limits—about 1 level teaspoon per 5 lbs meat).",
+            "3. Rub, Pack Bones & Track Cure Time: Chill trimmed meat to 38°F for 24 hours first. Rub half the cure mixture thoroughly over all surfaces, packing extra salt firmly around exposed bone ends and the hock joint. Lay skin-side down on slatted wooden shelves (allowing bloody purge to drain away) at 36°F–40°F. Re-rub remaining cure on Day 5 and Day 10. Hold in cure for 2 days per pound for bone-in hams (minimum 28 days for large hams) or 7 days per inch of thickness for boneless slabs/bacon.",
+            "4. Wash, Equalize & Cold-Smoke: Scrub surface salt off with lukewarm water and a stiff brush, pat dry, and hang in a cool (50°F–54°F), breezy, fly-screened space for 14 to 21 days so internal salt equalizes uniformly to the center (USDA country ham standard requires at least 45 days combined curing + equalization and at least 4% final internal salt). Cold-smoke over hickory or oak at 70°F–85°F (NEVER letting internal meat temperature exceed 95°F) for 2 to 5 days until deep mahogany, then hang in cotton ham sacks to dry-age."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Shelf-Stable Venison or Beef Jerky (With USDA 160°F Kill-Step)",
+          "items": [
+            "1. Trim Lean & Freeze-Slice Uniformly: Choose lean hindquarters or top/bottom round (never fatty feral hog trim—fat turns rancid rapidly). Trim away 100% of visible white fat, silver skin, and gristle. Chill meat until firm/partially frozen (about 28°F), then slice into uniform 1/8- to 3/16-inch strips. Cut WITH the grain for chewy traditional jerky, or ACROSS the grain for brittle, easy-to-chew strips.",
+            "2. Brine / Marinade (Per 2 lbs Lean Sliced Meat): Combine 1/2 cup soy sauce, 2 tbsp Worcestershire sauce, 1 tbsp brown sugar, 1 tsp coarse black pepper, 1 tsp garlic powder, 1 tsp onion powder, and 1/2 tsp Prague Powder #1 (optional but extends color and safety) OR 2 tsp pure non-iodized salt if omitting soy sauce. Submerge strips and marinate 12 to 24 hours at 36°F–40°F.",
+            "3. Mandatory USDA 160°F Heat Kill-Step: Dehydrators and warm smokers operating at 130°F–140°F dry bacteria into heat-resistant states without killing E. coli O157:H7. Before drying, bring the marinade and meat strips to a gentle simmer in a wide pan for 3 to 5 minutes until a probe confirms 160°F internal (or alternatively, immediately after drying, bake finished jerky strips on a sheet pan in a 275°F oven for 10 minutes until internal strip temp hits 160°F).",
+            "4. Dry to Leathery Snap & Condition: Pat strips completely dry with clean towels and lay spaced apart (never touching) on racks at 135°F–145°F over gentle hardwood smoke, in a cracked-door oven, or in a solar dehydrator for 4 to 8 hours. Test by cooling one strip for 5 minutes and bending it: finished jerky bends and cracks, showing pale dry muscle fibers without snapping cleanly in half and with zero dark moist sheen inside (weight drops by roughly 60%). Store in airtight glass jars with food-grade desiccant packs in a cool dark pantry (1–2 months shelf life at room temp; 6+ months vacuum-sealed cold)."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Never Cold-Smoke Uncured Meat or Feral Pork",
+          "text": "Cold smoking below 140°F without full, temperature-controlled salt curing invites Clostridium botulinum growth inside oxygen-poor muscle interiors. Furthermore, because cold smoking and dry salting do NOT reliably eliminate Brucella suis or Trichinella in feral hogs, NEVER make cold-smoked country ham or raw-dried charcuterie from wild Arkansas hogs—preserve feral pork strictly by pressure canning or hot-smoking/cooking through to 165°F+."
+        }
+      ]
+    },
+    {
+      "id": "pressure-canning-meat-poultry-fish",
+      "heading": "Pressure Canning Meat, Poultry, Fish & Broth (Jonesboro ~300 ft Elevation)",
+      "lead": "Pressure canning is the gold standard for long-term off-grid meat storage—converting a single deer or hog into shelf-stable, ready-to-eat meals that keep 2 to 5+ years at room temperature without a single watt of electricity.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "All meat, wild game, poultry, fish, and bone broth are low-acid foods (pH above 4.6). Boiling water bath canning reaches only 212°F—hot enough to kill active bacteria, but completely unable to destroy heat-resistant Clostridium botulinum spores. Sealed inside an oxygen-free jar at room temperature, surviving spores germinate and produce botulinum neurotoxin, one of the deadliest biological poisons known, often with no off-odor, gas, or visible cloudiness. A pressure canner operating under steam pressure reaches 240°F, destroying botulinum spores completely. Because Jonesboro and all of Craighead County sit between 260 and 500 feet above sea level (well under the 1,000-foot USDA altitude threshold), you process all meats at 10 PSI on a weighted-gauge canner or 11 PSI on a dial-gauge canner. Have dial gauges tested for accuracy every year at the Craighead County Cooperative Extension office (replace any gauge off by more than 2 PSI), or rely on a heavy-walled weighted-gauge canner (such as an All American metal-to-metal canner) that requires no rubber gasket and never loses calibration."
+        },
+        {
+          "type": "prose",
+          "text": "You can pack whole-muscle chunks (venison, beef, pork, poultry, rabbit) either Raw Pack or Hot Pack, but ground or chopped meat MUST ALWAYS be Hot Packed (browned and drained first) because dense raw ground meat blocks heat penetration to the jar center. For Raw Pack chunks, pack raw 1-inch trimmed meat loosely into clean hot jars leaving exact headspace, add 1/2 tsp canning salt per pint (1 tsp per quart, optional for flavor only—salt does not preserve canned meat), and add NO liquid (meat releases abundant rich broth during processing). For Hot Pack, brown or simmer meat in water/broth until rare (about 2/3 cooked), pack loosely into hot jars, and ladle boiling broth or water over top, removing trapped air bubbles with a non-metallic spatula. Always trim heavy fat before canning—excess melted fat floats upward during boiling, coats the rubber lid compound, and causes seal failures."
+        },
+        {
+          "type": "table",
+          "title": "USDA / NCHFP Pressure Canning Reference for Craighead County (0–1,000 ft Elevation)",
+          "headers": ["Food Item", "Approved Pack Style", "Required Headspace", "Pint Processing Time", "Quart Processing Time", "Pressure (0–1,000 ft)"],
+          "rows": [
+            ["Venison, Beef, Pork, Bear (Strips, Cubes, Chunks)", "Hot Pack (with boiling broth) OR Raw Pack (NO added liquid)", "1 inch", "75 minutes", "90 minutes", "10 PSI Weighted / 11 PSI Dial"],
+            ["Ground or Chopped Venison, Beef, Pork, Sausage", "HOT PACK ONLY (browned, fat drained, covered with boiling broth)", "1 inch", "75 minutes", "90 minutes", "10 PSI Weighted / 11 PSI Dial"],
+            ["Poultry & Rabbit — Boneless", "Hot Pack (2/3 cooked + boiling broth) OR Raw Pack (NO liquid)", "1¼ inches", "75 minutes", "90 minutes", "10 PSI Weighted / 11 PSI Dial"],
+            ["Poultry & Rabbit — Bone-In", "Hot Pack (2/3 cooked + boiling broth) OR Raw Pack (NO liquid)", "1¼ inches", "65 minutes", "75 minutes", "10 PSI Weighted / 11 PSI Dial"],
+            ["Freshwater Fish (Catfish, Bass, Crappie, Carp)", "Raw Pack ONLY (1-inch vertical strips, skin-side out, NO liquid)", "1 inch", "100 minutes", "PINTS ONLY (No USDA quart time)", "10 PSI Weighted / 11 PSI Dial"],
+            ["Meat, Poultry, or Bone Broth / Stock", "Hot Pack ONLY (simmered, strained, chilled & defatted, reheated to boil)", "1 inch", "20 minutes", "25 minutes", "10 PSI Weighted / 11 PSI Dial"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Exact USDA Pressure Canning Procedure (Zero-Shortcut Sequence)",
+          "items": [
+            "1. Inspect & Prep Jars and Canner: Check jar rims with your fingertip for tiny nicks or cracks. Wash jars, new two-piece lids, and rings in hot soapy water. Place the rack in the bottom of the pressure canner and add 2 to 3 inches of hot water (140°F for raw pack, 180°F for hot pack to match jar temperature and prevent thermal shock breakage).",
+            "2. Pack, Debubble & Wipe Rims With Vinegar: Pack meat to exact headspace (1 inch for red meat/fish/broth; 1¼ inches for poultry/rabbit). Slide a clean plastic bubble remover down jar sides on hot packs to release air pockets, re-check headspace, and wipe every jar rim thoroughly with a clean cloth dipped in white vinegar (vinegar cuts invisible meat grease that ruins seals). Center new flat lids and tighten screw bands only FINGER-TIP TIGHT (over-tightening traps expanding air and buckles lids).",
+            "3. Vent Steam for 10 Continuous Minutes (Critical): Load jars on the rack, lock the canner lid, leave the vent pipe OPEN (weight off / petcock open), and heat on medium-high (propane burner, wood cookstove, or kitchen range). Once a strong, steady funnel of steam shoots from the vent pipe, start a timer and vent for a FULL 10 MINUTES. Venting purges trapped cold air pockets; skipping this leaves the inside 15°F–25°F cooler than the gauge reads.",
+            "4. Pressurize & Time Strictly: After 10 minutes of steady venting, place the 10-lb weight on the vent pipe (or close the petcock for dial gauges). Do NOT start your processing timer until the dial gauge hits 11 PSI or the weighted gauge begins its steady jiggle/rock (1–4 times per minute per manufacturer specs). Maintain steady heat so pressure NEVER drops below target—if pressure dips below 10/11 PSI even for a minute, bring it back up and RESTART the entire processing timer from zero.",
+            "5. Natural Depressurization & 24-Hour Seal Check: When time finishes, turn off heat (or slide off woodstove) and let the canner depressurize NATURALLY to 0 PSI (typically 30–60 minutes; never force-cool with wet towels or cold water, which causes violent jar siphoning and cracked glass). Remove the weight, wait 10 minutes, unlatch the lid angled AWAY from your face, wait 5 minutes, then lift jars straight up with a jar lifter onto a folded towel out of drafts. Leave untouched for 12 to 24 hours. Remove screw bands, press each lid center (must be concave with zero flex), lift gently by the lid rim 1 inch to confirm vacuum lock, wash jar exteriors, label with contents and date, and store ring-free in a cool dark pantry. Refrigerate and eat any unsealed jar within 24–48 hours (or reprocess within 24 hours using a new lid)."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Recognizing Spoilage & Botulism Safety Rule",
+          "text": "Before opening ANY home-canned meat jar, inspect carefully: never taste or salvage food from a jar with a loose or bulging lid, spurting liquid, fizzing bubbles, mold, or foul odor—discard it immediately out of reach of children and animals (double-bagged or boiled 30 minutes submerged in a dedicated pot before burying). Even on perfectly sealed jars processed strictly by USDA charts, if any doubt exists during an off-grid emergency, bring canned meat or broth to a full rolling boil for 10 continuous minutes before tasting to inactivate potential botulinum toxin."
+        }
+      ]
+    },
+    {
+      "id": "rendering-broth-hides-zero-waste",
+      "heading": "Rendering Lard & Tallow, Bone Broth, Dry-Salting Hides & Zero-Waste Butchery",
+      "lead": "Lean wild venison and rabbit contain almost no dietary fat—without reclaiming pork lard, beef or deer suet tallow, mineral-rich bones, iron-dense organs, and hides, a household leaves half its survival calories and raw materials on the cutting table.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Sustaining a family on lean wild game alone causes protein poisoning ('rabbit starvation')—fatigue, diarrhea, and starvation despite eating pounds of lean meat—because human metabolism requires fat calories alongside protein. Pork fat (especially internal kidney leaf lard from domestic hogs or clean winter-fattened hogs) renders into soft, snow-white cooking lard ideal for baking, frying, and pie crusts; beef and deer kidney suet renders into hard, high-melting-point tallow ideal for high-heat skillets, waterproof boot dressing, long-burning tallow candles, oil-lamp fuel, pemmican, and hard lye laundry/bath soap. Venison exterior fat has a waxy, high-stearic-acid mouthfeel that coats the palate cold—trim exterior deer fat out of table steaks and burgers, and render it separately strictly for soapmaking, leather waterproofing, and lamp fuel."
+        },
+        {
+          "type": "steps",
+          "title": "Slow Wet-Rendering Pure Lard & Tallow (No Scorching)",
+          "items": [
+            "1. Trim & Grind Cold Fat: Remove all red meat scraps, blood clots, and membranes from chilled fat (meat burns easily and shortens shelf life). Dice into 1/4-inch cubes or pass chilled fat through a coarse meat grinder plate—uniform fine pieces render 3 times faster at lower temperatures.",
+            "2. Wet-Render Low & Slow: Place 5 lbs ground fat in a heavy cast-iron Dutch oven or stainless stockpot with 1 cup clean water (water prevents scorching during startup and evaporates completely before finish). Heat uncovered at 215°F–230°F—barely a quiet simmer, NEVER smoking. Stir every 15 minutes for 2 to 4 hours until water boils off and crispy golden cracklings float and sink slightly.",
+            "3. Strain Twice & Store Airtight: Ladle clear liquid fat carefully through a fine mesh strainer lined with four layers of damp cheesecloth (or an unbleached cotton dish towel) into warm, bone-dry glass canning jars. Never press moisture from cracklings into the clean fat. Cool uncovered until solid white, wipe rims, seal tight, and store in a cool dark cellar (50°F–60°F). Properly rendered, dry, impurity-free tallow keeps 12+ months at cool pantry temperatures; lard keeps 6–12 months cool."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Zero-Waste Organ Meats, 24-Hour Bone Broth & Hide Preservation",
+          "items": [
+            "1. Nutrient-Dense Organ Meats (Heart, Liver, Tongue): Harvest hearts, livers, and tongues ONLY from visibly healthy animals (avoid CWD-suspect deer and inspect livers carefully). Split the heart open, trim tough white valves and blood clots, soak in cold salted water (1 tbsp salt per quart) for 2 hours, slice 1/4-inch thick, and sear hot in lard or stew tender. Slice healthy deer or hog liver 1/2-inch thick, soak in milk or salted water 1 hour, dredge in seasoned flour, and cook thoroughly to 160°F–165°F. Simmer tongues 2 to 3 hours until the rough outer skin peels off cleanly, then slice for nutrient-packed sandwiches.",
+            "2. Mineral-Rich Bone Broth: Roast clean leg knuckles, marrow bones, and poultry carcasses (NEVER deer spine or skull in CWD zones) at 400°F for 30 minutes until deeply browned. Cover in a large stockpot with cold water plus 2 tbsp apple cider vinegar per gallon (acid leaches calcium, magnesium, and collagen from joints). Simmer gently barely below a boil for 12 to 24 hours (6–8 hours for poultry/rabbit), skimming foam early. Strain through cloth, chill overnight, lift off the solidified fat cap, reheat broth to boiling, and pressure can immediately (20 min pints / 25 min quarts at 10/11 PSI).",
+            "3. Dry-Salting Deer Hides for Long-Term Preservation: Lay the freshly skinned hide flesh-side up over a clean slanted beam or board and scrape away EVERY scrap of red meat, fat, and thick fascia with a dull fleshing knife or drawknife (leftover fat traps bacteria and causes hair slippage). Pour pure non-iodized fine stock salt generously over the entire flesh side—use at least 1 pound of salt per pound of wet hide (roughly 8 to 10 lbs for a full Arkansas whitetail hide)—rubbing salt firmly into every fold, neck crease, and edge. Fold flesh-to-flesh and lay on a tilted pallet for 48 hours to drain dark bloody brine. Shake off wet salt, apply a fresh dry layer of salt, and roll tightly or hang in a dry, shaded, rodent-proof shed; salted hides remain preserved for months until ready for brain-tanning or bark-tanning (using crushed white oak or red oak inner bark)."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Whole-Animal Calorie & Material Utilization Guide (Single 120-lb Field-Dressed Deer)",
+          "headers": ["Carcass Component", "Approx. Weight", "Primary Household Use", "Off-Grid Storage Method"],
+          "rows": [
+            ["Backstraps & Tenderloins", "6–8 lbs", "Prime fresh skillet cuts or thin-sliced jerky", "Fresh cold-hold (3–5 days) or dried jerky"],
+            ["Hindquarters & Front Shoulders", "32–42 lbs", "Cubed stew/roast meat, ground burger, smoked jerky", "Pressure can (75 min pt / 90 min qt) or dry jerky"],
+            ["Neck, Flank & Rib Trim", "6–10 lbs", "Browned canned ground meat, chili, tallow-blended sausage", "Hot-pack pressure can (75 min pt / 90 min qt)"],
+            ["Heart, Liver & Tongue", "3–5 lbs", "High-iron, Vitamin A & B12 family meals (eat first)", "Fresh cold-hold within 48 hours"],
+            ["Leg & Joint Bones (Non-Spine)", "12–16 lbs", "24-hour collagen & mineral bone broth + marrow", "Pressure can broth (20 min pt / 25 min qt)"],
+            ["Interior Suet & Trim Fat", "2–5 lbs", "Hard tallow for lye soap, oil lamps, boot wax, candles", "Wet-render dry into sealed glass jars"],
+            ["Hide & Sinew", "7–10 lbs", "Buckskin clothing, moccasins, rawhide lashing, bowstring/thread", "Flesh thoroughly and dry-salt 1:1 with stock salt"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Wood-Ash Lye Soap & Lamp Fuel From Rendered Tallow",
+          "text": "When rendering deer tallow for household utility, keep a dedicated pot separate from kitchen lard. Clean rendered tallow burns steadily in a shallow clay dish or mason jar using a braided cotton shoelace or mop-string wick—providing safe, smokeless emergency lighting during multi-week Craighead County ice storms. Combined with hardwood ash lye (white oak or hickory ash leached through rainwater) or stored sodium hydroxide (100% lye drain crystals), deer tallow saponifies into rock-hard, long-lasting disinfectant soap bars essential for camp hygiene and wound-free dishwashing."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Arkansas Game and Fish Commission (AGFC) — Arkansas Hunting Guidebook, Chronic Wasting Disease (CWD) Management Zone & Testing Portal (https://www.agfc.com/cwd)",
+    "Arkansas Game and Fish Commission (AGFC) — Arkansas Fishing Regulations, Passive Gear & Tagging Rules, and St. Francis Sunken Lands / Lake Frierson / Lake Poinsett Management Guides (https://www.agfc.com)",
+    "USDA Complete Guide to Home Canning (Agriculture Information Bulletin No. 539) & National Center for Home Food Preservation (NCHFP, University of Georgia) — Selecting, Preparing, and Canning Meat, Poultry, Fish, and Stock (https://nchfp.uga.edu)",
+    "USDA Food Safety and Inspection Service (FSIS) — Safe Minimum Internal Temperature Chart, Jerky and Food Safety, and Dry-Cured Country Ham Standards (9 CFR § 318.10 / § 319.105)",
+    "Centers for Disease Control and Prevention (CDC) & USDA APHIS — Feral Swine Brucellosis (Brucella suis), Trichinellosis, and Tularemia Prevention Guidelines for Hunters",
+    "University of Arkansas System Division of Agriculture Cooperative Extension Service — Home Food Preservation & Wild Game Care Publications (https://www.uaex.uada.edu)"
+  ]
+}

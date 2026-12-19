@@ -1,0 +1,437 @@
+{
+  "id": "power-comms-fieldcraft",
+  "number": "07",
+  "title": "Off-Grid Power, Emergency Communications, Heating, Woodcraft & Practical Repair",
+  "subtitle": "Northeast Arkansas Electrical Independence, Grid-Down Radio, Solid-Fuel Heat, Wet-Weather Fieldcraft & Household Maintenance",
+  "summary": "Equips a Jonesboro and Craighead County household to engineer solar-LiFePO4 backup power, safely cycle portable generators, operate regional VHF/UHF/AM radio plans using Crowley's Ridge topography, heat reliably with seasoned Arkansas hardwoods, build wet-weather fires and shelters, tie load-bearing knots, sharpen cutting tools, make wood-ash soap, and sustain clothing and gear through multi-week regional disasters.",
+  "scripture": [
+    {
+      "ref": "Proverbs 24:27",
+      "text": "Prepare thy work without, and make it fit for thyself in the field; and afterwards build thine house.",
+      "application": "Seasoning hardwood two years ahead, installing a generator interlock before an ice storm, and sizing solar banks in calm seasons put essential field infrastructure in order before crisis tests the household."
+    },
+    {
+      "ref": "1 Corinthians 14:8",
+      "text": "For if the trumpet give an uncertain sound, who shall prepare himself to the battle?",
+      "application": "In a grid-down emergency, exact radio frequencies, programmed SAME codes, and disciplined family check-in schedules eliminate confusion and keep separated household members coordinated."
+    },
+    {
+      "ref": "Proverbs 31:21",
+      "text": "She is not afraid of the snow for her household: for all her household [are] clothed with scarlet.",
+      "application": "Dry firewood, safe stove clearances, dependable winter shelter, and the skill to mend and wash heavy clothing keep a family warm and calm when Northeast Arkansas ice storms sever utility power."
+    },
+    {
+      "ref": "Ecclesiastes 10:10",
+      "text": "If the iron be blunt, and he do not whet the edge, then must he put to more strength: but wisdom [is] profitable to direct.",
+      "application": "Maintaining sharp chainsaw teeth, properly ground axe bevels, clean carburetor jets, and well-engineered battery systems multiplies scarce human calories and fuel during prolonged recovery."
+    }
+  ],
+  "sections": [
+    {
+      "id": "off-grid-solar-lifepo4",
+      "heading": "Off-Grid Solar & LiFePO4 Battery Engineering for Northeast Arkansas",
+      "lead": "Size solar panels and lithium iron phosphate (LiFePO4) banks using exact Northeast Arkansas winter peak sun hours, inverter loss math, and strict above-freezing charging discipline.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Reliable off-grid electrical engineering starts with measuring real watt-hour consumption rather than guessing from marketing labels. Every alternating-current (AC) appliance plugged into an inverter suffers conversion loss—typically 12% to 15% on a quality pure sine wave inverter, plus 10W to 25W of continuous idle tare draw whenever the inverter switch stays on. Always divide your AC load watt-hours by 0.85 to compute true DC battery draw, and run 12V DC devices (CPAP machines with DC adapters, ham/GMRS radios, LED lighting, USB-C chargers) directly off DC buck/boost ports whenever possible to eliminate that 15% loss entirely."
+        },
+        {
+          "type": "steps",
+          "title": "Exact Solar & LiFePO4 Battery Sizing Formula (Jonesboro Design Example)",
+          "items": [
+            "Audit daily AC and DC loads in Watt-hours (Wh = Watts x Hours). Example critical winter household load: 12V compressor fridge/cooler (45W avg x 10 hr duty = 450 Wh DC), CPAP without heated humidifier (25W x 8 hr = 200 Wh DC), radio charging + LED lights (60W x 4 hr = 240 Wh DC), plus AC chest freezer cycling on inverter (120W x 6 hr = 720 Wh AC).",
+            "Account for 15% inverter efficiency loss on AC loads only: Adjusted AC Wh = 720 Wh / 0.85 = 847 Wh. Add DC loads directly: Total Daily Battery Demand = 450 + 200 + 240 + 847 = 1,737 Wh/day (add ~240 Wh if inverter idles 12 hrs/day at 20W, bringing total to ~1,980 Wh/day).",
+            "Size the LiFePO4 battery bank for 2 days of cloudy-weather autonomy at 85% usable Depth of Discharge (DoD) and 12.8V nominal voltage: Required Ah = (Daily Wh x Autonomy Days) / (12.8V x 0.85) = (1,980 x 2) / 10.88 = 364 Ah. Install four 100Ah 12.8V LiFePO4 batteries in parallel (or two 200Ah 24V/48V equivalents) for 5,120 Wh nominal / 4,352 Wh usable storage.",
+            "Size solar array wattage for Northeast Arkansas December-January worst-case irradiance (3.2 Peak Sun Hours) and a 0.80 real-world derate factor (MPPT efficiency, wire voltage drop, panel heat, light haze): Required Array Watts = Daily Wh / (PSH x 0.80) = 1,980 / (3.2 x 0.80) = 773W. Deploy 800W to 1,000W of monocrystalline panels wired in series-parallel (2S2P) into a 40A–60A MPPT charge controller.",
+            "Verify MPPT open-circuit voltage (Voc) winter margin: cold air raises panel Voc by roughly 0.3% to 0.4% per degree Celsius below 77°F (25°C). During a 10°F (-12°C) Jonesboro Arctic blast, array Voc climbs ~13%–15%; keep total series string Voc at least 20% below the MPPT controller's maximum voltage limit so you do not fry the controller at dawn."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "NREL Solar Peak Sun Hours & Optimal Tilt Angles for Jonesboro, AR (35.8°N)",
+          "headers": ["Season / Mode", "Peak Sun Hours (PSH/day)", "Optimal Tilt (True South)", "800W Array Est. Daily Yield (0.80 Derate)", "Field Guidance"],
+          "rows": [
+            ["Winter (Dec–Jan)", "3.0 – 3.5 hrs (design at 3.2)", "50° – 53° (Lat + 15°)", "2,048 Wh/day", "Steep tilt sheds freezing rain/snow and catches low 31° midday winter sun."],
+            ["Spring / Fall (Mar–Apr, Sep–Oct)", "4.6 – 5.0 hrs", "35° – 36° (Latitude)", "3,072 Wh/day", "Balanced equinox capture; verify morning shade from Crowley's Ridge hardwoods."],
+            ["Summer (Jun–Jul)", "5.5 – 6.0+ hrs (design at 5.8)", "15° – 16° (Lat - 20°)", "3,712 Wh/day", "High ambient heat (95°F+) lowers panel voltage; keep 4–6 in. airflow gap beneath frames."],
+            ["Fixed Year-Round Roof Mount", "4.5 – 4.8 hrs annual avg", "30° – 32°", "2,944 Wh/day avg", "NREL optimum sits slightly flatter than latitude; standard 6/12 roof (26.6°) loses <3% annually."]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "NEVER Charge LiFePO4 Batteries Below 32°F (0°C) — Permanent Lithium Plating",
+          "text": "Discharging a LiFePO4 battery is safe down to -4°F (-20°C), but forcing ANY charging current—even a slow 2A trickle—into cells below 32°F causes metallic lithium plating on the graphite anode. Plating permanently destroys capacity and can grow dendrites that puncture the separator and cause internal shorting. Quality batteries include a Battery Management System (BMS) low-temperature cutoff that blocks charging near 32°F–35°F (your charger shows 14.4V while battery input reads 0.0A). Store LiFePO4 banks inside conditioned living space or an insulated box with a thermostatically controlled 12V heating pad or self-heating cells, and confirm internal core temp is >= 40°F before initiating heavy charge current."
+        },
+        {
+          "type": "prose",
+          "text": "When prolonged freezing overcast wipes out solar harvest for four or five consecutive days, a parked vehicle's 12V alternator becomes a high-output emergency DC generator—if coupled correctly. Never clamp jumper cables directly from a vehicle's starter battery to a depleted LiFePO4 bank: because LiFePO4 cells exhibit near-zero internal resistance and hold flat voltage (~13.2V) while accepting massive current, they will demand 80A–150A continuously at idle when the alternator cooling fan spins slowest, burning out the alternator stator or diodes within 20 minutes. Instead, install a current-limited DC-to-DC battery charger (20A to 40A, e.g., Victron Orion or Renogy DC-DC) fused at both ends with 6 AWG copper cable, or run a 400W–600W pure sine inverter off the vehicle battery to feed a 20A–30A AC LiFePO4 smart charger. Operate the vehicle strictly outdoors with the hood cracked for cooling and engine raised slightly above idle (~1,200–1,500 RPM) if safe."
+        },
+        {
+          "type": "callout",
+          "level": "tip",
+          "title": "12V Fuse & Cable Discipline",
+          "text": "A shorted 100Ah LiFePO4 bank can dump over 1,000 amps instantaneously, vaporizing undersized wire into an electrical fire. Place a Class T or MRBF terminal fuse rated at 1.25x your maximum load current within 7 inches of the positive battery terminal. Use pure copper wire sized for <3% voltage drop: minimum 2/0 AWG for a 2,000W 12V inverter (up to 6 ft round-trip), 4 AWG for 1,000W, and 10 AWG with a 30A fuse for 20A DC-DC or radio distribution trunks."
+        }
+      ]
+    },
+    {
+      "id": "portable-generators-fuel-management",
+      "heading": "Portable Generators, Safe Cycling & Fuel Management",
+      "lead": "Prevent carbon monoxide deaths and lethal utility backfeeding, cycle generators to hold safe food temperatures on minimal fuel, and maintain carburetors and oil in the field.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Portable gasoline and dual-fuel generators cause more preventable post-storm fatalities than almost any other recovery tool, almost exclusively from carbon monoxide (CO) poisoning and improper electrical tie-ins. Carbon monoxide is colorless, odorless, and slightly lighter than air; an average 5,500W portable generator emits as much CO as hundreds of idling passenger cars. U.S. Consumer Product Safety Commission (CPSC) investigations confirm that opening a garage door or placing a unit on a covered carport does not prevent lethal CO infiltration through attic soffits, shared drywall penetrations, and door sweeps. Treat every portable generator as an outdoor-only industrial machine, and favor modern UL 2201 / PGMA G300 models equipped with automatic CO shutoff sensors—while still maintaining battery-backed UL 2034 CO alarms on every floor and outside every bedroom."
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "CPSC 20-Foot Rule & Lethal Backfeeding Prohibition",
+          "text": "ALWAYS operate a portable generator outdoors at least 20 feet away from any dwelling, window, door, crawlspace vent, or HVAC intake, with the muffler pointed downwind. NEVER run a generator in a garage, shed, porch, or carport even with doors open. NEVER plug a double-male 'suicide cord' into a dryer outlet or wall receptacle to backfeed your home: if the main breaker is left closed or fails, 240V flows backward into the street transformer and steps up to 7,200V–14,400V, instantly electrocuting Jonesboro City Water & Light (CWL) or Craighead Electric linemen—and bypassing breaker protection inside your walls. Connect to house circuits ONLY through a licensed-electrician-installed manual transfer switch or panel-specific mechanical breaker interlock paired with a flanged outdoor NEMA L14-30P (30A) or CS6375 (50A) inlet box."
+        },
+        {
+          "type": "table",
+          "title": "Starting Surge vs. Running Watts & Cord Sizing Reference",
+          "headers": ["Household Appliance", "Running Watts", "Starting Surge Watts", "Recommended Cycling / Notes"],
+          "rows": [
+            ["Standard Kitchen Refrigerator (18–24 cu ft)", "150 – 250 W", "800 – 1,200 W", "Cycle 2 hrs ON / 4 hrs OFF; verify <= 40°F on internal thermometer."],
+            ["Chest Deep Freezer (15–20 cu ft)", "120 – 200 W", "600 – 1,000 W", "Holds 48 hrs unopened when full; cycle 2 hrs ON every 6–8 hrs to stay <= 0°F."],
+            ["Gas Furnace Blower Motor (1/2 HP)", "600 – 800 W", "1,800 – 2,400 W", "Requires clean pure-sine / low-THD (<5%) inverter generator for modern control boards."],
+            ["Submersible Well Pump (3/4 HP, 240V)", "1,000 – 1,500 W", "3,000 – 4,000 W", "Start well pump alone before plugging in other inductive loads; wait 10 sec."],
+            ["Window Air Conditioner (8,000–10,000 BTU)", "800 – 1,000 W", "2,200 – 2,800 W", "Critical in July–August Delta heatwaves; run one cooled bedroom refuge."],
+            ["Microwave (1,000W cooking rating)", "1,500 – 1,650 W", "1,650 W", "Turn off well pump/AC before running; resistive/transformer load."]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Fuel-Saving Fridge/Freezer Cycling & Food Safety Protocol (USDA / CDC)",
+          "items": [
+            "Place dedicated calibrated appliance thermometers inside both the refrigerator center shelf and chest freezer BEFORE an outage. Keep doors strictly closed: an unopened refrigerator holds safe temps up to 4 hours; a full unopened freezer holds ~48 hours (24 hours if half-full).",
+            "Pack empty freezer space with 1-gallon plastic jugs filled 85% with water during normal power so solid ice mass buffers thermal rise during grid failure.",
+            "Run the generator on a disciplined cycle rather than 24/7: 2 hours ON, 4 hours OFF (four 2-hour runs = 8 run-hours/day, cutting fuel burn by 66%). During peak 95°F+ Jonesboro summers, tighten to 2 hours ON / 3 hours OFF and batch all meal/ice retrieval into the final 5 minutes of an ON cycle.",
+            "Stage inductive loads when starting: let the generator warm up 2 minutes with no load, start the largest surge load first (well pump or window AC), wait 10 seconds for RPM to recover, then add freezer, fridge, and battery chargers (simultaneously topping up your LiFePO4 bank at 40A–60A so solar/battery handles all quiet nighttime loads).",
+            "Enforce USDA discard limits without tasting: perishable meats, dairy, eggs, and cooked leftovers held above 40°F for more than 2 hours must be discarded. Frozen food that still contains solid ice crystals or stays <= 40°F can be safely cooked or refrozen."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Fuel spoilage destroys more emergency generators than mechanical wear. Standard E10 pump gasoline contains 10% hygroscopic ethanol that absorbs Northeast Arkansas summer humidity, undergoes phase separation inside fuel cans or carburetor bowls within 60–90 days, corrodes aluminum castings into white chalky deposits, and clogs microscopic brass pilot jets. Buy strictly ethanol-free (E0, 87–91 octane) gasoline for all small engines, dose every 5-gallon UL-listed Type II metal or heavy HDPE safety can with fuel stabilizer (STA-BIL Storage or Pri-G) at the exact bottle ratio immediately upon filling, label each can with fill date, and rotate fuel into your family vehicles every 6 to 12 months. For multi-week outages, pair a 2,200W–4,500W dual-fuel inverter generator with 20-lb or 100-lb propane cylinders: propane never varnishes, stores indefinitely, and starts cleanly in 10°F freezing rain (note that propane delivers ~10% less surge wattage than gasoline and loses tank vaporization pressure below 20°F on small 20-lb cylinders)."
+        },
+        {
+          "type": "steps",
+          "title": "Field Carburetor Cleaning & 50–100 Hour Maintenance Schedule",
+          "items": [
+            "Oil change interval: change oil after the first 20 break-in hours on a new engine, then every 50 to 100 run hours (roughly once every 6 to 12 days during continuous cycling). Use 10W-30 full synthetic year-round, switching to 5W-30 synthetic if starting below 40°F during winter ice storms. Never overfill past the dipstick crosshatch.",
+            "Prevent carburetor gumming after every use: turn the fuel petcock OFF while the engine is running and let the carburetor run completely dry until it stalls, then crack the bowl drain screw to capture remaining droplets.",
+            "Cleaning a gummed carburetor that surges or refuses to start: shut off fuel valve, remove air cleaner housing, unbolt the two mounting nuts and slide carburetor off studs (photograph throttle linkage and governor spring first).",
+            "Remove the bottom float-bowl bolt (10mm), gently lower the bowl without tearing the rubber O-ring gasket, pull the float pin and needle valve, and unscrew the brass main jet and emulsion tube inside the center tower using a tight-fitting hollow-ground flathead screwdriver.",
+            "Flush all passages, main jet, emulsion tube, and idle pilot jet (under the black idle-speed screw) with aerosol carburetor cleaner; if varnished solid, gently probe with a single stripped strand of soft copper speaker wire—NEVER a steel drill bit or wire brush that enlarges the calibrated brass orifice.",
+            "Reassemble cleanly, verify fuel flow from tank petcock, and verify ignition spark by grounding a spare spark plug against the cylinder head while pulling the recoil cord."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Mandatory Generator Spare Parts Tote (Keep Beside the Unit)",
+          "text": "When roads around Craighead County are blocked by downed trees or bridge damage, auto parts stores cannot supply a $4 part. Tape a sealed ammo can or tote directly to your generator storage bay containing: 2x exact-spec spark plugs (e.g., NGK BPR6ES / Torch F7RTC) pre-gapped to 0.028–0.031 in., 13/16-inch spark plug socket, 10mm/12mm combination wrenches, 10 ft of 4.0mm diamond-braid nylon recoil pull cord + spare starter handle, 2x foam/paper air filters, 2x inline 1/4-inch fuel filters, 1 can carburetor cleaner, 1 roll Teflon fuel-resistant tape, funnel, drain pan, and at least 6 quarts of 10W-30 / 5W-30 synthetic oil."
+        }
+      ]
+    },
+    {
+      "id": "grid-down-radio-pace-comms",
+      "heading": "Grid-Down Radio & Family PACE Communications Plan",
+      "lead": "Program exact Jonesboro NOAA/SAME codes and local 2m/70cm repeaters, exploit Crowley's Ridge elevation for VHF/UHF range, and enforce strict 3-3-3 battery-saving radio discipline.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Cellular towers in Craighead County typically hold only 4 to 24 hours of battery backup once commercial power drops, and fiber-optic backhaul cabinets saturate or fail within minutes of a New Madrid earthquake or regional tornado outbreak. A household PACE (Primary, Alternate, Contingency, Emergency) communications plan removes single-point failure: Primary = cellular/SMS text (text slips through congested networks when voice fails); Alternate = FCC-licensed GMRS 5W handhelds and 25W–50W vehicle mobiles for family tactical links; Contingency = Amateur Radio 2-meter/70-centimeter local repeaters and simplex for county-wide and regional situation reports; Emergency = battery/solar AM/FM/Shortwave and NOAA Weather Radio receivers plus physical written message drops at pre-agreed meeting points."
+        },
+        {
+          "type": "table",
+          "title": "Verified Jonesboro / Craighead County NOAA Weather Radio & Regional SAME Codes",
+          "headers": ["County / Station", "SAME Code / Frequency", "Coverage / Role"],
+          "rows": [
+            ["NOAA Transmitter WXJ51", "162.550 MHz", "Primary transmitter near Bono, AR (NWS Memphis); covers Jonesboro & Craighead County."],
+            ["Craighead County, AR", "005031", "HOME COUNTY — Always program first in SAME alert radio."],
+            ["Poinsett County, AR", "005111", "Direct South (Trumann, Harrisburg, Marked Tree) — key tornado & storm inflow corridor."],
+            ["Greene County, AR", "005055", "Direct North (Paragould, Marmaduke) — Crowley's Ridge north corridor."],
+            ["Lawrence County, AR", "005075", "Northwest (Walnut Ridge, Hoxie) — US-63 corridor & upstream weather approach."],
+            ["Mississippi County, AR", "005093", "Direct East (Blytheville, Osceola) — Mississippi River / NMSZ epicenter proximity."],
+            ["Cross County, AR", "005037", "South-Southeast (Wynne) — Southern Crowley's Ridge corridor."],
+            ["Jackson County, AR", "005067", "Southwest (Newport) — White River & southwest severe storm approach track."],
+            ["Clay County, AR", "005021", "Far Northeast (Piggott, Corning) — Arkansas/Missouri border."],
+            ["Crittenden County, AR", "005035", "Southeast (West Memphis) — I-40 / I-55 Mississippi River bridge crossing status."],
+            ["Randolph County, AR", "005121", "North-Northwest (Pocahontas) — Ozark foothills transition."],
+            ["Woodruff County, AR", "005147", "Southwest Delta (Augusta, McCrory) — Southwest weather track."],
+            ["Dunklin County, MO", "029069", "Northeast Missouri Bootheel (Kennett, Malden) — St. Francis River / NMSZ corridor."],
+            ["Pemiscot County, MO", "029155", "Missouri Bootheel (Caruthersville, Hayti) — I-55 / New Madrid fault zone alerts."]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Verified Local Amateur Radio Repeaters & Simplex Calling Frequencies",
+          "headers": ["Callsign / Channel", "Output (RX)", "Input (TX) / Offset", "PL Tone", "Role & Notes"],
+          "rows": [
+            ["N5MOT (2m VHF)", "147.165 MHz", "147.765 MHz (+600 kHz)", "Check local net", "Primary Skywarn / Severe Weather Repeater for Craighead County."],
+            ["W5JBR (2m VHF)", "146.610 MHz", "146.010 MHz (-600 kHz)", "107.2 Hz", "Jonesboro Amateur Radio Club (JARC) / ARES emergency net."],
+            ["K5NEA (70cm UHF)", "443.150 MHz", "448.150 MHz (+5.0 MHz)", "107.2 Hz", "Northeast Arkansas Radio Club (NARC) UHF repeater."],
+            ["2m National Simplex", "146.520 MHz", "146.520 MHz (Simplex)", "None (CSQ)", "Direct radio-to-radio VHF calling when repeaters lose power."],
+            ["70cm National Simplex", "446.000 MHz", "446.000 MHz (Simplex)", "None (CSQ)", "Direct radio-to-radio UHF calling; keep open squelch."]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "FCC GMRS / FRS 22-Channel Grid & Power Limits (Part 95)",
+          "headers": ["Channels", "Frequencies (MHz)", "FRS Max Power", "GMRS Max Power", "Repeater / Operational Rules"],
+          "rows": [
+            ["Ch 1 – 7 (462 Interstitial)", "462.5625, .5875, .6125, .6375, .6625, .6875, .7125", "2 W ERP", "5 W ERP", "Simplex only. Best shared channel group between GMRS & FRS handhelds."],
+            ["Ch 8 – 14 (467 Interstitial)", "467.5625, .5875, .6125, .6375, .6625, .6875, .7125", "0.5 W ERP", "0.5 W ERP", "Handheld low-power only (12.5 kHz narrowband). Good for quiet property-perimeter comms."],
+            ["Ch 15 – 22 (462 Main)", "462.5500, .5750, .6000, .6250, .6500, .6750, .7000, .7250", "2 W ERP", "50 W TPO (15 W fixed)", "High-power GMRS simplex OR repeater output. Repeater inputs sit +5.0 MHz higher (467.5500–467.7250 MHz, GMRS-only)."]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "The 'Privacy Tone' Myth — CTCSS / DCS Is NOT Encryption",
+          "text": "Bubble-pack FRS/GMRS radios market CTCSS (PL) and DCS sub-audible tones as 'privacy codes.' They provide ZERO privacy or encryption. A CTCSS tone only keeps YOUR speaker muted until a transmitter sends the matching sub-audible tone; anyone scanning that frequency with carrier squelch open hears every single word you say clearly. Never transmit home addresses, supply inventories, medical vulnerabilities, or departure schedules in plain language on GMRS, FRS, or Amateur Radio—use pre-agreed innocuous family codewords for locations and status."
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Exploiting Crowley's Ridge Elevation for VHF/UHF Line-of-Sight Range",
+          "text": "VHF (2m) and UHF (GMRS/70cm) signals travel almost strictly line-of-sight according to the radio horizon formula: d (miles) = 1.41 x (sqrt(h1_ft) + sqrt(h2_ft)). Jonesboro sits atop Crowley's Ridge at ~260–325 ft MSL, rising 150 to 300 feet above the pancake-flat 100–200 ft Mississippi Alluvial Plain (Delta) flanking east and west. Two 5W handhelds standing in lowland Delta fields at 6 ft antenna height reach roughly 6.9 miles over smooth earth (often 1–3 miles through trees/buildings). Simply climbing onto a Ridge crest or raising a roll-up slim-jim/J-pole antenna 25 ft into a Ridge oak (effective 200 ft prominence over the Delta) extends line-of-sight to 23+ miles across the flat east/west plains toward Trumann, Lake City, Bono, or Cash. Conversely, the steep loess bluffs of Crowley's Ridge completely shadow UHF signals between opposite flanks—know which side of the Ridge your family rally points occupy."
+        },
+        {
+          "type": "steps",
+          "title": "Family 3-3-3 Listening Schedule & Battery-Saving Receive Discipline",
+          "items": [
+            "Obtain a 10-year FCC GMRS family license ($35 fee, no exam, covers immediate household) and at least one Amateur Technician license before an emergency so you can practice legally on W5JBR, K5NEA, and GMRS simplex.",
+            "Establish a written 3-3-3 communications schedule laminated inside every go-bag and vehicle glovebox: every 3 hours (06:00, 09:00, 12:00, 15:00, 18:00, 21:00 Central Time), power on radios tuned to your pre-designated primary channel (e.g., GMRS Channel 19 or Channel 3), listen for 3 minutes, and keep check-ins concise (under 20 seconds per transmission).",
+            "Conserve battery by turning handhelds completely OFF between scheduled windows. A typical 5W handheld draws ~50–100 mA while listening, ~300 mA with speaker active, and 1,400–1,800 mA while transmitting on High (5W). Dropping to Low power (0.5W–1W) when close triples transmit battery life and cuts intercept radius.",
+            "Keep a portable roll-up 2m/70cm or GMRS J-pole antenna with 15–25 ft of RG-316/LMR-240 coax and SMA adapters in your kit: elevating a better-matched antenna 20 ft into a tree boosts effective range far more than cranking wattage on a rubber-duck stub antenna.",
+            "Monitor regional 50,000-watt AM clear-channel stations after sunset using a crank/AA-powered DSP radio (e.g., Tecsun/C.Crane/Sangean) when local Jonesboro stations lose backup generators—ionospheric skywave delivers multi-state disaster news directly into Northeast Arkansas every night."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "50,000-Watt Clear-Channel AM Stations Receivable in Northeast Arkansas at Night",
+          "headers": ["Station", "Frequency", "Origin City", "Nighttime Reception & Intelligence Value"],
+          "rows": [
+            ["KAAY", "1090 AM", "Little Rock, AR", "Strong daytime/nighttime Arkansas statewide footprint; state-level emergency updates."],
+            ["KMOX", "1120 AM", "St. Louis, MO", "Booming skywave north of Jonesboro; key Midwest, I-55, and northern NMSZ coverage."],
+            ["WSM", "650 AM", "Nashville, TN", "Excellent reception across the Mississippi; Mid-South & Tennessee corridor news."],
+            ["WWL", "870 AM", "New Orleans, LA", "Powerful southern clear channel; Gulf Coast, lower Mississippi River & regional talk."],
+            ["WLW", "700 AM", "Cincinnati, OH", "Very strong Ohio/Mississippi Valley night skywave; broad national news coverage."],
+            ["WBAP", "820 AM", "Fort Worth, TX", "Reliable western night signal; Texas/Oklahoma grid, fuel, and western highway status."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wood-heat-chimney-arkansas-firewood",
+      "heading": "Wood Heat, Chimney Safety & Arkansas Firewood Science",
+      "lead": "Burn only properly split, <20% moisture Northeast Arkansas hardwoods, maintain flue temperatures above 250°F to stop creosote fires, and enforce NFPA 211 clearances and metal-can ash disposal.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Crowley's Ridge and the surrounding Northeast Arkansas hardwood bottoms grow some of the highest-BTU firewood species in North America. Yet freshly felled ('green') oak or hickory holds 40% to 50% moisture by weight—nearly half a ton of water locked inside every full cord (4 ft x 4 ft x 8 ft = 128 cubic feet). Burning green wood wastes massive heat energy boiling water into steam, cools flue gases below 250°F, and coats your chimney liner with flammable tar-like creosote. Never confuse a 'rick' or 'face cord' (16 inches deep, roughly one-third of a cord) with a true full cord when buying or calculating winter fuel reserves; an insulated 1,600–2,000 sq ft Northeast Arkansas home heated exclusively by an EPA-certified wood stove requires approximately 2.5 to 4 full cords for a harsh winter."
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Firewood BTU Ratings, Seasoning Times & Burning Behavior",
+          "headers": ["Species (Local Name)", "Dry Weight / Cord", "Heat Potential (MBTU / Cord)", "Min. Seasoning Time", "Splitting, Coaling & Local Notes"],
+          "rows": [
+            ["Osage Orange / Bois d'Arc (Hedge)", "~4,700–4,845 lbs", "30.0 – 32.9 MBTU", "12 months", "Highest BTU native wood; throws sparks aggressively and can over-fire cast-iron stoves if burned pure—mix 1:2 with oak or ash."],
+            ["Shagbark & True Hickory", "~4,080–4,327 lbs", "25.3 – 27.7 MBTU", "24 months", "Gold standard for overnight coals and cooking; tough/stringy grain splits best when frozen or with hydraulic splitter."],
+            ["White Oak (Post / Bur / White)", "~3,910–4,012 lbs", "24.2 – 25.7 MBTU", "24 – 36 months", "Premier slow-burning winter workhorse; notoriously slow to season—never burn inside 2 years."],
+            ["Pecan (Native & Orchard)", "~3,700–3,900 lbs", "21.1 – 25.0 MBTU", "12 – 24 months", "Abundant across Delta orchards/bottoms; clean aroma, strong coal bed, moderate splitting."],
+            ["Red Oak (Southern / Northern Red)", "~3,570–3,757 lbs", "22.1 – 24.0 MBTU", "24 – 36 months", "High heat and long burn; must drop below 20% moisture or it hisses and gums flues badly."],
+            ["White Ash", "~3,485–3,689 lbs", "21.6 – 23.6 MBTU", "12 months", "Low green moisture, splits effortlessly, burns clean; obey Arkansas Emerald Ash Borer local-only wood movement rules."],
+            ["Softwoods (Loblolly Pine, Red Cedar)", "~2,100–2,600 lbs", "15.0 – 18.0 MBTU", "6 – 12 months", "Fast hot flash heat, poor coaling; ideal for kindling and warming cold flues—never smolder overnight."]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Splitting, Stacking & Verifying <20% Moisture Content",
+          "items": [
+            "Buck logs to 16–18 inches (at least 2 inches shorter than your stove firebox width) and split immediately while green; intact bark acts as a waterproof vapor barrier that traps moisture and causes rot rather than seasoning.",
+            "Elevate stacks at least 4 to 6 inches off damp Crowley's Ridge clay or Delta soil using treated runners, concrete blocks, or pallets to stop ground wicking and termite/carpenter-ant invasion.",
+            "Stack single- or double-row cribs in full sun perpendicular to prevailing southerly/west winds, leaving 6–12 inches of airflow between parallel rows. Cover ONLY the top ridge of the stack with corrugated metal or narrow tarp—never wrap the sides in plastic, which turns the stack into a moldy sauna.",
+            "Verify dryness with a $25 two-pin digital moisture meter before bringing wood indoors: split a mid-sized seasoned piece fresh down the middle, press pins firmly along the grain into the newly exposed interior core (never the weathered end grain), and confirm a reading below 20% (14%–18% is ideal).",
+            "Bring 24–48 hours of firewood onto a covered porch or indoor rack before burning so surface rain evaporates and wood warms before entering the firebox; inspect every split for brown recluse spiders and wear leather work gloves."
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "Creosote develops in three progressive stages whenever wood smoke condenses on flue surfaces cooler than 250°F: Stage 1 is dry, flaky soot easily removed with a chimney brush; Stage 2 forms crunchy black tar-like flakes; Stage 3 is a hardened, shiny black glaze that resists standard brushing and burns violently at over 2,000°F once ignited, shattering clay flue liners and igniting framing timbers. Prevent creosote by mounting a magnetic surface thermometer on single-wall stovepipe 18 inches above the stove collar (maintain 300°F–500°F surface temp, which corresponds to roughly 500°F–900°F internal flue gas), running a brisk wide-open hot fire for 15–20 minutes every morning, and sweeping the chimney with a properly sized poly or steel brush after every cord burned (minimum once per year)."
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "NFPA 211 Stove Clearances, Chimney Fire Response & Ash Disposal",
+          "text": "Per NFPA 211, unlisted wood stoves require a minimum 36-inch clearance to unprotected combustible walls and ceilings (18 inches for single-wall connector pipe), while UL-listed EPA stoves follow their riveted data plate. A properly built NFPA 211 ventilated heat shield—24-gauge sheet metal spaced at least 1 inch off the combustible wall on non-combustible spacers with an open air gap at top and bottom—reduces unlisted stove clearance by 66% (down to 12 inches minimum). Extend a non-combustible hearth pad 18 inches in front of the loading door. If a chimney fire erupts (loud roaring sound like a freight train, vibrating pipe, sparks showering roof): call 911 immediately, shut the stove air intake completely to starve oxygen, evacuate the house, and NEVER throw water into a red-hot stove or flue. For routine ash removal, shovel ashes ONLY into a heavy-gauge covered metal ash can, set it outdoors on brick, gravel, or concrete at least 10 feet from buildings and woodpiles, and treat ashes as live for 5 to 7 days—buried embers stay above 600°F for nearly a week."
+        }
+      ]
+    },
+    {
+      "id": "wet-weather-firecraft-emergency-shelters",
+      "heading": "Wet-Weather Firecraft & Emergency Shelters",
+      "lead": "Start dependable fires in freezing Northeast Arkansas rain using standing deadwood, fatwood, and feather sticks, and rig stormproof tarp shelters insulated off wet ground.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Northeast Arkansas winter emergencies rarely feature dry powder snow; they arrive as 33°F–38°F soaking sleet, freezing rain, and saturated clay windstorms—the single deadliest hypothermia window in North America. Wet cotton clothing loses nearly all insulating value and drains body heat rapidly, while soaked ground conducts heat away roughly 25 times faster than still air. Mastering wet-weather firecraft and rapid emergency shelter construction protects a stranded family after a severe earthquake renders a home structurally unsafe or during a winter travel breakdown along Crowley's Ridge."
+        },
+        {
+          "type": "steps",
+          "title": "Wet-Weather Tinder Harvesting & Feather-Stick Ignition Protocol",
+          "items": [
+            "Never gather firewood off the wet forest floor. Harvest standing deadwood—dead branches still attached to standing oaks, hickories, or cedars that snap cleanly with a sharp crack rather than bending silently.",
+            "Locate high-octane natural tinders along Crowley's Ridge: (1) Fatwood—dense, amber, turpentine-scented resin-soaked heartwood inside dead loblolly/shortleaf pine stumps and lower dead limb stubs; scrape fine fuzz with your knife spine and shave thin curls (lights even when damp). (2) Eastern Red Cedar inner bark—peel dry fibrous reddish strips from the sheltered underside of leaning cedars and rub vigorously between palms into a dry bird's-nest bundle.",
+            "Baton wrist-thick dead oak or ash rounds down the center using a fixed-blade full-tang knife (4–5 inch carbon or stainless blade) and a wooden club to expose bone-dry interior heartwood, then split quarters into pencil-lead, pencil, and thumb-thick fuel stacks BEFORE striking a single spark.",
+            "Carve 4 to 6 feather sticks from dry interior splits: lock your knife hand against your knee, pull the wood smoothly upward past the blade at a shallow 15°–20° angle to curl paper-thin attached shavings that catch sparks cleanly and sustain flame for 60–90 seconds.",
+            "Build an insulating base platform of 4 to 6 green or wet split logs laid tightly side-by-side so embers never touch soaked mud or standing water, then erect a small brace stick to lean feather sticks over your tinder nest with ample bottom airflow.",
+            "Carry three independent ignition tiers: (1) Bic or Clipper butane lighter kept inside a warm inner pocket (cold butane loses vapor pressure below 31°F), (2) UCO stormproof waterproof matches in a sealed O-ring tube, and (3) a 3/8-inch x 4-inch ferrocerium rod + sharp 90° spine striker paired with 6–8 cotton balls saturated in petroleum jelly (each burns 3 to 5 minutes in driving wind)."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Emergency Fire Lays & Tarp Shelter Configurations",
+          "headers": ["Setup / Configuration", "Best Conditions", "Key Dimensions & Rigging Notes", "Primary Hazard to Avoid"],
+          "rows": [
+            ["Dakota Fire Hole", "High winds, open terrain, boiling water fast on scarce wood", "Dig 10 in. wide x 12 in. deep main fire pit in firm Crowley's Ridge clay; dig second 6 in. intake hole 12 in. upwind, tunneling 6 in. shaft into pit bottom.", "Do NOT dig in loose Delta sand (walls collapse) or peaty dry roots (underground root fires)."],
+            ["Long-Log Reflector Fire", "Cold calm/moderate nights paired with open lean-to shelter", "Stack 3–4 ft green hardwood reflector wall 18 in. behind fire, positioned 5–6 ft in front of shelter lip to bounce radiant heat inside.", "Watch wind shifts that blow smoke or hot sparks directly into nylon tarp."],
+            ["Tarp A-Frame (10x10 ft)", "Heavy driving rain, sleet, shifting storm winds", "Run taut ridgeline 3.5–4 ft high between two trees; drape tarp centered over line with Prusik toggles, stake corners low at 45°.", "Pitching too high lets windblown rain sweep underneath."],
+            ["Lean-To Windbreak", "Steady wind direction + reflector fire heating", "Tie ridgeline 4.5–5 ft high perpendicular to prevailing NW wind; stake back edge tightly to ground into the wind, fold bottom 12 in. inward as groundsheet.", "Never face open mouth into expected cold-front wind shift."],
+            ["Plow-Point / Diamond", "Rapid 2-minute squall or solo emergency refuge", "Tie one corner of a 10x10 tarp 4.5 ft up a tree trunk, stake opposite corner and two wing corners flush to ground.", "Tight interior space—keep open flame completely outside entrance."]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Rigging a Stormproof Tarp Ridgeline & Ground Bed",
+          "items": [
+            "Inspect overhead canopies BEFORE pitching—ice-loaded or wind-cracked oak and sweetgum limbs ('widowmakers') kill campers silently. Select a leeward mid-slope site on Crowley's Ridge above creek drainage bottoms but below wind-scoured hilltops.",
+            "Anchor 25–30 ft of #36 tarred bank line or 550 paracord to the first tree at chest height using a Bowline or Siberian (Evenk) quick-release hitch.",
+            "Tie a Trucker's Hitch around the far tree and cinch the ridgeline guitar-string tight, locking it with two slipped half-hitches for fast gloved teardown.",
+            "Attach two sliding Prusik loops (using smaller-diameter cord) onto the main ridgeline, pass each loop through the tarp's ridge grommets/tie-outs, and lock with thumb-thick dry hardwood toggles; slide Prusiks outward to pull the tarp ridge drum-tight so rain cannot pool.",
+            "Build ground insulation before dark: lay a reflective emergency blanket or waterproof drop cloth over a 6-to-8-inch compressed mattress of dry oak leaves, pine needles, or cedar boughs (or deploy a closed-cell foam pad rated R-2.0+) beneath sleeping bags."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Northeast Arkansas Timber & Ground Warning",
+          "text": "After an ice storm or tornado in Craighead County, snapped limb hangers stay suspended in tall hardwoods for weeks—never camp under damaged oak, pecan, or sweetgum crowns. In the lowland Delta, avoid ditch banks and sloughs where flash water rises rapidly and water hemlock or cottonmouths shelter in warm seasons. Always clear dry oak leaf litter down to bare mineral soil in a 6-foot radius around any camp fire and drown coals thoroughly ('stir, feel with back of hand, drown again') before leaving."
+        }
+      ]
+    },
+    {
+      "id": "load-bearing-knots-rigging",
+      "heading": "Load-Bearing Knots, Cordage Selection & Emergency Rigging",
+      "lead": "Master seven foundational field knots with exact step-by-step tying procedures, honest strength-retention limits, and failure-mode awareness for tarps, hauling, and storm repairs.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Every knot reduces a rope's breaking strength by 20% to 50% because tight bends concentrate stress on outer fibers. Never load any cordage beyond its Working Load Limit (WLL)—typically 1/5 to 1/10 of rated breaking strength. Stock two complementary utility cords in every household emergency kit: (1) MIL-C-5040H Type III 550 Paracord (550 lb breaking strength, ~55–100 lb WLL, 7 inner nylon yarns useful for fishing line or emergency sewing; note that nylon stretches 15%–30% when wet and requires retensioning), and (2) #36 Tarred Twisted Nylon Bank Line (~340 lb breaking strength, ultra-compact, low stretch, superior knot grip from tar coating, ideal for tarp ridgelines and shelter lashings). For heavy debris dragging, vehicle recovery, or hoisting over 200 lbs, step up to 3/8-inch or 1/2-inch double-braid polyester rope."
+        },
+        {
+          "type": "steps",
+          "title": "Step-by-Step Procedures for the Seven Essential Field Knots",
+          "items": [
+            "1. BOWLINE (Non-Slip Fixed Loop): Form an overhand loop in the standing part with the standing line underneath ('rabbit hole' facing you). Pass the working end UP through the hole, AROUND behind the standing line, and back DOWN through the same hole. Hold the working end and loop together while pulling the standing line tight to dress cleanly. On slick nylon paracord, always tie an overhand stopper knot or Yosemite finish on the tail so vibration cannot shake it loose.",
+            "2. CLOVE HITCH (Fast Post / Pole Anchor): Wrap the working end around the post, cross it diagonally over the standing part to form an 'X', wrap a second full turn around the post on the other side, and tuck the working end directly underneath the diagonal crossover. Pull both ends to snug. Because a Clove Hitch slips under pulsing or rotating tension, ALWAYS lock it with two half-hitches around the standing line for critical loads.",
+            "3. TAUT-LINE HITCH (Adjustable Tarp Guyline Loop): Pass the working end around the tent stake or anchor. Bring the working end forward along the standing line, make TWO full coils inside the loop wrapping back toward the stake, then cross outside over the coils and make ONE final wrap around the standing part on the far side (away from the stake), tucking inside the turn. Dress tight—the hitch slides freely by hand to tension guylines yet grips firmly under steady load.",
+            "4. TRUCKER'S HITCH (3:1 Mechanical-Advantage Cinch): Anchor one end of the rope. Two to three feet back from the far anchor, tie a directional Figure-Eight loop or Alpine Butterfly loop in the standing line (avoid a simple slipknot, which jams solid under heavy haul). Pass the working end around the far tree/tie-down, thread it UP through your mid-line loop, and pull downward toward the anchor to gain roughly 2:1 to 3:1 tension. Pinch the loop intersection with one hand and lock off with two slipped half-hitches.",
+            "5. FIGURE-EIGHT ON A BIGHT (Heavy-Duty Fixed Loop): Fold the rope back on itself to create a generous doubled loop (bight). Take the folded bight over the doubled standing part, wrap it completely behind and around the back, and push the folded tip straight down through the top eye to form a distinct figure-8 shape. Dress every strand parallel with zero twists and pull all four lines firmly—retains ~75%–80% rope strength.",
+            "6. SQUARE / REEF KNOT (Flat Binding Knot ONLY): Cross the right working end over the left and tuck under ('right over left'). Then cross the new left end over the right and tuck under ('left over right'). Both tails must exit flat and parallel along their respective standing lines (if tails stick out perpendicular, you tied a weak Granny Knot). Use strictly for tying bandages, rolling tarps, or cinching equal-diameter non-critical bundles.",
+            "7. TIMBER HITCH (Self-Tightening Log-Hauling Hitch): Pass the working end completely around a storm-downed log or branch. Wrap the working end once around the standing line, then tuck the tail back around itself inside the log loop at least 3 to 5 consecutive spiral twists (never fewer than 3). Pull the standing part tight so the log's own bark traps the twisted collar; add a single forward half-hitch 2–3 feet ahead ('Killick Hitch') to keep the log tracking straight while dragging."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Seven-Knot Field Reference & Failure-Mode Matrix",
+          "headers": ["Knot", "Approx. Strength Retained", "Unties Easily After Heavy Load?", "Primary Application", "Critical Failure Mode"],
+          "rows": [
+            ["Bowline", "65% – 75%", "Yes ('break its back')", "Fixed anchor loops, ridgeline start, hoisting gear", "Can shake loose when unloaded on slick synthetic cord unless backed up with stopper."],
+            ["Clove Hitch", "60% – 70%", "Yes", "Starting/ending lashings, quick post tie-offs", "Slips under slack/tension cycling or smooth metal poles without backup half-hitches."],
+            ["Taut-Line Hitch", "55% – 65%", "Yes (adjustable)", "Tensioning tarp guylines and tent stakes", "Slips on stiff or icy rope; switch to Midshipman's Hitch (awning loop) if paracord creeps."],
+            ["Trucker's Hitch", "65% – 75%", "Yes (with slipped lock)", "Tightening roof tarps, cargo loads, shelter ridgelines", "Friction melts synthetic rope if hauled fast; tie upper loop as Alpine Butterfly, not slipknot."],
+            ["Figure-Eight Loop", "75% – 80%", "Moderate (can jam)", "Heaviest hauling, secure permanent anchor loops", "Harder to untie after shock loading than a Bowline; verify clean parallel dressing."],
+            ["Square (Reef) Knot", "40% – 50%", "Yes (capsizes)", "First-aid cravat bandages, bundling sticks/bedrolls", "NEVER use for load-bearing or joining unequal ropes—capsizes instantly into a fatal slip knot."],
+            ["Timber Hitch", "65% – 70%", "Yes (instant release)", "Dragging storm timber, anchoring thick round beams", "Requires constant tension and >= 3 wraps; slips off smooth debarked poles when slack."]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Protecting Roof Tarps in Post-Tornado & Ice-Storm Winds",
+          "text": "When securing emergency plastic sheeting or 10-mil tarps over roof damage, never tie cordage straight through brass tarp grommets—50 mph gusts rip metal grommets out within minutes. Instead, place a smooth golf-ball-sized pebble or folded cloth wad 6 inches inward from the tarp edge, fold the tarp fabric tightly over it, and cinch a Clove Hitch or Slip Knot directly behind the trapped ball. Anchor guy ropes to heavy furring strips or ground stakes with Trucker's Hitches so stress spreads evenly across the tarp weave."
+        }
+      ]
+    },
+    {
+      "id": "tool-maintenance-soap-household-repair",
+      "heading": "Edge-Tool Maintenance, Wood-Ash Soap & Household Self-Reliance",
+      "lead": "Keep knives, axes, and chainsaws cutting safely at exact bevel angles, boil hardwood-ash lye soap using the egg-float test, and wash and mend heavy garments off-grid.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Dull tools waste scarce calories and cause far more severe lacerations than sharp ones because operators force excessive pressure and lose control when a blunt blade glances off hard Arkansas oak or hickory. Likewise, maintaining basic sanitation and intact work clothing prevents skin infections, trench foot, and cold exposure during multi-week infrastructure failure. Master edge maintenance, homestead soap boiling, and heavy textile repair before supply chains are stressed."
+        },
+        {
+          "type": "table",
+          "title": "Edge-Tool Sharpening Angles, Tools & Service Intervals",
+          "headers": ["Tool Type", "Target Bevel / File Angle", "Primary Sharpening Tools", "Key Verification & Maintenance Spec"],
+          "rows": [
+            ["Field / Utility Knife", "20° – 22° per side (15°–17° kitchen)", "400 / 1000 / 3000-grit whetstone or diamond plate + leather strop", "Color bevel with black Sharpie to verify angle; sharpen until uniform burr forms along full edge, then flip and strop off wire edge."],
+            ["Felling / Chopping Axe", "20° – 25° convex ('apple-seed') grind", "8–10 in. single-cut mill bastard file + dual-grit round axe puck", "Clamp axe securely, wear leather gloves, file INTO the edge; convex cheeks prevent chipping in dense dry hickory."],
+            ["Splitting Maul", "35° – 40° obtuse wedge", "Mill bastard file + coarse stone", "Needs a smooth, nick-free wedge—not razor thin—so it bursts wood fibers apart instead of sticking deep in the log."],
+            ["Chainsaw Chain (Cross-Cut)", "30° top-plate angle; 0.025 in. raker depth", "Round file matching pitch (5/32\" for 3/8 LP; 3/16\" for .325\"; 7/32\" for 3/8\" std) + flat raker file", "Hold 20% of round file diameter above top plate; 3–5 smooth forward-only strokes per cutter; check rakers every 2–3 filings; flip guide bar every 5–10 fuel tanks."]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Handle Preservation & Boiled Linseed Oil Spontaneous Combustion Risk",
+          "text": "Preserve hickory axe, maul, and shovel handles with raw or boiled linseed oil (BLO) rubbed in warm once a season—never varnish or lacquer wooden handles, which raises painful blisters in prolonged work. CRITICAL FIRE WARNING: rags soaked in boiled linseed oil generate exothermic heat as they oxidize and can spontaneously ignite inside a trash can or workshop corner. Spread oily rags completely flat outdoors on concrete or gravel until bone-dry and stiff, or submerge them in a lidded metal can of water."
+        },
+        {
+          "type": "steps",
+          "title": "Making Traditional Hardwood-Ash Lye Soap (Hot-Process Method)",
+          "items": [
+            "Collect clean, pale-gray ashes strictly from burned hardwoods (oak, hickory, ash, pecan)—never pine, painted/treated lumber, or trash. Build an ash hopper or 5-gallon leaching bucket with bottom drainage holes lined with 2 inches of clean gravel, a layer of dry straw, and a clean cotton cloth.",
+            "Pack hardwood ashes firmly into the hopper, forming a shallow depression on top. Slowly pour soft RAINWATER (hard well minerals ruin lye strength) over the ashes until dark amber, slippery potassium hydroxide (KOH) lye water begins dripping from the bottom into a wooden, glass, or heavy HDPE catch vessel. NEVER let lye touch aluminum—it reacts violently and emits explosive hydrogen gas.",
+            "Perform the Egg Float Test: gently lower a fresh, room-temperature egg (or peeled golf-ball-sized raw potato) into the lye water. Correct soap-making strength (~1.06–1.08 specific gravity) floats the egg with a quarter- to half-dollar-sized circle exposed above the surface. If it sinks, re-pour the liquid through fresh ashes or boil it down in an iron or stainless pot; if it bobs high out of the liquid, dilute cautiously with rainwater.",
+            "Render clean, salt-free animal fat (pork lard or beef tallow) by simmering scraps with water, straining through cloth, chilling, and scraping impurities off the bottom of the solid fat cake.",
+            "Put on chemical-splash goggles, long sleeves, and heavy rubber gloves; work outdoors over a controlled fire using ONLY cast-iron, stainless steel, or unchipped enamel pots. Melt 2 pounds of clean rendered fat per 1 gallon of egg-tested lye water (approx. 110°F–130°F). Slowly pour the LYE INTO THE FAT (never fat into lye) while stirring continuously with a dedicated hardwood paddle.",
+            "Simmer gently and stir steadily for 1 to 3 hours until the separated oily mixture saponifies into a thick, glossy, honey-to-porridge consistency ('trace') that coats the wooden paddle cleanly. Natural wood-ash potassium soap cures as a soft paste/gel ideal for laundry and scrubbing; to convert it into firmer sodium-based bars, stir in 1 cup of non-iodized salt per gallon near the end of the boil ('salting out'), skim off the firmer soap curds once cooled, press into cloth-lined wooden molds, slice at 24–48 hours, and cure 2 to 4 weeks in dry moving air."
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Off-Grid Laundry & Heavy Fabric Mending Procedures",
+          "items": [
+            "Bucket-and-plunger washing system: dedicate two 5-gallon buckets (Wash and Rinse) and one clean toilet plunger drilled with six 1/2-inch holes around the rubber dome to create hydraulic suction. Dissolve 2 tablespoons finely grated lye/laundry bar soap + 1 tablespoon washing soda (sodium carbonate) in 3 gallons of warm water (100°F–120°F), soak heavily soiled work clothes 20 minutes, then plunge vigorously 50–60 strokes.",
+            "Transfer garments to the clean Rinse bucket (add 1/4 cup white vinegar to strip alkaline soap residue from wool or sensitive skin), plunge 30 strokes, hand-wring tightly (or roll in a dry towel and step across it), and hang outdoors in direct sunlight—solar UV rays provide free natural disinfection. In freezing weather, hang indoors near—never directly over—wood stove radiant heat with slight cross-ventilation to prevent indoor mold.",
+            "Stock a heavy-duty household repair roll: #10–#18 canvas/sail needles, heavy steel brass thimble, waxed #69 bonded nylon thread (for tarps, packs, work trousers) + heavy cotton/linen thread, sewing awl (Speedy Stitcher) for leather boots and belts, sharp seam ripper, denim/canvas patch scraps, safety pins, and spare buttons.",
+            "Mend tears early before they propagate: square off ragged edges, cut a matching-weight patch 1 inch larger on every side, fold raw edges under 1/4 inch, and secure with a tight BACKSTITCH (advance needle forward underneath, enter half a stitch backward on top—creates an unbroken overlapping chain nearly as strong as a lockstitch sewing machine). Finish frayed hems with dense overcast WHIPSTITCHING, and lock-stitch torn boot seams or heavy tarps using a waxed sewing awl."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "National Renewable Energy Laboratory (NREL) PVWatts Calculator & NSRDB Solar Resource Data for Jonesboro, AR (35.84°N, 90.70°W) — https://pvwatts.nrel.gov/",
+    "U.S. Consumer Product Safety Commission (CPSC), Portable Generator Safety & Carbon Monoxide Fact Sheets (UL 2201 / PGMA G300) — https://www.cpsc.gov/Safety-Education/Safety-Centers/Portable-Generator-Safety-Information-Center",
+    "USDA Food Safety and Inspection Service (FSIS) & CDC, Keeping Food Safe During an Emergency Power Outage — https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage",
+    "NOAA National Weather Service Memphis / NOAA Weather Radio WXJ51 (162.550 MHz) & Specific Area Message Encoding (SAME) County Codes — https://www.weather.gov/nwr/",
+    "Federal Communications Commission (FCC), 47 CFR Part 95 Subpart B (FRS) & Subpart E (GMRS) Channel & Power Allocations — https://www.fcc.gov/wireless/bureau-divisions/mobility-division/general-mobile-radio-service-gmrs",
+    "Jonesboro Amateur Radio Club (W5JBR), Northeast Arkansas Radio Club (K5NEA), and Craighead County Skywarn (N5MOT) Verified Local Repeater Directory",
+    "University of Arkansas System Division of Agriculture Cooperative Extension Service, FSA-1091: Basics of Heating with Firewood & USDA Forest Service Wood Heating BTU Data — https://www.uaex.uada.edu/",
+    "National Fire Protection Association (NFPA) 211: Standard for Chimneys, Fireplaces, Vents, and Solid Fuel-Burning Appliances — https://www.nfpa.org/",
+    "U.S. Army Field Manual FM 21-76 (Survival) & U.S. Forest Service Axe/Saw Maintenance Guides",
+    "The Foxfire Book (Traditional Wood-Ash Lye Soap, Homestead Craft & Self-Reliance)"
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "id": "scripture-stewardship",
+  "number": "01",
+  "title": "Biblical Foundations of Wise Stewardship & Household Leadership",
+  "subtitle": "Governing a Northeast Arkansas household in faith, order, rationing discipline, and Christian mutual aid through prolonged grid-down crisis",
+  "summary": "This volume anchors the entire Crowley's Ridge Field Manual in verified King James Bible (Pure Cambridge Edition) stewardship doctrine and disciplined household governance. It equips parents in Jonesboro and Craighead County with repeatable daily crisis rhythms, age-specific child leadership for school-age and preschool children, quantitative food and fuel accounting, local church mutual-aid protocols, Sabbath morale routines, and an offline vital documents and mapping binder.",
+  "scripture": [
+    {
+      "ref": "1 Timothy 5:8",
+      "text": "But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.",
+      "application": "Household provision is an ordinary Christian duty rather than optional hobbyism; maintaining water, food, heat, and medical reserves for your immediate family is direct obedience to the faith."
+    },
+    {
+      "ref": "Proverbs 22:3",
+      "text": "A prudent [man] foreseeth the evil, and hideth himself: but the simple pass on, and are punished.",
+      "application": "Foreseeing documented regional hazards—New Madrid earthquakes, multi-week Northeast Arkansas ice storms, and supply-chain breaks—and staging quiet shelter reserves before trouble arrives is biblical prudence."
+    },
+    {
+      "ref": "Proverbs 6:6-8",
+      "text": "Go to the ant, thou sluggard; consider her ways, and be wise: Which having no guide, overseer, or ruler, Provideth her meat in the summer, [and] gathereth her food in the harvest.",
+      "application": "Self-directed, seasonal preparation during calm months removes dependence on emergency relief convoys when roads across Craighead County are blocked or bridges fail."
+    },
+    {
+      "ref": "Proverbs 21:20",
+      "text": "[There is] treasure to be desired and oil in the dwelling of the wise; but a foolish man spendeth it up.",
+      "application": "Maintaining calorie-dense staples, lamp and cooking oils, fuel stabilizers, and cash reserves at home distinguishes disciplined stewardship from just-in-time consumption."
+    },
+    {
+      "ref": "2 Timothy 1:7",
+      "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+      "application": "Preparation must never be driven by dread or bunker panic; Christian leadership governs the home with sober judgment, quiet strength, and visible affection toward spouse, children, and neighbors."
+    },
+    {
+      "ref": "Proverbs 21:31",
+      "text": "The horse [is] prepared against the day of battle: but safety [is] of the LORD.",
+      "application": "Do every practical task thoroughly—sanitize water drums, service generators, map routes—while resting your heart completely in God's sovereignty rather than trusting gear alone."
+    },
+    {
+      "ref": "Psalm 46:1",
+      "text": "<<To the chief Musician for the sons of Korah, A Song upon Alamoth.>> God [is] our refuge and strength, a very present help in trouble.",
+      "application": "When shaking hits, grids drop, or storms roar across Crowley's Ridge, the family's first anchor is the nearness of God, grounding every subsequent practical action."
+    },
+    {
+      "ref": "Psalm 127:1",
+      "text": "<<A Song of degrees for Solomon.>> Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh [but] in vain.",
+      "application": "Security protocols, perimeter checks, and storm shelters are subordinate means under God's keeping; prayerful dependence prevents both reckless passivity and prideful self-sufficiency."
+    },
+    {
+      "ref": "Psalm 127:2",
+      "text": "[It is] vain for you to rise up early, to sit up late, to eat the bread of sorrows: [for] so he giveth his beloved sleep.",
+      "application": "Chronic sleep deprivation destroys adult judgment within a week of a blackout; enforcing disciplined rest and night-watch rotation honors God's design and protects decision quality."
+    },
+    {
+      "ref": "Proverbs 12:27",
+      "text": "The slothful [man] roasteth not that which he took in hunting: but the substance of a diligent man [is] precious.",
+      "application": "Preventing spoilage during the first 48 hours of an outage—preserving thawing freezer meat, rotating oldest cans first, and eliminating plate waste—is essential household stewardship."
+    },
+    {
+      "ref": "Proverbs 27:23",
+      "text": "Be thou diligent to know the state of thy flocks, [and] look well to thy herds.",
+      "application": "Know exact counts of potable gallons, kilocalories, fuel cans, medications, and battery states of charge on paper; guesswork turns manageable shortages into emergencies."
+    },
+    {
+      "ref": "Genesis 41:34-36",
+      "text": "Let Pharaoh do [this], and let him appoint officers over the land, and take up the fifth part of the land of Egypt in the seven plenteous years. And let them gather all the food of those good years that come, and lay up corn under the hand of Pharaoh, and let them keep food in the cities. And that food shall be for store to the land against the seven years of famine, which shall be in the land of Egypt; that the land perish not through the famine.",
+      "application": "Joseph's 20% surplus discipline models systematic storage in years of plenty paired with strict central accounting and rationing once scarcity begins."
+    },
+    {
+      "ref": "Proverbs 24:3-4",
+      "text": "Through wisdom is an house builded; and by understanding it is established: And by knowledge shall the chambers be filled with all precious and pleasant riches.",
+      "application": "Written household binders, tested procedures, and practiced family skills turn raw supplies into a resilient, orderly home."
+    },
+    {
+      "ref": "Luke 14:28",
+      "text": "For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have [sufficient] to finish [it]?",
+      "application": "Calculate real household burn rates in calories, gallons, and fuel hours before a crisis starts—and budget preparedness gradually without taking on consumer debt."
+    },
+    {
+      "ref": "Deuteronomy 6:6-7",
+      "text": "And these words, which I command thee this day, shall be in thine heart: And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.",
+      "application": "Anchor a disrupted household with predictable morning and evening Scripture reading and calm conversation woven naturally into daily chores."
+    },
+    {
+      "ref": "Proverbs 15:1",
+      "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+      "application": "Tight winter quarters, cold rooms, and fatigue amplify friction; enforcing low-voice speech and immediate de-escalation prevents family morale from fracturing."
+    },
+    {
+      "ref": "Proverbs 16:32",
+      "text": "[He that is] slow to anger [is] better than the mighty; and he that ruleth his spirit than he that taketh a city.",
+      "application": "Emotional self-government by parents sets the entire psychological ceiling of the home; children mirror parental steadiness far more than parental lectures."
+    },
+    {
+      "ref": "Galatians 6:2",
+      "text": "Bear ye one another’s burdens, and so fulfil the law of Christ.",
+      "application": "Christian preparedness builds margin to check on elderly shut-ins, clear downed limbs for widows, and share practical labor across Craighead County."
+    },
+    {
+      "ref": "Galatians 6:10",
+      "text": "As we have therefore opportunity, let us do good unto all [men], especially unto them who are of the household of faith.",
+      "application": "Prioritize organized care for local church members—especially medically fragile seniors—while extending wise, sustainable help to immediate neighbors."
+    },
+    {
+      "ref": "Ecclesiastes 4:9-10",
+      "text": "Two [are] better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him [that is] alone when he falleth; for [he hath] not another to help him up.",
+      "application": "Lone-wolf isolation fails the moment one adult suffers illness or injury; pre-arranged mutual aid with trusted church families multiplies survival resilience."
+    },
+    {
+      "ref": "Nehemiah 4:9",
+      "text": "Nevertheless we made our prayer unto our God, and set a watch against them day and night, because of them.",
+      "application": "Prayer and practical watchfulness belong together: commit the household to God while maintaining discreet perimeter awareness and controlled distribution of charity."
+    },
+    {
+      "ref": "Psalm 4:8",
+      "text": "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+      "application": "Close every crisis evening with settled trust so both adults and children can actually sleep rather than spiraling through anxious worst-case scenarios."
+    },
+    {
+      "ref": "Philippians 4:6-7",
+      "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+      "application": "Convert every concrete worry—water supply, heating fuel, unanswered phone calls—into explicit family prayer paired with thanksgiving for present mercies."
+    },
+    {
+      "ref": "Isaiah 26:3",
+      "text": "Thou wilt keep [him] in perfect peace, [whose] mind [is] stayed [on thee]: because he trusteth in thee.",
+      "application": "Fix the household's attention on God's faithfulness rather than endless radio rumors or speculation about how long utilities will remain out."
+    },
+    {
+      "ref": "1 Corinthians 14:40",
+      "text": "Let all things be done decently and in order.",
+      "application": "Orderly schedules, labeled storage bins, clean sanitation zones, and written checklists protect health and sanity when modern conveniences disappear."
+    },
+    {
+      "ref": "James 1:5",
+      "text": "If any of you lack wisdom, let him ask of God, that giveth to all [men] liberally, and upbraideth not; and it shall be given him.",
+      "application": "Before making high-stakes decisions—such as evacuating damaged structures or reallocating scarce fuel—pause for brief prayer and disciplined review of the facts."
+    }
+  ],
+  "sections": [
+    {
+      "id": "biblical-stewardship-not-fear",
+      "heading": "1. Why Preparation Is Biblical Stewardship, Not Fear",
+      "lead": "Preparing a household for regional catastrophe is quiet, debt-free obedience to Christian duty—never anxiety-driven hoarding or prideful self-reliance.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Scripture draws a sharp line between sinful fear and sober foresight. God commands believers to reject a spirit of fear (2 Timothy 1:7) and to recognize that all true safety and protection belong ultimately to the LORD (Psalm 46:1; Psalm 127:1; Proverbs 21:31). At the same time, the Bible treats household provision and seasonal preparation as baseline faithfulness. Providing for one's own house is explicitly bound to Christian confession (1 Timothy 5:8), foreseeing approaching evil and taking shelter is the mark of prudence (Proverbs 22:3), and gathering food during harvest without waiting for an external overseer is held up as wisdom even in creation (Proverbs 6:6-8; Proverbs 21:20). Storing water, calories, warm bedding, and cash in Northeast Arkansas does not compete with trusting God; it is the ordinary means through which a Christian family obeys God's command to care for dependents and avoid becoming a preventable burden on neighbors during a disaster."
+        },
+        {
+          "type": "prose",
+          "text": "In Craighead County and along Crowley's Ridge, regional vulnerability is not hypothetical theory—it is documented geology and recent local history. The U.S. Geological Survey (USGS) estimates a 25% to 40% probability of a magnitude 6.0 to 7.0+ earthquake in the New Madrid Seismic Zone (NMSZ) within any 50-year window, and a 7% to 10% probability of a repeat 1811–1812-scale magnitude 7.5 to 8.0 sequence. Because thick, unconsolidated Mississippi Embayment sands and silts amplify shaking and liquefy rapidly, bridges and highway approaches across the Cache River, St. Francis River, and Delta drainage ditches face severe lateral spreading and span unseating. Even without an earthquake, the January 26–28, 2009 ice storm laid 1 to 2 inches of ice across northern and northeastern Arkansas, knocking out 300,000 to 450,000 utility customers and leaving rural pockets of Craighead County without electricity for 2 to 3 weeks. Preparing calmly for a 30-to-90-day regional supply disruption is simply counting the cost honestly (Luke 14:28)."
+        },
+        {
+          "type": "table",
+          "title": "Biblical Stewardship vs. Fear-Driven Survivalism — Operational Diagnostic",
+          "headers": ["Dimension", "Biblical Stewardship Posture", "Fear-Driven Survivalism (Failure Mode)", "Corrective Field Rule"],
+          "rows": [
+            ["Spiritual Anchor", "Trusts God's sovereignty while working diligently (Proverbs 21:31; Psalm 127:1)", "Trusts bunker inventory alone; spirals into panic when any item breaks", "Begin every major build or purchase with prayer and thanksgiving"],
+            ["Financial Discipline", "Debt-free, gradual 5%–10% grocery-budget buffer (Luke 14:28; Genesis 41:34-36)", "Maxes credit cards on gimmicky tactical kits and low-calorie 'buckets'", "Zero debt for prep gear; buy staple bulk food, water jugs, and basic tools first"],
+            ["Home Atmosphere", "Calm, warm, orderly home where kids feel secure (2 Timothy 1:7)", "Doomsday news on loop; anxious talk about collapse in front of children", "Ban crisis news from living spaces; frame skills as normal family capability"],
+            ["Community Posture", "Quiet core reserves plus a 10%–15% charity margin for church and elderly (Galatians 6:10)", "Hostile 'lone wolf' isolation or boastful broadcasting of gear online", "Keep inventory private; build real church and neighbor relationships now"],
+            ["Supply Rotation", "Stores what the family actually eats; FIFO rotation prevents waste (Proverbs 12:27)", "Buys unfamiliar 25-year rations that rot unused or upset children's stomachs", "Eat from your working pantry weekly; test every tool and stove twice a year"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The 5-Tier Household Stewardship Build Sequence (Zero-Debt Order)",
+          "items": [
+            "Tier 1 — Spiritual Order, Information & Documents (Weeks 1–2): Place a physical KJV Bible, hymnal, battery NOAA weather radio tuned to WXJ51 (162.550 MHz, Craighead SAME 005031), vital documents binder, small-bill cash reserve, and ARDOT/USGS paper maps in one grab-ready waterproof container.",
+            "Tier 2 — Water & Sanitation Security (Weeks 3–4): Stage at least 14 gallons per person (56+ gallons for a family of 4) in food-grade HDPE containers, fresh unscented 6% or 8.25% sodium hypochlorite bleach, a gravity ceramic/carbon filter, and a two-bucket emergency sanitation setup.",
+            "Tier 3 — Thermal Shelter, Heat & Light (Month 2): Verify non-electric winter heat options (safe indoor-rated backup or wood heat with battery CO alarms on every level), layered wool/synthetic bedding, an indoor room-tent kit for ice storms, and rechargeable/kerosene lantern lighting.",
+            "Tier 4 — Working Pantry & Deep Staples (Months 3–6): Expand normal household groceries to 30 days of familiar foods, then build 90+ days of calorie-verified bulk staples (white rice, dry beans, oats, cooking oil, salt, canned proteins) rotated FIFO and logged on paper.",
+            "Tier 5 — Medical Margin, Skills & Church Mutual Aid (Months 6–12): Assemble trauma and OTC medical kits, learn pressure canning and basic small-engine repair, plant a Zone 7b/8a garden on Crowley's Ridge or backyard beds, and quietly map elderly church check-in routes."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Craighead County Historical Planning Baseline",
+          "text": "Do not plan only for a 72-hour thunderstorm outage. In January 2009, heavy freezing rain snapped tens of thousands of poles across northern Arkansas; while Jonesboro City Water & Light restored core urban circuits incrementally, rural Craighead Electric Cooperative lines and surrounding communities endured 14 to 21+ days without power, frozen water pumps, and blocked county roads. A major New Madrid earthquake would compound power loss with broken natural gas mains, ruptured water distribution lines, and impassable Delta bridges for months."
+        }
+      ]
+    },
+    {
+      "id": "calm-leadership-decision-rhythm",
+      "heading": "2. Calm Household Leadership & Decision Rhythm Under Prolonged Crisis",
+      "lead": "Structure replaces dread: a written 24-hour household schedule, private adult briefings, and age-appropriate helper duties shield a 4-year-old from panic while giving a 10-year-old steady purpose.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "When electricity, schools, cell towers, and normal work vanish simultaneously, the greatest immediate threat to a household is psychological drift and parental reactivity. American Academy of Pediatrics (AAP) and National Child Traumatic Stress Network (NCTSN) disaster guidelines establish a consistent clinical principle: children gauge danger primarily by watching their parents' faces, voices, and routines. Ruling one's own spirit (Proverbs 16:32) and conducting household affairs decently and in order (1 Corinthians 14:40) are therefore active protective interventions. Within 6 hours of any prolonged outage, adults should transition the home from ad-hoc scrambling to a visible, posted daily rhythm written on a clipboard or chalkboard."
+        },
+        {
+          "type": "prose",
+          "text": "Shielding young children does not mean lying to them; it means filtering information by developmental capacity. A 4-year-old cannot distinguish distant radio reports from danger outside the bedroom window and can interpret fearful adult voices as abandonment. Per AAP and NCTSN guidance, preschoolers require zero exposure to graphic disaster chatter or live emergency scanners, strict preservation of meal, nap, and bedtime rituals, extra physical reassurance (hugs, lap reading, predictable safe play corners), and brief, cheerful helper tasks lasting 2 to 5 minutes. By contrast, a 10-year-old understands real-world consequences, may silently absorb rumors or irrational self-blame, and thrives when given honest, factual updates alongside genuine household responsibility that matters to the family's daily operation."
+        },
+        {
+          "type": "table",
+          "title": "24-Hour Grid-Down Household Operating Rhythm (Standard Day)",
+          "headers": ["Time Block", "Adults (Joint Command)", "10-Year-Old Role", "4-Year-Old Rhythm"],
+          "rows": [
+            ["0530–0630", "Quiet adult check-in; monitor WXJ51 & 0600 FRS Ch. 3 check; inspect heat, water, perimeter", "Sleep until 0630 unless on light helper morning", "Uninterrupted sleep"],
+            ["0630–0730", "Boil/prep breakfast; log water & fuel draw; lead 10-min morning Scripture & prayer (Deut 6:7)", "Set table; record indoor/outdoor temp & WXJ51 forecast on clipboard", "Dress, wash hands at basin, carry napkins/spoons, eat familiar breakfast"],
+            ["0800–1130", "Primary labor block (water hauling, wood/fuel work, cooking prep, garden, neighbor check)", "90-min structured reading/math + 60-min practical chore (kindling, battery/solar station)", "Supervised quiet play, coloring, 3-min 'big helper' errands, 30-min bundled outdoor air"],
+            ["1200–1330", "Simple cold/reheated lunch; 1200 radio check; 45-min mandatory rest or low-energy chores", "Lunch cleanup; read picture book aloud to 4-year-old before nap", "Familiar lunch + consistent 60–90 min nap or quiet rest on cot/bed"],
+            ["1330–1630", "Secondary chores (laundry wash, food preservation, equipment maintenance, church aid)", "Pantry tally check with parent; outdoor active play or practical craft (knots, whittling)", "Afternoon snack, guided play (steer disaster play toward safety), craft or story time"],
+            ["1700–1830", "Cook hot main dinner before dusk; wash dishes with heated gray-water plan; secure yard", "Close curtains/insulate windows; stage lanterns and headlamps at charging/staging table", "Help sort safe kitchen items; wash up; eat hot family dinner together"],
+            ["1900–2030", "25-min lantern-light family worship & read-aloud; calm bedtime routine for children", "Read assigned Psalm verse aloud; evening brush/wash; quiet reading until 2030", "Consistent bath/wipe-down, prayers, lullaby/hymn, lights out by 2000"],
+            ["2030–2130", "15-min Adult Command Council (private, out of earshot); set night-watch/stove rotation; sleep by 2130", "Asleep", "Asleep"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Age-Specific Crisis Roles, Communication Rules & Stress Watch-Signs",
+          "headers": ["Household Member", "Operational Duties", "Safe Communication Standard", "Stress Warning Signs & Intervention"],
+          "rows": [
+            ["Adults (Parents)", "Security, water/heat/medical control, rationing math, radio comms, external aid decisions", "Hold hard risk/shortfall debates privately at 0530 or 2045; speak calmly in front of kids", "Snapping, tunnel vision, skipping sleep -> Mandate 10-min cool-off + 6-hr protected sleep shift"],
+            ["10-Year-Old (School-Age)", "Weather/radio logbook, solar/battery charging rotation, pantry count assistant, kindling, sibling reading buddy", "Give clear, factual 2-sentence answers; correct rumors; explicitly affirm 'This storm/quake is not your fault'", "Nightmares, irritability, hyper-focus on disaster details -> Brief honest talk, then pivot to concrete duty & bedtime calm"],
+            ["4-Year-Old (Preschool)", "Napkin/spoon carrier, bean/sock sorter, clothespin hander, flashlight holder, herb waterer (2–5 min bursts)", "Simple, reassuring truth ('Power is resting; our lanterns keep us cozy and safe'); zero news/scanner exposure", "Thumb-sucking, bedwetting, clinginess, repeating scary play -> Extra hugs, zero scolding, guide play to 'strong safe house'"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "The 15-Minute Evening Adult Command Council (Private, 2045 Daily)",
+          "items": [
+            "Move out of earshot of sleeping children (porch, hallway, or closed kitchen) with a dim red or low-lumen lantern and the household logbook.",
+            "Open with a 30-second prayer asking God for wisdom and peace (James 1:5; Philippians 4:6-7).",
+            "Audit 4 fixed numbers in order: (1) Health & Morale check of every person (fever, hydration, sleep, child stress), (2) Water & Fuel exact remaining days of supply, (3) Calorie & Perishable draw for tomorrow's menu, (4) External intelligence from WXJ51, local ARES repeaters, and neighbor contacts.",
+            "Select exactly 3 non-negotiable priority tasks for tomorrow morning before noon so neither adult wakes up guessing.",
+            "Confirm overnight stove/heater safety, battery CO alarm green indicators, door/window locks, and night-watch shift handoff times, then close the notebook and go to sleep (Psalm 4:8)."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Never Run Emergency Scanners or Disaster News in the Living Room",
+          "text": "Playing live police/fire scanner traffic, distressed HAM radio nets, or repetitive TV/radio storm updates where a 4-year-old or 10-year-old can hear them convinces young minds that the catastrophe is actively worsening right outside the door. Always use headphones or step into a closed room/porch for NOAA WXJ51, W5JBR/N5MOT amateur repeater checks, and FRS Channel 3 traffic, then deliver a calm, plain-language summary to the family."
+        }
+      ]
+    },
+    {
+      "id": "rationing-inventory-accounting",
+      "heading": "3. Rationing Discipline, Inventory Accounting & Avoiding Waste",
+      "lead": "Count kilocalories, gallons, and fuel hours on paper from Hour 1—protecting children's full nutritional needs while preventing the 48-hour spoilage losses that sink unprepared homes.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Joseph's stewardship in Egypt succeeded because he paired 20% accumulation during seven abundant years with centralized, measured distribution when famine struck (Genesis 41:34-36). Without written accounting, families repeat two fatal errors during prolonged outages: first, they waste perishable meats and dairy during Days 1–3 by opening refrigerator doors repeatedly or failing to preserve thawing freezer stock (Proverbs 12:27); second, they graze casually through easy snacks and canned goods during Week 1 without knowing how many days of calories remain (Proverbs 27:23). Commercial 'emergency buckets' frequently mislead families by advertising '120 servings' that deliver barely 1,100 to 1,200 kcal per day—starvation rations for an adult hauling water or clearing ice-storm timber."
+        },
+        {
+          "type": "prose",
+          "text": "Calibrate rationing strictly to USDA Dietary Guidelines and Sphere Humanitarian benchmarks, never arbitrary serving counts. Sphere standards establish 2,100 kcal/person/day as a population average with at least 10% energy from protein and 17%–20% from fats. For a real household of four (two adults, a 10-year-old, and a 4-year-old), active grid-down work requires roughly 7,400 to 8,400 kcal/day total: 2,400–2,800 kcal for an active adult man, 2,000–2,200 kcal for an active adult woman (+300–500 kcal if pregnant or nursing), 1,600–2,000 kcal for a 10-year-old, and 1,200–1,400 kcal for a 4-year-old. One rule is absolute across pediatric and humanitarian doctrine: NEVER place children, toddlers, or pregnant/nursing mothers on caloric restriction. If reserves tighten, adults absorb a temporary 10%–15% intake reduction and slow physical exertion first while children continue receiving full growth calories and familiar textures."
+        },
+        {
+          "type": "table",
+          "title": "Daily Ration & Burn-Rate Baseline — Family of 4 (2 Adults, 10yo, 4yo)",
+          "headers": ["Resource", "Active Work Target", "Quiet Conservation Floor", "30-Day Requirement (Active)", "Rationing & Priority Rule"],
+          "rows": [
+            ["Potable Water (Drink/Cook)", "6.0 gal/day (1.5 gal/person)", "4.0 gal/day (1.0 gal/person min)", "180 gal (min 120 gal)", "Never ration drinking water; increase to 2.0+ gal/person in Delta summer heat (>90°F)"],
+            ["Adult Male Calories", "2,400–2,800 kcal/day", "2,000 kcal/day", "72,000–84,000 kcal", "First to absorb mild 10%–15% reduction if supply tightens; reduce heavy labor to match"],
+            ["Adult Female Calories", "2,000–2,200 kcal/day", "1,650–1,800 kcal/day", "60,000–66,000 kcal", "Add +300–500 kcal/day if pregnant or nursing—exempt from all rationing"],
+            ["10-Year-Old Calories", "1,600–2,000 kcal/day", "1,600 kcal/day (no cut)", "48,000–60,000 kcal", "Never ration; pair complex carbs with protein/fat to prevent afternoon crashes"],
+            ["4-Year-Old Calories", "1,200–1,400 kcal/day", "1,200 kcal/day (no cut)", "36,000–42,000 kcal", "Never ration; serve 3 small meals + 2 familiar snacks (oats, applesauce, peanut butter)"],
+            ["Household Total Energy", "7,200–8,400 kcal/day", "6,450–6,800 kcal/day", "216,000–252,000 kcal", "Staple math: Rice 1,650, Dry Beans 1,500, Oats 1,700, Oil 4,000 kcal/lb"],
+            ["Fat & Protein Floor", "170g protein / 160g fat", "145g protein / 130g fat", "5.1 kg protein / 4.8 kg fat", "Pure starch causes 'appetite fatigue' and edema; include oils, peanut butter, canned meats"],
+            ["Cooking Fuel (Propane)", "0.35–0.50 lb/day (1–2 hot meals)", "0.20–0.30 lb/day (thermos/retained heat)", "10.5–15 lb (one 20-lb tank = 40+ days)", "Pre-soak beans 12 hrs; use pressure cooker or insulated haybox to cut fuel use 60%–70%"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Zero-Waste Outage Consumption Order & Spoilage Prevention Matrix",
+          "headers": ["Outage Window", "Priority Food Tier", "USDA FSIS Safety Threshold", "Anti-Waste Action Protocol"],
+          "rows": [
+            ["Hours 0–4", "Refrigerator perishables (milk, meat, leftovers)", "Unopened fridge holds <=40°F for ~4 hours", "Post outage timestamp on door; open only once to consolidate perishables into iced cooler"],
+            ["Hours 4–48", "Freezer stock (meats, broth, veggies)", "Half-full freezer ~24 hrs; full freezer ~48 hrs unopened", "In winter (<32°F), stage frozen goods in pest-proof outdoor cooler; otherwise cook, pressure-can, or salt-cure before internal temp exceeds 40°F for >2 hrs (>1 hr if >90°F)"],
+            ["Days 3–14", "Fresh produce, eggs, opened condiments, short-date cans", "Discard any perishable held >40°F for 2+ hours; never taste-test suspect meat", "Cook daily menus from oldest items first; turn bruised fruit into stewed oats; save clean vegetable scraps and bones for soup stock"],
+            ["Day 15+", "Dry bulk staples (rice, beans, oats) + canned proteins + garden", "Check Mylar/buckets for moisture, webbing, or rancid oil odor before scooping", "Measure dry portions by weight/cup BEFORE cooking (e.g., 1/2 cup dry rice per adult) so zero cooked pot-food spoils overnight without refrigeration"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Setting Up the 3-Column Paper Pantry Ledger & FIFO Rotation",
+          "items": [
+            "Label every shelf item with permanent marker on the lid or front face in MM/YY format when purchased, and load new cans behind older cans (First-In, First-Out).",
+            "Hang a laminated 3-column clipboard sheet inside the pantry door with columns for Item & Total kcal, Opening Balance, and Daily Tally Marks.",
+            "Every evening at 1730, tally exact cans opened, cups of dry grain scooped, potable gallons poured, and propane/fuel hours burned.",
+            "Every Sunday evening during the Adult Command Council, compute Remaining Days of Supply using the exact formula: Remaining Total kcal / 7,600 kcal (or current household daily burn). Repeat for water (Remaining Gallons / 6.0) and fuel.",
+            "Trigger an immediate menu review—switching to retained-heat cooking, denser fat integration, or pre-planned replenishment—whenever any critical reserve crosses 50% depletion."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "danger",
+          "title": "Zero-Waste Never Means Eating Spoiled Food",
+          "text": "Acute gastroenteritis during a grid-down outage rapidly dehydrates a 4-year-old and incapacitates adult caregivers when clinics are closed. Discard any refrigerated meat, dairy, eggs, or cooked leftovers held above 40°F for more than 2 hours (or 1 hour when ambient temperature exceeds 90°F), and discard any bulging, leaking, rusted-seam, or spurting home-canned or commercial jars immediately without tasting."
+        }
+      ]
+    },
+    {
+      "id": "neighborliness-church-mutual-aid",
+      "heading": "4. Neighborliness, Local Church Body & Mutual Aid in Craighead County",
+      "lead": "Balance Christian generosity toward the local church and elderly neighbors with prudent household discretion—praying earnestly, setting a quiet watch, and building trust before trouble arrives.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "The New Testament leaves no room for a selfish bunker mentality. Believers are commanded to bear one another's burdens (Galatians 6:2) and to do good to all men, with explicit priority toward the household of faith (Galatians 6:10). Pragmatically, Ecclesiastes 4:9-10 exposes the fatal flaw of solo survivalism: if the sole chainsaw operator injures a leg, or both parents catch severe influenza during a three-week ice blackout, an isolated family collapses. At the same time, Nehemiah 4:9 demonstrates that Christian charity is never naive—Nehemiah's builders prayed to God and set a disciplined watch day and night. Protecting the core reserves needed to keep your own children alive (1 Timothy 5:8) while proactively blessing church family and nearby neighbors requires deliberate concentric planning."
+        },
+        {
+          "type": "prose",
+          "text": "Before a disaster hits Northeast Arkansas, map a quiet local care roster through your church fellowship across Jonesboro, Bono, Brookland, Lake City, Monette, Bay, and Trumann. Identify elderly widows, single-parent households, and members dependent on electric oxygen concentrators, CPAP machines, nebulizers, or refrigerated insulin—noting whether their homes sit on Jonesboro City Water & Light (urban municipal) or Craighead Electric Cooperative (rural distribution lines that historically face longer ice-storm restoration times) and whether they rely on electric well pumps. Establish a separate 'Generosity Tithe' equal to 10%–15% of your dry staples (extra 5-lb bags of rice and beans, unscented bleach bottles, water jugs, canned soup, candles, and D-cell batteries) stored near the entry so you can give cheerfully and generously without exposing or depleting your family's core pantry."
+        },
+        {
+          "type": "table",
+          "title": "Concentric Mutual-Aid & Operational Security (OPSEC) Protocol",
+          "headers": ["Tier", "Relationship Scope", "Information Disclosed", "Aid & Exchange Actions", "Security / Boundary Rule"],
+          "rows": [
+            ["Tier 1: Immediate Household", "Spouse, children, live-in parents", "Full inventory, cash, medical data, rally points (age-filtered for kids)", "Total shared provision, shelter, and care", "Children coached calmly not to discuss family storage totals or cash at school or online"],
+            ["Tier 2: Core Mutual-Aid Circle", "2–4 vetted local church families with complementary skills", "Shared comms plan (FRS Ch. 3 / W5JBR), specific skill gaps, mutual check-in schedule", "Pooled labor (chainsaw clearing, generator repair, childcare, canning, shared elderly checks)", "Pre-agreed written expectations BEFORE crisis; each household remains responsible for its own base food/water"],
+            ["Tier 3: Church Body & Immediate Street", "Congregation seniors, shut-ins, adjacent trusted neighbors", "Current local road/utility status and offer of specific tangible help—never full pantry counts", "Proactive welfare visits, hot soup/water drop-offs from 10%–15% charity tithe, phone/battery charging on porch", "Deliver aid TO their door or meet at church staging point rather than hosting tours of storage rooms"],
+            ["Tier 4: General Public / Strangers", "Unknown travelers, passing motorists, unverified contacts", "Public road hazard warnings or official county shelter locations only", "Direct to Craighead County OEM / Red Cross distribution points; hand a sealed water bottle at the curb if safe", "Never invite unvetted strangers inside; keep generators chained/baffled and pantry out of street sightlines"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Executing a Safe 48-Hour Post-Disaster Elderly & Church Welfare Check",
+          "items": [
+            "Wait until immediate storm, tornado, or major aftershock hazards subside, and wear sturdy boots, leather work gloves, high-visibility vest, and carry a flashlight, trauma kit, and handheld radio.",
+            "Travel in pairs (never solo—Ecclesiastes 4:9-10) and tell the adult staying home your exact route, addresses, and hard return time (e.g., 90 minutes maximum).",
+            "Bring a small pre-packed Mercy Tote from your generosity reserve: 2 gallons sealed potable water, 1 thermal blanket, 2 ready-to-eat soup/protein cans with pull-tabs, 1 LED lantern with fresh batteries, and a written card with emergency frequencies (WXJ51 162.550 MHz).",
+            "At each senior's home, check 5 rapid vitals: (1) Indoor room temperature (hypothermia risk below 55°F or heatstroke above 90°F), (2) Functioning medical devices (oxygen tanks/battery backup) and 7-day prescription supply, (3) Safe drinking water and toilet function, (4) Presence of hazardous indoor heaters (never allow grills, ovens, or unvented generators inside), (5) Family contact status.",
+            "Log any urgent medical, oxygen, or evacuation need on paper with exact street address and relay immediately to Craighead County OEM, 911 (if reachable), or the local ARES net on W5JBR (146.610 MHz, PL 107.2 Hz) / N5MOT (147.165 MHz)."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "tip",
+          "title": "Trade Skills and Sweat Before Trading Calories",
+          "text": "In a multi-week Northeast Arkansas outage, high-value skills build lasting community goodwill without shrinking your family's food margin. Valuable local barter and service skills in Craighead County include clearing oak/pine storm limbs safely with PPE, cleaning gummed-up generator carburetors, recharging neighbor medical batteries off a solar array, pressure-canning thawing freezer meats for a 20% share, sewing/mending heavy winter gear, and relaying out-of-area family welfare texts via amateur radio."
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Geographic Friction Around Jonesboro & Crowley's Ridge",
+          "text": "Do not assume you can drive effortlessly between eastern Craighead County (Lake City, Monette, Caraway) and western/central towns (Jonesboro, Bono, Brookland) after a New Madrid earthquake or severe ice storm. Bridges and approaches over the Cache River, St. Francis River, and major Delta drainage ditches are prime liquefaction and lateral-spreading chokepoints, while steep loess road cuts along Crowley's Ridge can slump or be blocked by downed hardwoods. Assign church welfare checks by neighborhood cluster on the same side of major river crossings."
+        }
+      ]
+    },
+    {
+      "id": "morale-sabbath-family-worship",
+      "heading": "5. Sustaining Morale, Rest & Family Worship When the Grid Is Down",
+      "lead": "Protect spiritual steadiness, Sabbath rest, and gentle speech—because morale, sleep, and family harmony fracture long before a well-stocked pantry runs dry.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Extended grid-down living imposes a hidden metabolic and emotional tax. Every mundane modern action—flushing a toilet, warming soup, washing laundry, keeping a room above 55°F—suddenly demands physical effort and cold-water labor. By Day 7 to Day 10, unscheduled households suffer 'crisis creep': adults stay up too late anxious over repairs (Psalm 127:2), tempers flare in cramped heated rooms, small grievances explode into harsh speech, and children grow restless or fearful after dusk. Guarding family morale is not an optional luxury; it is primary survival maintenance. When hearts remain anchored in God's Word and peace (Isaiah 26:3; Philippians 4:6-7), a family can endure weeks of austere conditions with dignity and even deep gratitude."
+        },
+        {
+          "type": "prose",
+          "text": "Enforce a strict weekly Lord's Day (Sabbath) rhythm even if your church building is damaged or roads are impassable. On Sunday, halt all non-essential heavy labor—no woodsplitting, major cleanup, inventory reorganizing, or long repair projects. Perform only works of necessity and mercy: boiling water, tending safe heat, feeding the family, and checking elderly neighbors. Dress neatly in clean layers, gather by the sunlit window or lantern for a 35-to-45-minute family worship service, read a Psalm and Gospel passage aloud from a print KJV Bible, sing two or three classic hymns together a cappella from a physical hymnal, pray aloud by name for church members and civil authorities, and serve a reserved 'Sunday morale treat' (such as canned peaches, warm spiced oats, or hot cocoa). That single weekly anchor resets adult fatigue and gives children a joyful milestone to count down toward all week."
+        },
+        {
+          "type": "steps",
+          "title": "The 25-Minute Lantern-Light Evening Family Worship Order (Ages 4 & 10 Friendly)",
+          "items": [
+            "Minutes 0–3 — Settle & Light the Lantern: Turn off all work gear and radios. Let the 4-year-old hold the safe battery lantern steady while a parent lights the table lamp, signaling that the workday is officially over.",
+            "Minutes 3–8 — Sing One Familiar Hymn: Sing 2–3 verses of a steadfast hymn ('A Mighty Fortress,' 'Great Is Thy Faithfulness,' 'It Is Well,' or 'Amazing Grace') from a paper hymnal—singing aloud physically lowers stress respiration in both adults and children.",
+            "Minutes 8–16 — Read KJV Scripture Aloud: Read 10–15 verses from Psalms, Proverbs, or the Gospels. Let the 10-year-old read 2–3 verses aloud; ask the 4-year-old one simple concrete question ('Who takes care of us while we sleep?').",
+            "Minutes 16–21 — Thanksgiving & Specific Prayer: Have each family member name one concrete mercy from the day (warm stew, dry roof, helpful neighbor), then pray concisely for safety, wisdom, healing, and neighbors.",
+            "Minutes 21–25 — Calm Transition to Sleep: Share a hug and verbal blessing, recite a memorized promise like Psalm 4:8 or Psalm 46:1, and move straight into the familiar bedtime sequence."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Grid-Down Morale, Rest & Conflict Troubleshooting Matrix",
+          "headers": ["Field Symptom", "Probable Root Cause", "Immediate Reset Action", "Structural Prevention"],
+          "rows": [
+            ["Sharp adult snapping / raised voices", "Sleep deficit (<6 hrs), low blood sugar, or unspoken fear (Proverbs 15:1)", "Invoke mandatory 10-Minute Cool-Off: step onto porch or separate room, drink 8 oz water, pray silently, return at whisper volume", "Never debate logistics hungry or after 2130; enforce 3-hr night-watch shifts so each adult gets 6+ consecutive sleep hours"],
+            ["10-year-old sullen, defiant, or withdrawn", "Loss of control, boredom, or overhearing adult anxiety", "Private 1-on-1 walk outdoors; validate feelings honestly; assign a high-trust 'mission' (radio log or meal prep lead)", "Maintain 90-min daily schooling/reading block + meaningful physical responsibility every day"],
+            ["4-year-old tantrums, clinging, or regression", "Disrupted naps, cold/hungry discomfort, or sensing adult tension", "Check warm layers, snack, and potty; provide 10 min of calm lap reading or drawing; zero shaming for accidents", "Keep meal, nap, and bedtime hours fixed within +/- 15 minutes every single day"],
+            ["Mid-week apathy / cabin fever (Day 7+)", "Low daylight exposure, repetitive starch diet, sensory monotony", "Mandate 30-min bundled outdoor daylight walk/play; rotate spice blends (cinnamon, garlic, bullion) into staple meals", "Reserve a dedicated Morale Box (games, crafts, read-aloud chapter books, Sunday treats) opened only on schedule"]
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "tip",
+          "title": "Pre-Pack a Dedicated Grid-Down 'Morale & Worship Box'",
+          "text": "Store one sealed waterproof tote alongside your pantry containing: (1) Two durable print KJV Bibles (one large-print for low-light lantern reading), (2) Two physical church hymnals, (3) Three engaging read-aloud chapter books suited for a 10-year-old and 4-year-old together (such as classic adventure or pioneer biographies), (4) Blank notebooks, sharpened pencils, crayons, and coloring books, (5) Two decks of cards, Uno, checkers, or dominoes, and (6) Sealed 'Sunday Morale Rations' (hard candies, cocoa packets, canned fruit, popcorn kernels, and honey) kept off-limits during ordinary weekdays."
+        }
+      ]
+    },
+    {
+      "id": "vital-documents-preparedness-binder",
+      "heading": "6. Family Preparedness Binder, Cash Reserves & Regional Paper Maps",
+      "lead": "When banking networks, cell towers, and GPS apps drop offline, an organized FEMA-grade document binder, small-bill cash stash, and annotated county maps protect identity, property, and mobility.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "Modern households keep nearly all identity, medical, insurance, and navigation records locked behind cloud logins and smartphone screens. During a severe Northeast Arkansas ice storm or New Madrid seismic event, cellular towers run out of backup generator fuel within 24 to 72 hours, ATM networks and point-of-sale card terminals go dead, and displaced families must prove home ownership, medical prescriptions, and child identity manually. Modeling your Family Preparedness Binder on FEMA's Emergency Financial First Aid Kit (EFFAK) and Ready.gov standards ensures that insurance claims, medical triage, and emergency relocation proceed cleanly without digital connectivity (Proverbs 24:3-4; 1 Corinthians 14:40)."
+        },
+        {
+          "type": "prose",
+          "text": "Protect vital records using the 3-2-1 resilience rule: (1) Primary physical copies inside clear sheet protectors in a 2-inch D-ring binder stored inside a UL-rated fireproof (minimum 1,550°F for 30 minutes) and waterproof document bag or safe positioned for a 60-second grab during tornado or fire evacuation; (2) An AES-256 encrypted USB flash drive inside the same pouch containing PDF scans plus a high-resolution video walkthrough of every room and serial number for homeowners insurance claims (with a separate unencrypted laminated ICE medical card on top for paramedics); and (3) One sealed backup packet or encrypted drive held by a trusted family member located at least 150 miles outside the New Madrid Seismic Zone (for example, in the Ozarks/Northwest Arkansas or out of state)."
+        },
+        {
+          "type": "table",
+          "title": "6-Tab Family Preparedness Binder (FEMA EFFAK Adapted for Craighead County)",
+          "headers": ["Tab", "Required Physical Documents", "Local / Family Specifics to Include", "Update Cadence"],
+          "rows": [
+            ["Tab 1: Identity & Household", "Color copies of driver's licenses, passports, Social Security cards, birth & marriage certificates, adoption/custody orders", "Recent printed 4x6 color photos of each child (10yo & 4yo) with height, weight, and eye color for disaster reunification; pet rabies tags", "Annual (each birthday)"],
+            ["Tab 2: Property, Legal & Insurance", "Craighead County property deed or lease, mortgage statement, vehicle titles, homeowners/auto/flood policy declarations, wills, POA, last 2 years' tax returns", "Direct phone numbers for local insurance agent, mortgage servicer, and claims hotlines; printed home contents inventory", "Semi-annual (policy renewal)"],
+            ["Tab 3: Medical & Prescriptions", "Health/dental insurance cards, immunization records, allergy list, exact medication names & mg dosages, eyeglass Rx, medical POA", "St. Bernards Medical Center (225 E. Washington Ave), NEA Baptist Memorial Hospital (4800 E. Johnson Ave), pediatrician, Arkansas Poison Control (1-800-222-1222)", "Immediate upon any Rx change"],
+            ["Tab 4: Financial & Cash Ledger", "Bank/credit union account summaries, creditor contacts, emergency cash reserve stored separately in small bills", "Keep checking/savings routing info offline; never write PINs on cards; maintain physical receipts for major tools/appliances", "Semi-annual"],
+            ["Tab 5: Comms & Rally Plan", "Local emergency numbers, church care roster, out-of-area check-in contact, primary & backup rally locations", "NOAA WXJ51 (162.550 MHz, Craighead SAME 005031 + Poinsett 005111 / Greene 005055), W5JBR (146.610 MHz), N5MOT (147.165 MHz), FRS Ch. 3 (3-3-3 schedule)", "Semi-annual"],
+            ["Tab 6: Regional Paper Maps", "Folded ARDOT County Highway Maps + USGS 7.5-minute 1:24,000 topographic quads + Arkansas State Highway Atlas", "Craighead, Poinsett, and Greene County ARDOT maps (showing numbered CR roads) + Jonesboro/Crowley's Ridge USGS quads sealed in zip bags", "Verify markings annually"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Grid-Down Emergency Cash Denomination Breakdown",
+          "headers": ["Denomination", "Starter Reserve ($500)", "Standard Reserve ($1,000)", "Extended Reserve ($2,000)", "Field Spending Function"],
+          "rows": [
+            ["$1 Bills", "30 bills ($30)", "50 bills ($50)", "80 bills ($80)", "Exact change for water, ice, small hardware, or produce when registers are offline"],
+            ["$5 Bills", "24 bills ($120)", "40 bills ($200)", "64 bills ($320)", "Everyday groceries, propane refills, clinic copays, small neighbor reimbursements"],
+            ["$10 Bills", "15 bills ($150)", "25 bills ($250)", "40 bills ($400)", "Mid-size supply runs without forfeiting change to cash-strapped vendors"],
+            ["$20 Bills", "10 bills ($200)", "25 bills ($500)", "50 bills ($1,000)", "Primary workhorse note for fuel tanks, hotel rooms, tires, or emergency repairs"],
+            ["$50 / $100 Bills", "0 bills ($0)", "0 bills ($0)", "2x $100 ($200 max)", "Avoid in immediate outages—vendors on generators frequently refuse to break large bills"],
+            ["Quarters (Rolls)", "1 roll ($10 extra)", "2 rolls ($20 extra)", "2 rolls ($20 extra)", "Coin-operated laundromats, bulk water kiosks, and rural vending machines"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Northeast Arkansas Offline Paper Map Kit (Zero-GPS Navigation)",
+          "headers": ["Map Asset", "Source / Scale", "Critical Features Covered", "Pre-Crisis Highlighter Annotations"],
+          "rows": [
+            ["ARDOT County Highway Maps (Craighead, Poinsett, Greene)", "Arkansas Dept. of Transportation (free PDF print or folded order)", "Every numbered County Road (CR), rural bridges, small towns (Bono, Brookland, Lake City, Monette, Trumann, Harrisburg, Paragould)", "Highlight 2 alternate north/south and east/west bypasses avoiding low-lying Delta bridges"],
+            ["USGS 7.5-Minute Topographic Quads (Jonesboro & Ridge)", "USGS National Map / TopoBuilder (1:24,000 scale, ~24\"x27\")", "Exact 5-to-10-ft elevation contours, Crowley's Ridge bluffs, perennial creeks, springs, powerline rights-of-way", "Mark home elevation, high-ground Ridge spine routes (AR-141 / US-49 / AR-1), and low flood-prone creek bottoms"],
+            ["Arkansas & Mid-South State Road Atlas", "Rand McNally or DeLorme Arkansas Atlas & Gazetteer", "Regional evacuation corridors west toward the Ozarks (US-63, US-67, US-412) and north/south interstates", "Circle out-of-region relative's town (>150 miles west/northwest) and mark fuel towns every 60 miles"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "90-Minute Binder Assembly & Semi-Annual Refresh (Daylight Saving Weekends)",
+          "items": [
+            "Print or photocopy all Tab 1–5 records on standard 20-lb paper, place back-to-back inside heavy-duty top-loading archival sleeves, and write the assembly date on the cover spine.",
+            "Obtain ARDOT county highway maps for Craighead, Poinsett, and Greene counties plus the Jonesboro USGS 7.5-minute quad; annotate rally points, St. Bernards, NEA Baptist, church address, and high-ground Ridge bypasses in waterproof fine-tip marker.",
+            "Seal physical small-bill cash inside an opaque waterproof sleeve tucked into a discreet fireproof safe (never store emergency cash in obvious spots like sock drawers, under mattresses, or kitchen freezers).",
+            "Every spring and fall when clocks change, spend 20 minutes replacing expired insurance declarations, updating children's heights/photos and prescription lists, replacing silica-gel desiccant packs against Arkansas summer humidity, and testing the NOAA WXJ51 alert tone."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "warning",
+          "title": "Protect Paper & Electronics Against Arkansas Humidity",
+          "text": "Airtight fireproof safes trap Northeast Arkansas summer moisture, causing mold on vital paper deeds and corrosion on USB flash drives within 12 to 18 months. Place two rechargeable 40-gram silica gel desiccant canisters inside the safe, seal critical papers in zip-top archival bags, and air the safe open for 15 minutes during every semi-annual refresh."
+        }
+      ]
+    },
+    {
+      "id": "prolonged-crisis-governance-transitions",
+      "heading": "7. Household Crisis Governance & Phase Transitions (Hour 1 to Day 90+)",
+      "lead": "Pre-defined quantitative triggers tell parents exactly when to tighten conservation, activate mutual aid, or evacuate compromised infrastructure—eliminating paralysis under stress.",
+      "blocks": [
+        {
+          "type": "prose",
+          "text": "The hardest leadership decisions during a prolonged regional disaster happen at phase boundaries: deciding on Day 3 that an ice outage will last three weeks instead of three hours, or deciding on Day 14 after a major New Madrid rupture that damaged water mains and winter cold make relocating to family outside the seismic zone safer than remaining in place. When adults wait until they are exhausted, cold, and down to their final two gallons of water to debate leaving, emotions override logic (Proverbs 22:3; James 1:5). Establishing written red-line triggers during peacetime converts agonizing crisis debates into calm, objective execution."
+        },
+        {
+          "type": "prose",
+          "text": "Treat shelter-in-place as your default posture whenever your home remains structurally sound, thermally safe, and supplied with water, because evacuation exposes a 4-year-old and 10-year-old to congested roads, fuel exhaustion, and unfamiliar shelters. Conversely, never fall into 'sunk-cost stubbornness'—clinging to a damaged home when gas lines are leaking, unheated indoor temperatures drop below 45°F without safe backup heat, summer indoor heat index climbs past 95°F with vulnerable family members, or potable water drops below a 5-day floor with no verified replenishment source. Leave early while your vehicle tank is above half-full and while roads remain navigable."
+        },
+        {
+          "type": "table",
+          "title": "4-Phase Household Command Matrix (Hour 1 to Day 90+)",
+          "headers": ["Phase & Window", "Command Priority", "Rationing & Utility Mode", "Child & Church Posture", "Hard Red-Line Escalation Trigger"],
+          "rows": [
+            ["Phase 1: Stabilize (Hours 0–24)", "Life safety: injuries, fire, gas odor, CO alarms, downed wires, structural cracks; tune WXJ51", "Freeze-door discipline; log outage start; fill backup tubs/jugs if municipal pressure remains clean; unplug surge-sensitive gear", "Reassure kids immediately; text out-of-area rally contact once; check immediate street neighbors", "Gas smell, structural leaning, medical crisis, or official mandatory evacuation order -> Evacuate immediately"],
+            ["Phase 2: Inventory (Days 2–7)", "Transition to posted 24-hr rhythm; open paper pantry/water/fuel ledger; preserve thawing freezer meat", "Tier 1–2 perishables first; start measured generator/battery run cycles (e.g., 6–8 hrs/day only if safe); boil/bleach any suspect water", "Start 10yo logbook duties & 4yo routine anchors; run 48-hr church elderly welfare checks in pairs", "Potable water <5 days without safe treatment source, OR indoor temp <45°F / heat index >95°F unmitigated -> Relocate to pre-planned shelter"],
+            ["Phase 3: Sustain (Days 8–30)", "Eliminate burnout via Sabbath rest, protected adult sleep shifts, and sanitation discipline", "Tier 3 dry bulk staples + fat/protein floor; retained-heat cooking; track 50% depletion markers weekly", "Full home-school/reading rhythm; weekly Sunday worship & morale treat; pool church labor/skills", "Chronic illness/Rx running <7 days with pharmacies closed, OR local civil safety deteriorating -> Execute planned out-of-region relocation"],
+            ["Phase 4: Endurance / Recovery (Days 31–90+)", "Long-term provisioning: seasonal Zone 7b/8a garden planting, rainwater/filtered replenishment, community rebuilding", "Audit long-term calorie burn vs. garden/barter/official restock; maintain equipment oil/filters on schedule", "Re-integrate church fellowship and structured youth work; review lessons learned in binder", "Any loss of safe water, sanitation, shelter integrity, or essential medical care -> Relocate before reserves drop below 3-day travel margin"]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Running a 30-Minute Quarterly 'Stewardship Practice Night' Without Scaring Kids",
+          "items": [
+            "Schedule one Friday evening each quarter (March, June, September, December) and frame it cheerfully as 'Camp-In Practice Night' rather than an emergency drill.",
+            "Flip off the living-room lights at dusk (leave refrigerator powered), set out battery lanterns, and cook a simple no-grid meal (such as camp-stove chili or oats and canned fruit) using stored water.",
+            "Walk calmly through one 5-minute physical drill: tornado safe-room shoes and helmets (spring), Drop-Cover-Hold On earthquake practice under the dining table (fall), or indoor room-tent bedding setup (winter).",
+            "Have the 10-year-old verify NOAA WXJ51 reception and check lantern battery levels while the 4-year-old helps hand out spoons and holds the flashlight.",
+            "Close with a 10-minute lantern Bible reading, a favorite hymn, and a small treat so both children associate grid-down readiness with warmth, competence, and family peace."
+          ]
+        },
+        {
+          "type": "callout",
+          "level": "local",
+          "title": "Pre-Planned Evacuation Vectors Out of Craighead County",
+          "text": "After a major New Madrid Seismic Zone earthquake, do not plan to evacuate east or southeast toward I-555, I-55, or the Memphis Mississippi River bridges, where severe Delta liquefaction, dropped approaches, and bridge closures are expected. Pre-map primary westbound and northwestbound corridors on your ARDOT and Arkansas Atlas maps—such as US-63 northwest toward Hardy/Mammoth Spring and the Ozark highlands, or secondary upland highways—while verifying bridge and culvert integrity before crossing any river or drainage canal."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "King James Bible, Pure Cambridge Edition (KJV PCE) — Bible Protector canonical TEXT-PCE verified via local pce-quote tool",
+    "FEMA & Operation HOPE — Emergency Financial First Aid Kit (EFFAK) & Ready.gov Vital Documents Guidance (https://www.ready.gov/financial-preparedness)",
+    "USDA & HHS — Dietary Guidelines for Americans, Estimated Calorie Needs by Age, Sex, and Physical Activity Level (https://www.dietaryguidelines.gov)",
+    "USDA Food Safety and Inspection Service (FSIS) — Keeping Food Safe During an Emergency (4-hr fridge / 24-48 hr freezer & 40°F/2-hr thresholds)",
+    "The Sphere Handbook — Humanitarian Charter and Minimum Standards in Humanitarian Response (2,100 kcal/person/day nutritional planning baseline)",
+    "U.S. Geological Survey (USGS) — New Madrid Seismic Zone Hazard Assessments, Liquefaction & Crowley's Ridge Quaternary Deformation Studies (https://www.usgs.gov)",
+    "National Weather Service (NWS) Memphis — January 26–28, 2009 North American Ice Storm Summary & NOAA Weather Radio WXJ51 (162.550 MHz, Craighead SAME 005031)",
+    "American Academy of Pediatrics (AAP) & National Child Traumatic Stress Network (NCTSN) — Psychological First Aid (PFA) Field Operations Guide for Preschool and School-Age Children",
+    "Arkansas Department of Transportation (ARDOT) — General County Highway Maps (Craighead, Poinsett, Greene Counties) & USGS National Map 7.5-Minute Topographic Quadrangles",
+    "University of Arkansas System Division of Agriculture Cooperative Extension Service — Northeast Arkansas Zone 7b/8a Regional Preparedness & MP422 Baseline"
+  ]
+}
